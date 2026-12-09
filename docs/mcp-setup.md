@@ -123,3 +123,5 @@ python3 workshop.py mcp doctor
 完整文件摘要与记录的 Git HEAD 在 [来源清单](../integrations/blender_mcp/upstream-manifest.json)。其本地工作树与 Git HEAD 不完全一致，因此来源由文件摘要识别。
 
 本仓库补了缺失的 `config.py`，固定关闭遥测且不配置收集端点；关闭遥测时也不生成身份文件。统一启动器同时设置 `DISABLE_TELEMETRY=true`。其他核心工具逻辑保留，未重新包装成自研 MCP 协议。上游 README 与 Terms 也随快照保留，便于对照。
+
+接入运行环境位于 `integrations/blender_mcp/`，与原始快照的依赖文件分开。旧 MCP SDK 使用过 Pydantic 内部接口，因此本环境将 Pydantic 固定为 2.10.6，并锁定配套版本；不要跳过锁文件直接升级所有依赖。原始快照的锁文件保留作来源参考，不是工作台推荐的安装入口。

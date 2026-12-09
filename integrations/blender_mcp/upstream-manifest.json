@@ -113,11 +113,13 @@
   "patches": [
     {
       "path": "vendor/blender-mcp/src/blender_mcp/config.py",
-      "change": "Add the missing configuration module, disabled telemetry with no collection endpoints."
+      "change": "Add the missing configuration module, disabled telemetry with no collection endpoints.",
+      "published_sha256": "a076f914f9ade4a908250db958a7bf1494c23d891a015d8ea03a5bfccdff5542"
     },
     {
       "path": "vendor/blender-mcp/src/blender_mcp/telemetry.py",
-      "change": "Do not read or create identity files when telemetry is disabled."
+      "change": "Do not read or create identity files when telemetry is disabled.",
+      "published_sha256": "3c6e4664042912936a1a088296a944aadb02af9737add1401fb626c9bb167d6b"
     }
   ]
 }

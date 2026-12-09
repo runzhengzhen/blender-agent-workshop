@@ -25,6 +25,10 @@ def main():
         assert hashlib.sha256(source.read_bytes()).hexdigest() == row["published_sha256"], row["path"]
         if source.suffix == ".png":
             licensed_images.add(source)
+    for patch in vendor_manifest["patches"]:
+        path = ROOT / patch["path"]
+        assert path.is_file(), patch["path"]
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == patch["published_sha256"], patch["path"]
     history_manifest = json.loads((ROOT / "archive/history-manifest.json").read_text())
     reviewed_history = {row["path"] for row in history_manifest["files"]}
     for row in scripts:
