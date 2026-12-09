@@ -1,0 +1,13 @@
+{
+  "right_side_region_x_min": 0.12,
+  "before_fix": {
+    "worst_edge_len": 0.1465,
+    "worst_aspect_for_long_faces": 60.08,
+    "long_thin_faces": 57
+  },
+  "after_fix": {
+    "worst_edge_len": 0.0599,
+    "worst_aspect_for_long_faces": 0.0,
+    "long_thin_faces": 0
+  }
+}

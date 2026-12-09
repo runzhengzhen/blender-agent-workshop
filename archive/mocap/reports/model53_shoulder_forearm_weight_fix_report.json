@@ -1,0 +1,14 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_shoulder_forearm_weight_fix.blend",
+  "vertices_touched": 39875,
+  "counts": {
+    "right_shoulder_forearm_leak": {
+      "upper_arm": 5215,
+      "spine": 0
+    },
+    "left_shoulder_forearm_leak": {
+      "upper_arm": 34660,
+      "spine": 0
+    }
+  }
+}

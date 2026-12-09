@@ -1,0 +1,140 @@
+{
+  "deleted_faces": 7608,
+  "faces_before": 1461346,
+  "faces_after": 1453738,
+  "vertices_before": 826046,
+  "vertices_after": 822352,
+  "selected_components": [
+    {
+      "reason": "lower_pure_arm_web",
+      "face_count": 1184,
+      "center": [
+        -0.18407,
+        0.569649,
+        0.065905
+      ],
+      "avg_arm_weight": 1.0,
+      "avg_torso_weight": 0.0,
+      "boundary_edges": 91,
+      "max_aspect": 8.445
+    },
+    {
+      "reason": "diagonal_web_sheet",
+      "face_count": 585,
+      "center": [
+        -0.188544,
+        0.649632,
+        0.113416
+      ],
+      "avg_arm_weight": 0.9692,
+      "avg_torso_weight": 0.0308,
+      "boundary_edges": 142,
+      "max_aspect": 5.424
+    },
+    {
+      "reason": "lower_pure_arm_web",
+      "face_count": 2785,
+      "center": [
+        -0.173358,
+        0.615867,
+        0.099586
+      ],
+      "avg_arm_weight": 0.9943,
+      "avg_torso_weight": 0.0044,
+      "boundary_edges": 787,
+      "max_aspect": 6.853
+    },
+    {
+      "reason": "lower_pure_arm_web",
+      "face_count": 1363,
+      "center": [
+        -0.16597,
+        0.5718,
+        0.040205
+      ],
+      "avg_arm_weight": 0.9998,
+      "avg_torso_weight": 0.0,
+      "boundary_edges": 225,
+      "max_aspect": 11.499
+    },
+    {
+      "reason": "diagonal_web_sheet",
+      "face_count": 137,
+      "center": [
+        -0.151421,
+        0.631896,
+        0.107363
+      ],
+      "avg_arm_weight": 1.0,
+      "avg_torso_weight": 0.0,
+      "boundary_edges": 46,
+      "max_aspect": 4.95
+    },
+    {
+      "reason": "diagonal_web_sheet",
+      "face_count": 181,
+      "center": [
+        -0.154372,
+        0.618408,
+        0.09966
+      ],
+      "avg_arm_weight": 0.9429,
+      "avg_torso_weight": 0.0,
+      "boundary_edges": 68,
+      "max_aspect": 4.065
+    },
+    {
+      "reason": "diagonal_web_sheet",
+      "face_count": 308,
+      "center": [
+        -0.184304,
+        0.627655,
+        0.106691
+      ],
+      "avg_arm_weight": 1.0,
+      "avg_torso_weight": 0.0,
+      "boundary_edges": 96,
+      "max_aspect": 5.5
+    },
+    {
+      "reason": "diagonal_web_sheet",
+      "face_count": 297,
+      "center": [
+        -0.169838,
+        0.651837,
+        0.122393
+      ],
+      "avg_arm_weight": 0.9648,
+      "avg_torso_weight": 0.0352,
+      "boundary_edges": 91,
+      "max_aspect": 4.975
+    },
+    {
+      "reason": "outer_splinter_cluster",
+      "face_count": 543,
+      "center": [
+        -0.200977,
+        0.582351,
+        0.072789
+      ],
+      "avg_arm_weight": 1.0,
+      "avg_torso_weight": 0.0,
+      "boundary_edges": 162,
+      "max_aspect": 5.54
+    },
+    {
+      "reason": "diagonal_web_sheet",
+      "face_count": 225,
+      "center": [
+        -0.203985,
+        0.639731,
+        0.101834
+      ],
+      "avg_arm_weight": 0.9986,
+      "avg_torso_weight": 0.0014,
+      "boundary_edges": 45,
+      "max_aspect": 5.663
+    }
+  ],
+  "note": "Temporary export only; source blend is not saved."
+}

@@ -1,0 +1,20 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_stitch_uv_material.blend",
+  "uv_transfer": {
+    "source_material": "Material.001",
+    "source_material_index": 0,
+    "patch_material_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "source_uv_samples": 343204,
+    "patched_faces": 16,
+    "patched_loops": 64,
+    "max_uv_sample_distance": 0.040459
+  },
+  "note": "Patch faces now use the original fur material and nearby shoulder/arm UVs instead of flat solid materials."
+}

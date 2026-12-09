@@ -1,0 +1,14 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_front_sleeve.blend",
+  "sleeve": {
+    "created_vertices": 51,
+    "reused_boundary_vertices": 12,
+    "created_faces": 42
+  },
+  "deleted_previous_sleeve_faces": 25,
+  "faces_before": 1440905,
+  "faces_after": 1440922,
+  "vertices_before": 816963,
+  "vertices_after": 816979,
+  "note": "Added a forward-facing weighted shoulder sleeve over the left arm gap so the arm visually starts at the red-line pivot instead of behind the torn socket."
+}

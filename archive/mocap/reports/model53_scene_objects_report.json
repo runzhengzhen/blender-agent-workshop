@@ -1,0 +1,44 @@
+{
+  "objects": [
+    {
+      "name": "Camera",
+      "type": "CAMERA",
+      "visible_get": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "parent": null,
+      "vertex_count": null,
+      "face_count": null
+    },
+    {
+      "name": "Key_Light",
+      "type": "LIGHT",
+      "visible_get": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "parent": null,
+      "vertex_count": null,
+      "face_count": null
+    },
+    {
+      "name": "Model53_Mesh",
+      "type": "MESH",
+      "visible_get": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "parent": "Model53_Rigify_Human_Metarig",
+      "vertex_count": 826046,
+      "face_count": 1461346
+    },
+    {
+      "name": "Model53_Rigify_Human_Metarig",
+      "type": "ARMATURE",
+      "visible_get": true,
+      "hide_viewport": false,
+      "hide_render": false,
+      "parent": null,
+      "vertex_count": null,
+      "face_count": null
+    }
+  ]
+}

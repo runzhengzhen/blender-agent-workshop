@@ -1,0 +1,16 @@
+{
+  "blend": "workspace/mocap/output/blender/model53_rigify_human_metarig.blend",
+  "mesh": "Model53_Mesh",
+  "center_x": 0.031161801889538765,
+  "patch": {
+    "source_faces": 5127,
+    "duplicate_faces": 5127,
+    "duplicate_vertices": 3152,
+    "faces_before": 1463635,
+    "faces_after": 1468762,
+    "vertices_before": 827649,
+    "vertices_after": 830801,
+    "outward_x_offset": 0.0015
+  },
+  "note": "Filled the left shoulder seam by mirroring textured right shoulder transition faces. No shoulder faces were deleted in this patch step."
+}

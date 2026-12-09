@@ -1,0 +1,1655 @@
+{
+  "candidate_face_count": 2161,
+  "fixed_vertex_count": 412,
+  "target_counts": {
+    "forearm.R": 266,
+    "upper_arm.R": 100,
+    "forearm.L": 46
+  },
+  "fixed_vertex_indices_sample": [
+    61678,
+    61679,
+    61681,
+    61702,
+    61704,
+    61718,
+    61720,
+    61721,
+    61722,
+    61724,
+    61725,
+    61727,
+    61732,
+    61733,
+    61741,
+    61748,
+    61763,
+    61765,
+    61766,
+    61767,
+    61771,
+    61772,
+    61774,
+    61775,
+    61784,
+    61790,
+    61791,
+    61796,
+    61831,
+    61839,
+    61841,
+    61843,
+    61879,
+    61880,
+    61896,
+    61897,
+    61904,
+    61905,
+    61912,
+    61942,
+    61943,
+    61945,
+    61977,
+    61978,
+    62870,
+    62880,
+    62885,
+    62886,
+    62887,
+    62895,
+    62896,
+    62897,
+    62935,
+    62959,
+    62960,
+    62969,
+    62990,
+    62991,
+    62995,
+    63058,
+    63110,
+    63281,
+    63283,
+    63284,
+    63286,
+    143323,
+    143324,
+    146749,
+    146750,
+    146764,
+    146765,
+    146770,
+    146771,
+    146772,
+    146773,
+    146774,
+    146777,
+    146801,
+    146804,
+    146806,
+    146808,
+    146814,
+    146815,
+    146826,
+    146908,
+    147277,
+    147278,
+    147383,
+    147384,
+    147386,
+    147393,
+    147395,
+    147421,
+    147498,
+    193412,
+    193826,
+    193827,
+    194373,
+    194411,
+    194412,
+    194416,
+    194457,
+    194462,
+    194463,
+    194464,
+    194475,
+    194476,
+    194594,
+    194595,
+    194630,
+    194633,
+    194649,
+    194712,
+    194713,
+    194736,
+    194738,
+    197196,
+    197211,
+    197229,
+    197232,
+    197234,
+    197235,
+    197240,
+    197241,
+    197257,
+    197279,
+    197280,
+    197282,
+    197289,
+    322967,
+    322973,
+    323001,
+    323046,
+    323067,
+    323068,
+    323099,
+    323102,
+    323116,
+    323205,
+    323238,
+    369897,
+    483748,
+    483752,
+    483859,
+    483860,
+    483867,
+    483869,
+    483870,
+    483875,
+    483896,
+    483897,
+    483899,
+    483906,
+    483907,
+    483925,
+    483929,
+    483959,
+    483986,
+    483987,
+    484211
+  ],
+  "candidate_faces_sample": [
+    {
+      "pose": "screen_left_arm_up",
+      "face": 855826,
+      "longest": 0.23073574941916414,
+      "aspect": 237.07928197763454,
+      "target": "forearm.R",
+      "source_vertices": [
+        498426
+      ],
+      "vertices": [
+        498440,
+        498426,
+        498425
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857981,
+      "longest": 0.23073574941916414,
+      "aspect": 142.41721234617177,
+      "target": "forearm.R",
+      "source_vertices": [
+        498426
+      ],
+      "vertices": [
+        498425,
+        498426,
+        498423
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857965,
+      "longest": 0.2303197002935213,
+      "aspect": 126.47919629142025,
+      "target": "forearm.R",
+      "source_vertices": [
+        498426,
+        498427
+      ],
+      "vertices": [
+        498423,
+        498426,
+        498427
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857999,
+      "longest": 0.23030702121175564,
+      "aspect": 129.30778787423284,
+      "target": "forearm.R",
+      "source_vertices": [
+        498426
+      ],
+      "vertices": [
+        498440,
+        498470,
+        498426
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857959,
+      "longest": 0.22959386723869615,
+      "aspect": 213.87854727252954,
+      "target": "forearm.R",
+      "source_vertices": [
+        498512,
+        498478
+      ],
+      "vertices": [
+        498584,
+        498512,
+        498478
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857960,
+      "longest": 0.22959386723869615,
+      "aspect": 76.16534025462956,
+      "target": "forearm.R",
+      "source_vertices": [
+        498512
+      ],
+      "vertices": [
+        498584,
+        498566,
+        498512
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857899,
+      "longest": 0.22932519112386882,
+      "aspect": 118.82748633763337,
+      "target": "forearm.R",
+      "source_vertices": [
+        498586,
+        498585
+      ],
+      "vertices": [
+        498565,
+        498586,
+        498585
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857921,
+      "longest": 0.22932519112386882,
+      "aspect": 161.9821890861079,
+      "target": "forearm.R",
+      "source_vertices": [
+        498586
+      ],
+      "vertices": [
+        498565,
+        498567,
+        498586
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857996,
+      "longest": 0.22932252293688016,
+      "aspect": 200.48622131607632,
+      "target": "forearm.R",
+      "source_vertices": [
+        498452,
+        498453
+      ],
+      "vertices": [
+        498545,
+        498452,
+        498453
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858003,
+      "longest": 0.22932252293688016,
+      "aspect": 206.28001515999935,
+      "target": "forearm.R",
+      "source_vertices": [
+        498452
+      ],
+      "vertices": [
+        498545,
+        498584,
+        498452
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857997,
+      "longest": 0.2293075204064504,
+      "aspect": 331.8971128182303,
+      "target": "forearm.R",
+      "source_vertices": [
+        498453
+      ],
+      "vertices": [
+        498470,
+        498545,
+        498453
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857998,
+      "longest": 0.2293075204064504,
+      "aspect": 183.80775991646908,
+      "target": "forearm.R",
+      "source_vertices": [
+        498453,
+        498426
+      ],
+      "vertices": [
+        498470,
+        498453,
+        498426
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858018,
+      "longest": 0.22930318272962388,
+      "aspect": 219.54373185559322,
+      "target": "forearm.R",
+      "source_vertices": [
+        498428,
+        498450
+      ],
+      "vertices": [
+        498424,
+        498428,
+        498450
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858023,
+      "longest": 0.22930318272962388,
+      "aspect": 112.32823019894646,
+      "target": "forearm.R",
+      "source_vertices": [
+        498428
+      ],
+      "vertices": [
+        498424,
+        498423,
+        498428
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858019,
+      "longest": 0.2292908495512624,
+      "aspect": 185.87939218442574,
+      "target": "forearm.R",
+      "source_vertices": [
+        498489
+      ],
+      "vertices": [
+        498491,
+        498489,
+        505855
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858027,
+      "longest": 0.2292908495512624,
+      "aspect": 234.28904979435416,
+      "target": "forearm.R",
+      "source_vertices": [
+        498488
+      ],
+      "vertices": [
+        498487,
+        498488,
+        498490
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857908,
+      "longest": 0.22925853806805122,
+      "aspect": 238.86775875810704,
+      "target": "forearm.R",
+      "source_vertices": [
+        484211
+      ],
+      "vertices": [
+        484024,
+        484211,
+        498567
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857910,
+      "longest": 0.22925853806805122,
+      "aspect": 174.6968625673174,
+      "target": "forearm.R",
+      "source_vertices": [
+        484211,
+        498586
+      ],
+      "vertices": [
+        498567,
+        484211,
+        498586
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857802,
+      "longest": 0.2291103981668769,
+      "aspect": 153.4277156690388,
+      "target": "forearm.R",
+      "source_vertices": [
+        483986,
+        484212
+      ],
+      "vertices": [
+        483975,
+        483986,
+        484212
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857803,
+      "longest": 0.2291103981668769,
+      "aspect": 197.2272160438193,
+      "target": "forearm.R",
+      "source_vertices": [
+        483986
+      ],
+      "vertices": [
+        483975,
+        483931,
+        483986
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857878,
+      "longest": 0.229023519786317,
+      "aspect": 296.73996703368925,
+      "target": "forearm.R",
+      "source_vertices": [
+        484212
+      ],
+      "vertices": [
+        484025,
+        483975,
+        484212
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857994,
+      "longest": 0.22900084389792413,
+      "aspect": 101.56897584168567,
+      "target": "forearm.R",
+      "source_vertices": [
+        498427,
+        498428
+      ],
+      "vertices": [
+        498423,
+        498427,
+        498428
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858012,
+      "longest": 0.22895150917088058,
+      "aspect": 202.03997377095263,
+      "target": "forearm.R",
+      "source_vertices": [
+        498478,
+        498452
+      ],
+      "vertices": [
+        498584,
+        498478,
+        498452
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858021,
+      "longest": 0.22886490415888303,
+      "aspect": 163.26593977291014,
+      "target": "forearm.R",
+      "source_vertices": [
+        498488
+      ],
+      "vertices": [
+        498487,
+        498424,
+        498488
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858020,
+      "longest": 0.22858692955916016,
+      "aspect": 166.92493298937015,
+      "target": "forearm.R",
+      "source_vertices": [
+        498489,
+        498322
+      ],
+      "vertices": [
+        505855,
+        498489,
+        498322
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858016,
+      "longest": 0.22853168406667634,
+      "aspect": 137.93862359630796,
+      "target": "forearm.R",
+      "source_vertices": [
+        498450,
+        498488
+      ],
+      "vertices": [
+        498424,
+        498450,
+        498488
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857935,
+      "longest": 0.2283852013467682,
+      "aspect": 130.61697950491165,
+      "target": "forearm.R",
+      "source_vertices": [
+        498585,
+        498512
+      ],
+      "vertices": [
+        498566,
+        498585,
+        498512
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857945,
+      "longest": 0.2283852013467682,
+      "aspect": 253.42959992740475,
+      "target": "forearm.R",
+      "source_vertices": [
+        498585
+      ],
+      "vertices": [
+        498566,
+        498565,
+        498585
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869869,
+      "longest": 0.22817417049239416,
+      "aspect": 308.55127077892206,
+      "target": "forearm.R",
+      "source_vertices": [
+        498322
+      ],
+      "vertices": [
+        505855,
+        498322,
+        502522
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869907,
+      "longest": 0.22817417049239416,
+      "aspect": 263.57207112552857,
+      "target": "forearm.R",
+      "source_vertices": [
+        498322,
+        502253
+      ],
+      "vertices": [
+        502522,
+        498322,
+        502253
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857794,
+      "longest": 0.22801342008830738,
+      "aspect": 168.1248087843186,
+      "target": "forearm.R",
+      "source_vertices": [
+        483986
+      ],
+      "vertices": [
+        483931,
+        483930,
+        483986
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857781,
+      "longest": 0.2279373763388457,
+      "aspect": 460.35730745816437,
+      "target": "forearm.R",
+      "source_vertices": [
+        483925,
+        483929
+      ],
+      "vertices": [
+        483923,
+        483925,
+        483929
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857782,
+      "longest": 0.2279373763388457,
+      "aspect": 129.29782557440754,
+      "target": "forearm.R",
+      "source_vertices": [
+        483925
+      ],
+      "vertices": [
+        483923,
+        483924,
+        483925
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857813,
+      "longest": 0.22791720350411204,
+      "aspect": 337.7784367780735,
+      "target": "forearm.R",
+      "source_vertices": [
+        483929,
+        483987
+      ],
+      "vertices": [
+        483930,
+        483929,
+        483987
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857814,
+      "longest": 0.22791720350411204,
+      "aspect": 194.58230242882104,
+      "target": "forearm.R",
+      "source_vertices": [
+        483929
+      ],
+      "vertices": [
+        483930,
+        483923,
+        483929
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857810,
+      "longest": 0.2274177498019054,
+      "aspect": 90.14421895956114,
+      "target": "forearm.R",
+      "source_vertices": [
+        483986,
+        483987
+      ],
+      "vertices": [
+        483986,
+        483930,
+        483987
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869891,
+      "longest": 0.2273765872069719,
+      "aspect": 127.79927268071266,
+      "target": "forearm.R",
+      "source_vertices": [
+        502251
+      ],
+      "vertices": [
+        502249,
+        502522,
+        502251
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869942,
+      "longest": 0.2273765872069719,
+      "aspect": 229.86044232391336,
+      "target": "forearm.R",
+      "source_vertices": [
+        502251
+      ],
+      "vertices": [
+        502249,
+        502251,
+        502250
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869911,
+      "longest": 0.22737034284919327,
+      "aspect": 150.28803316289518,
+      "target": "forearm.R",
+      "source_vertices": [
+        502253,
+        502251
+      ],
+      "vertices": [
+        502522,
+        502253,
+        502251
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869852,
+      "longest": 0.22708551489842238,
+      "aspect": 154.01184947089135,
+      "target": "forearm.R",
+      "source_vertices": [
+        502251,
+        502252
+      ],
+      "vertices": [
+        502250,
+        502251,
+        502252
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857721,
+      "longest": 0.22629680963033416,
+      "aspect": 152.35834824018275,
+      "target": "forearm.R",
+      "source_vertices": [
+        483925
+      ],
+      "vertices": [
+        483924,
+        483922,
+        483925
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857597,
+      "longest": 0.22621790601984207,
+      "aspect": 289.2451006464165,
+      "target": "forearm.R",
+      "source_vertices": [
+        483896,
+        483897
+      ],
+      "vertices": [
+        483898,
+        483896,
+        483897
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857611,
+      "longest": 0.22621790601984207,
+      "aspect": 95.20348904552742,
+      "target": "forearm.R",
+      "source_vertices": [
+        483896
+      ],
+      "vertices": [
+        483898,
+        483893,
+        483896
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857691,
+      "longest": 0.22619171673208513,
+      "aspect": 298.5241890985709,
+      "target": "forearm.R",
+      "source_vertices": [
+        483897,
+        483899
+      ],
+      "vertices": [
+        483922,
+        483897,
+        483899
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857692,
+      "longest": 0.22619171673208513,
+      "aspect": 335.5505149479719,
+      "target": "forearm.R",
+      "source_vertices": [
+        483897
+      ],
+      "vertices": [
+        483922,
+        483898,
+        483897
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869937,
+      "longest": 0.22585803503247967,
+      "aspect": 185.07511171104545,
+      "target": "forearm.R",
+      "source_vertices": [
+        502252
+      ],
+      "vertices": [
+        502250,
+        502252,
+        502255
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857612,
+      "longest": 0.22583065342185485,
+      "aspect": 335.53991462469594,
+      "target": "forearm.R",
+      "source_vertices": [
+        483869
+      ],
+      "vertices": [
+        483893,
+        483872,
+        483869
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857627,
+      "longest": 0.22583065342185485,
+      "aspect": 100.24275423029658,
+      "target": "forearm.R",
+      "source_vertices": [
+        483870,
+        483869
+      ],
+      "vertices": [
+        483870,
+        483893,
+        483869
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857829,
+      "longest": 0.22573723405234267,
+      "aspect": 107.13841826852148,
+      "target": "forearm.R",
+      "source_vertices": [
+        483925,
+        483899
+      ],
+      "vertices": [
+        483925,
+        483922,
+        483899
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869889,
+      "longest": 0.2253043803915946,
+      "aspect": 83.44086654430657,
+      "target": "forearm.R",
+      "source_vertices": [
+        502252,
+        502353
+      ],
+      "vertices": [
+        502255,
+        502252,
+        502353
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857543,
+      "longest": 0.22527793814295996,
+      "aspect": 202.6347037746922,
+      "target": "forearm.R",
+      "source_vertices": [
+        483869
+      ],
+      "vertices": [
+        483872,
+        483874,
+        483869
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857610,
+      "longest": 0.22463673342066703,
+      "aspect": 333.205648820112,
+      "target": "forearm.R",
+      "source_vertices": [
+        483870,
+        483896
+      ],
+      "vertices": [
+        483893,
+        483870,
+        483896
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857542,
+      "longest": 0.22421631005916795,
+      "aspect": 124.74159767808932,
+      "target": "forearm.R",
+      "source_vertices": [
+        483869
+      ],
+      "vertices": [
+        483874,
+        483871,
+        483869
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857499,
+      "longest": 0.22404124098577055,
+      "aspect": 307.0439191760126,
+      "target": "forearm.R",
+      "source_vertices": [
+        483875,
+        483867
+      ],
+      "vertices": [
+        483871,
+        483875,
+        483867
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857500,
+      "longest": 0.22404124098577055,
+      "aspect": 169.41797360502142,
+      "target": "forearm.R",
+      "source_vertices": [
+        483875
+      ],
+      "vertices": [
+        483871,
+        483877,
+        483875
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869439,
+      "longest": 0.22396456170107995,
+      "aspect": 139.88838891659236,
+      "target": "forearm.R",
+      "source_vertices": [
+        502269
+      ],
+      "vertices": [
+        502271,
+        502269,
+        502270
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869440,
+      "longest": 0.22396456170107995,
+      "aspect": 188.5915532454892,
+      "target": "forearm.R",
+      "source_vertices": [
+        502269
+      ],
+      "vertices": [
+        502271,
+        502276,
+        502269
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869890,
+      "longest": 0.22368457353422402,
+      "aspect": 260.58775212873024,
+      "target": "forearm.R",
+      "source_vertices": [
+        502352,
+        502267
+      ],
+      "vertices": [
+        502254,
+        502352,
+        502267
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857491,
+      "longest": 0.22359301700245304,
+      "aspect": 133.68492802127304,
+      "target": "forearm.R",
+      "source_vertices": [
+        483875
+      ],
+      "vertices": [
+        483877,
+        483882,
+        483875
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857545,
+      "longest": 0.2234789056360062,
+      "aspect": 120.1018462629729,
+      "target": "forearm.R",
+      "source_vertices": [
+        483869,
+        483867
+      ],
+      "vertices": [
+        483869,
+        483871,
+        483867
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 859133,
+      "longest": 0.2234392181910629,
+      "aspect": 157.20575093415854,
+      "target": "forearm.R",
+      "source_vertices": [
+        501591,
+        503068
+      ],
+      "vertices": [
+        483880,
+        501591,
+        503068
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 859199,
+      "longest": 0.2234392181910629,
+      "aspect": 99.81457699938503,
+      "target": "forearm.R",
+      "source_vertices": [
+        501591
+      ],
+      "vertices": [
+        483880,
+        501345,
+        501591
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869860,
+      "longest": 0.2234158671350525,
+      "aspect": 241.28198995927838,
+      "target": "forearm.R",
+      "source_vertices": [
+        502267
+      ],
+      "vertices": [
+        502275,
+        502254,
+        502267
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869851,
+      "longest": 0.22333480936038308,
+      "aspect": 240.55261333327607,
+      "target": "forearm.R",
+      "source_vertices": [
+        502268,
+        502269
+      ],
+      "vertices": [
+        502276,
+        502268,
+        502269
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869447,
+      "longest": 0.2232089669581657,
+      "aspect": 94.63787097006711,
+      "target": "forearm.R",
+      "source_vertices": [
+        502269,
+        502266
+      ],
+      "vertices": [
+        502270,
+        502269,
+        502266
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857433,
+      "longest": 0.22246104391964586,
+      "aspect": 171.65107128252794,
+      "target": "forearm.R",
+      "source_vertices": [
+        503069,
+        483859
+      ],
+      "vertices": [
+        483881,
+        503069,
+        483859
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 857492,
+      "longest": 0.22231132577179016,
+      "aspect": 122.95821545023968,
+      "target": "forearm.R",
+      "source_vertices": [
+        483875,
+        483860
+      ],
+      "vertices": [
+        483875,
+        483882,
+        483860
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869446,
+      "longest": 0.22180043725569043,
+      "aspect": 168.24560247927,
+      "target": "forearm.R",
+      "source_vertices": [
+        502266
+      ],
+      "vertices": [
+        502270,
+        502266,
+        502272
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869432,
+      "longest": 0.22149893664035913,
+      "aspect": 219.08378632473236,
+      "target": "forearm.R",
+      "source_vertices": [
+        502266,
+        502274
+      ],
+      "vertices": [
+        502272,
+        502266,
+        502274
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858963,
+      "longest": 0.22129859390337298,
+      "aspect": 73.41014413061468,
+      "target": "forearm.R",
+      "source_vertices": [
+        501591
+      ],
+      "vertices": [
+        501345,
+        501573,
+        501591
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869431,
+      "longest": 0.22090454953184452,
+      "aspect": 128.06473113939654,
+      "target": "forearm.R",
+      "source_vertices": [
+        502274
+      ],
+      "vertices": [
+        502272,
+        502274,
+        502624
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858876,
+      "longest": 0.22077226188881496,
+      "aspect": 184.95417158477994,
+      "target": "forearm.R",
+      "source_vertices": [
+        502499,
+        503086
+      ],
+      "vertices": [
+        501578,
+        502499,
+        503086
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 859012,
+      "longest": 0.22077226188881496,
+      "aspect": 121.8989175372153,
+      "target": "forearm.R",
+      "source_vertices": [
+        502499
+      ],
+      "vertices": [
+        501576,
+        502499,
+        501578
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 859031,
+      "longest": 0.22065350303836323,
+      "aspect": 82.73614556264539,
+      "target": "forearm.R",
+      "source_vertices": [
+        502499
+      ],
+      "vertices": [
+        501576,
+        502608,
+        502499
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858936,
+      "longest": 0.22010397393304992,
+      "aspect": 312.5512726521917,
+      "target": "forearm.R",
+      "source_vertices": [
+        503085,
+        502614
+      ],
+      "vertices": [
+        501577,
+        503085,
+        502614
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869448,
+      "longest": 0.21986012532020288,
+      "aspect": 217.38785407952486,
+      "target": "forearm.R",
+      "source_vertices": [
+        502273,
+        502295
+      ],
+      "vertices": [
+        502623,
+        502273,
+        502295
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858935,
+      "longest": 0.21957904738238787,
+      "aspect": 134.91225553415006,
+      "target": "forearm.R",
+      "source_vertices": [
+        503815
+      ],
+      "vertices": [
+        503815,
+        501573,
+        501578
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 859099,
+      "longest": 0.21957904738238787,
+      "aspect": 122.90325891100136,
+      "target": "forearm.R",
+      "source_vertices": [
+        501591,
+        503815
+      ],
+      "vertices": [
+        501591,
+        501573,
+        503815
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 858937,
+      "longest": 0.21957090162256893,
+      "aspect": 70.47917069182826,
+      "target": "forearm.R",
+      "source_vertices": [
+        503813,
+        502614
+      ],
+      "vertices": [
+        503813,
+        501577,
+        502614
+      ]
+    },
+    {
+      "pose": "screen_left_arm_up",
+      "face": 869449,
+      "longest": 0.2192722731748381,
+      "aspect": 179.65674913350696,
+      "target": "forearm.R",
+      "source_vertices": [
+        502296,
+        61978
+      ],
+      "vertices": [
+        502624,
+        502296,
+        61978
+      ]
+    }
+  ],
+  "before_weights_sample": {
+    "61678": {
+      "spine": 1.0
+    },
+    "61679": {
+      "spine": 1.0
+    },
+    "61681": {
+      "spine": 1.0
+    },
+    "61702": {
+      "spine": 1.0
+    },
+    "61704": {
+      "spine": 1.0
+    },
+    "61718": {
+      "spine": 1.0
+    },
+    "61720": {
+      "spine": 1.0
+    },
+    "61721": {
+      "spine": 1.0
+    },
+    "61722": {
+      "spine": 1.0
+    },
+    "61724": {
+      "spine": 1.0
+    },
+    "61725": {
+      "spine": 1.0
+    },
+    "61727": {
+      "spine": 1.0
+    },
+    "61732": {
+      "spine": 1.0
+    },
+    "61733": {
+      "spine": 1.0
+    },
+    "61741": {
+      "spine": 1.0
+    },
+    "61748": {
+      "spine": 1.0
+    },
+    "61763": {
+      "spine": 1.0
+    },
+    "61765": {
+      "spine": 1.0
+    },
+    "61766": {
+      "spine": 1.0
+    },
+    "61767": {
+      "spine": 1.0
+    },
+    "61771": {
+      "spine": 1.0
+    },
+    "61772": {
+      "spine": 1.0
+    },
+    "61774": {
+      "spine": 1.0
+    },
+    "61775": {
+      "spine": 1.0
+    },
+    "61784": {
+      "spine": 1.0
+    },
+    "61790": {
+      "spine": 1.0
+    },
+    "61791": {
+      "spine": 1.0
+    },
+    "61796": {
+      "spine": 1.0
+    },
+    "61831": {
+      "spine": 1.0
+    },
+    "61839": {
+      "spine": 1.0
+    },
+    "61841": {
+      "spine": 1.0
+    },
+    "61843": {
+      "spine": 1.0
+    },
+    "61879": {
+      "spine": 1.0
+    },
+    "61880": {
+      "spine": 1.0
+    },
+    "61896": {
+      "spine": 1.0
+    },
+    "61897": {
+      "spine": 1.0
+    },
+    "61904": {
+      "spine": 1.0
+    },
+    "61905": {
+      "spine": 1.0
+    },
+    "61912": {
+      "spine": 1.0
+    },
+    "61942": {
+      "spine": 1.0
+    },
+    "61943": {
+      "spine": 1.0
+    },
+    "61945": {
+      "spine": 1.0
+    },
+    "61977": {
+      "spine": 1.0
+    },
+    "61978": {
+      "spine": 1.0
+    },
+    "62870": {
+      "spine": 1.0
+    },
+    "62880": {
+      "spine": 1.0
+    },
+    "62885": {
+      "spine": 1.0
+    },
+    "62886": {
+      "spine": 1.0
+    },
+    "62887": {
+      "spine": 1.0
+    },
+    "62895": {
+      "spine": 1.0
+    },
+    "62896": {
+      "spine": 1.0
+    },
+    "62897": {
+      "spine": 1.0
+    },
+    "62935": {
+      "spine": 1.0
+    },
+    "62959": {
+      "spine": 1.0
+    },
+    "62960": {
+      "spine": 1.0
+    },
+    "62969": {
+      "spine": 1.0
+    },
+    "62990": {
+      "spine": 1.0
+    },
+    "62991": {
+      "spine": 1.0
+    },
+    "62995": {
+      "spine": 1.0
+    },
+    "63058": {
+      "spine": 1.0
+    },
+    "63110": {
+      "spine": 1.0
+    },
+    "63281": {
+      "spine": 1.0
+    },
+    "63283": {
+      "spine": 1.0
+    },
+    "63284": {
+      "spine": 1.0
+    },
+    "63286": {
+      "spine": 1.0
+    },
+    "143323": {
+      "spine": 1.0
+    },
+    "143324": {
+      "spine": 1.0
+    },
+    "146749": {
+      "spine": 1.0
+    },
+    "146750": {
+      "spine": 1.0
+    },
+    "146764": {
+      "spine": 1.0
+    },
+    "146765": {
+      "spine": 1.0
+    },
+    "146770": {
+      "spine": 1.0
+    },
+    "146771": {
+      "spine": 1.0
+    },
+    "146772": {
+      "spine": 1.0
+    },
+    "146773": {
+      "spine": 1.0
+    },
+    "146774": {
+      "spine": 1.0
+    },
+    "146777": {
+      "spine": 1.0
+    },
+    "146801": {
+      "spine": 1.0
+    },
+    "146804": {
+      "spine": 1.0
+    },
+    "146806": {
+      "spine": 1.0
+    }
+  }
+}

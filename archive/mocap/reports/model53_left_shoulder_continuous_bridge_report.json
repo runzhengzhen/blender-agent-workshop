@@ -1,0 +1,63 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_continuous_bridge.blend",
+  "cleanup": {
+    "deleted_faces": 16,
+    "patch_material_faces": 0,
+    "sparse_bridge_faces": 16
+  },
+  "bridge": {
+    "rows": 13,
+    "columns": 9,
+    "created_vertices": 91,
+    "reused_boundary_vertices": 26,
+    "created_faces": 92,
+    "skipped_faces": 4,
+    "used_boundary_pairs": 13
+  },
+  "body_boundary": {
+    "edge_count": 464,
+    "vertex_count": 465,
+    "center": [
+      -0.074756,
+      0.629217,
+      0.001503
+    ],
+    "min": [
+      -0.090963,
+      0.54119,
+      -0.065122
+    ],
+    "max": [
+      -0.024496,
+      0.722109,
+      0.06655
+    ]
+  },
+  "arm_boundary": {
+    "edge_count": 1118,
+    "vertex_count": 1043,
+    "center": [
+      -0.18161,
+      0.659225,
+      0.117662
+    ],
+    "min": [
+      -0.216219,
+      0.563793,
+      0.069435
+    ],
+    "max": [
+      -0.149981,
+      0.744058,
+      0.169617
+    ]
+  },
+  "candidate_boundary_components": 784,
+  "uv_samples": 517327,
+  "source_material": "Material.001",
+  "faces_before": 1461399,
+  "faces_after": 1461475,
+  "vertices_before": 826087,
+  "vertices_after": 826153,
+  "note": "Removed old visible left-shoulder patch geometry and rebuilt a continuous quad bridge using existing body and upper-arm boundary vertices, original fur material, nearby UVs, and shoulder/upper-arm transition weights."
+}

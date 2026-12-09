@@ -1,0 +1,65 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_arm_pivot_line_fix.blend",
+  "target_upper_arm_head": [
+    -0.071,
+    -0.112,
+    0.706
+  ],
+  "bones_before": {
+    "shoulder.L": {
+      "head": [
+        0.02595939114689827,
+        -0.10611443221569061,
+        0.692713737487793
+      ],
+      "tail": [
+        -0.07100000232458115,
+        -0.1120000034570694,
+        0.7059999704360962
+      ]
+    },
+    "upper_arm.L": {
+      "head": [
+        -0.07100000232458115,
+        -0.1120000034570694,
+        0.7059999704360962
+      ],
+      "tail": [
+        -0.149154931306839,
+        -0.0197540745139122,
+        0.5684216022491455
+      ]
+    }
+  },
+  "bones_after": {
+    "shoulder.L": {
+      "head": [
+        0.02595939114689827,
+        -0.10611443221569061,
+        0.692713737487793
+      ],
+      "tail": [
+        -0.07100000232458115,
+        -0.1120000034570694,
+        0.7059999704360962
+      ]
+    },
+    "upper_arm.L": {
+      "head": [
+        -0.07100000232458115,
+        -0.1120000034570694,
+        0.7059999704360962
+      ],
+      "tail": [
+        -0.149154931306839,
+        -0.0197540745139122,
+        0.5684216022491455
+      ]
+    }
+  },
+  "weights": {
+    "affected_vertices": 22086,
+    "weight_bucket_count": 30
+  },
+  "note": "Moved left upper-arm lift pivot inward to the visible shoulder line and repainted only the narrow shoulder-line transition strip."
+}

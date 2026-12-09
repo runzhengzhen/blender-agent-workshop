@@ -1,0 +1,82 @@
+{
+  "source_backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_arm_relayout.blend",
+  "current_backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_right_arm_mirror_rebuild.blend",
+  "blend": "workspace/mocap/output/blender/model53_rigify_human_metarig.blend",
+  "mesh": "Model53_Mesh",
+  "armature": "Model53_Rigify_Human_Metarig",
+  "mesh_rebuild": {
+    "center_x": 0.031161801889538765,
+    "left_faces_removed": 153766,
+    "right_faces_duplicated": 128732,
+    "duplicated_faces_created": 128732,
+    "faces_before": 1625303,
+    "faces_after": 1471537,
+    "vertices_before": 917301,
+    "vertices_after": 831606,
+    "faces_delta": -153766,
+    "vertices_delta": -85695
+  },
+  "bone_mirror": {
+    "shoulder.L": {
+      "changed": true,
+      "head": [
+        0.025959,
+        -0.106114,
+        0.692714
+      ],
+      "tail": [
+        -0.111055,
+        -0.109737,
+        0.71018
+      ]
+    },
+    "upper_arm.L": {
+      "changed": true,
+      "head": [
+        -0.111055,
+        -0.109737,
+        0.71018
+      ],
+      "tail": [
+        -0.149155,
+        -0.019754,
+        0.568422
+      ]
+    },
+    "forearm.L": {
+      "changed": true,
+      "head": [
+        -0.149155,
+        -0.019754,
+        0.568422
+      ],
+      "tail": [
+        -0.212831,
+        -0.044858,
+        0.471123
+      ]
+    },
+    "hand.L": {
+      "changed": true,
+      "head": [
+        -0.212831,
+        -0.044858,
+        0.471123
+      ],
+      "tail": [
+        -0.191388,
+        -0.08609,
+        0.376104
+      ]
+    }
+  },
+  "reweight": {
+    "affected_vertices": 80122,
+    "weight_bucket_count": 150
+  },
+  "outputs": {
+    "glb": "workspace/mocap/output/frontend/models/model53_rigify_human_metarig.glb",
+    "frontend_glb": "workspace/mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb"
+  },
+  "note": "Replaced the raised left arm mesh with a mirrored copy of the lowered right arm, remapped right arm weights to left arm weights, mirrored the left arm bones from the right side, then repainted left shoulder transition weights."
+}

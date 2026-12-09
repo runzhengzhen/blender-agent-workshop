@@ -1,0 +1,47 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_socket_fragment_delete_keep_bridge.blend",
+  "deleted_faces": 10663,
+  "faces_before": 1469462,
+  "faces_after": 1458799,
+  "vertices_before": 830445,
+  "vertices_after": 826051,
+  "stitch_material_indices": [
+    1
+  ],
+  "removed_components": [
+    {
+      "reason": "small_socket_splinter",
+      "face_count": 655,
+      "center": [
+        -0.10695,
+        0.6307,
+        0.098007
+      ],
+      "avg_left_weight": 0.7214,
+      "avg_torso_weight": 0.2786
+    },
+    {
+      "reason": "main_broken_socket_sheet",
+      "face_count": 9106,
+      "center": [
+        -0.107102,
+        0.677265,
+        0.084916
+      ],
+      "avg_left_weight": 0.7552,
+      "avg_torso_weight": 0.2419
+    },
+    {
+      "reason": "small_socket_splinter",
+      "face_count": 902,
+      "center": [
+        -0.095825,
+        0.652181,
+        0.128918
+      ],
+      "avg_left_weight": 0.7057,
+      "avg_torso_weight": 0.2744
+    }
+  ],
+  "note": "Deleted old disconnected left shoulder/upper-arm socket fragments while preserving the newly added skinned shoulder bridge."
+}

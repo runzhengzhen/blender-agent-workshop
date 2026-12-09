@@ -1,0 +1,304 @@
+{
+  "armature": "Model53_Rigify_Human_Metarig",
+  "mesh": "Model53_Mesh",
+  "mesh_vertices": 842697,
+  "armature_modifiers": [
+    {
+      "mesh": "Model53_Mesh",
+      "modifier": "Model53_Rigify_Human_Metarig",
+      "object": "Model53_Rigify_Human_Metarig"
+    }
+  ],
+  "skinned_mesh_count": 1,
+  "vertex_group_stats": {
+    "hand.R": {
+      "vertices": 38838,
+      "weight_sum": 34032.50813827664,
+      "max_weight": 1.0
+    },
+    "forearm.R": {
+      "vertices": 28282,
+      "weight_sum": 15710.482376458123,
+      "max_weight": 1.0
+    },
+    "forearm.L": {
+      "vertices": 42486,
+      "weight_sum": 28703.217419755645,
+      "max_weight": 1.0
+    },
+    "spine.003": {
+      "vertices": 111110,
+      "weight_sum": 71505.28681454062,
+      "max_weight": 0.800000011920929
+    },
+    "spine.002": {
+      "vertices": 112174,
+      "weight_sum": 16976.212663206752,
+      "max_weight": 0.6600000262260437
+    },
+    "spine.004": {
+      "vertices": 107789,
+      "weight_sum": 29312.789729545293,
+      "max_weight": 0.8799999952316284
+    },
+    "shoulder.L": {
+      "vertices": 7888,
+      "weight_sum": 350.77602762542665,
+      "max_weight": 0.11999999731779099
+    },
+    "upper_arm.L": {
+      "vertices": 19895,
+      "weight_sum": 8986.809175933711,
+      "max_weight": 1.0
+    },
+    "hand.L": {
+      "vertices": 53450,
+      "weight_sum": 48088.653677135706,
+      "max_weight": 1.0
+    },
+    "spine": {
+      "vertices": 264167,
+      "weight_sum": 242424.1848390214,
+      "max_weight": 1.0
+    },
+    "tail.002": {
+      "vertices": 63821,
+      "weight_sum": 36084.01783128362,
+      "max_weight": 1.0
+    },
+    "tail.003": {
+      "vertices": 90059,
+      "weight_sum": 53798.84374661185,
+      "max_weight": 1.0
+    },
+    "thigh.L": {
+      "vertices": 17356,
+      "weight_sum": 11543.492267271504,
+      "max_weight": 1.0
+    },
+    "tail.001": {
+      "vertices": 21319,
+      "weight_sum": 9717.533638239838,
+      "max_weight": 1.0
+    },
+    "pelvis.L": {
+      "vertices": 4872,
+      "weight_sum": 224.77530254982412,
+      "max_weight": 0.10204081982374191
+    },
+    "shin.L": {
+      "vertices": 31743,
+      "weight_sum": 22418.851076461375,
+      "max_weight": 1.0
+    },
+    "thigh.R": {
+      "vertices": 25090,
+      "weight_sum": 18560.421707015485,
+      "max_weight": 1.0
+    },
+    "shin.R": {
+      "vertices": 34807,
+      "weight_sum": 23062.870896508917,
+      "max_weight": 1.0
+    },
+    "tail.004": {
+      "vertices": 76781,
+      "weight_sum": 55753.91128405277,
+      "max_weight": 1.0
+    },
+    "upper_arm.R": {
+      "vertices": 29718,
+      "weight_sum": 22244.121685041115,
+      "max_weight": 1.0
+    },
+    "pelvis.R": {
+      "vertices": 9050,
+      "weight_sum": 599.5384805435315,
+      "max_weight": 0.18000000715255737
+    },
+    "toe.R": {
+      "vertices": 24577,
+      "weight_sum": 16121.001388458535,
+      "max_weight": 1.0
+    },
+    "foot.R": {
+      "vertices": 30990,
+      "weight_sum": 20077.951464752667,
+      "max_weight": 1.0
+    },
+    "shoulder.R": {
+      "vertices": 9789,
+      "weight_sum": 1268.374192489311,
+      "max_weight": 0.36000001430511475
+    },
+    "foot.L": {
+      "vertices": 28100,
+      "weight_sum": 18181.520586091094,
+      "max_weight": 1.0
+    },
+    "toe.L": {
+      "vertices": 17098,
+      "weight_sum": 12440.853469047695,
+      "max_weight": 1.0
+    },
+    "ear.L": {
+      "vertices": 12871,
+      "weight_sum": 12871.0,
+      "max_weight": 1.0
+    },
+    "ear.R": {
+      "vertices": 11637,
+      "weight_sum": 11637.0,
+      "max_weight": 1.0
+    }
+  },
+  "deformation_tests": {
+    "spine": {
+      "max_delta": 0.24055773538280395,
+      "mean_delta": 0.11314540778561101,
+      "moved_vertices": 842678,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "spine.003": {
+      "max_delta": 0.04578915242623555,
+      "mean_delta": 0.004104042415552181,
+      "moved_vertices": 135609,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "spine.004": {
+      "max_delta": 0.03369910592315165,
+      "mean_delta": 0.001622640754682593,
+      "moved_vertices": 127496,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "upper_arm.L": {
+      "max_delta": 0.20688762496257979,
+      "mean_delta": 0.013478502394546977,
+      "moved_vertices": 90436,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "forearm.L": {
+      "max_delta": 0.19850532035005664,
+      "mean_delta": 0.010944213456191064,
+      "moved_vertices": 81830,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "hand.L": {
+      "max_delta": 0.06882029894066259,
+      "mean_delta": 0.002336496566006873,
+      "moved_vertices": 53070,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "upper_arm.R": {
+      "max_delta": 0.21303395381096904,
+      "mean_delta": 0.01111372176834316,
+      "moved_vertices": 74618,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "forearm.R": {
+      "max_delta": 0.1378847635340051,
+      "mean_delta": 0.004969031267768467,
+      "moved_vertices": 54463,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "hand.R": {
+      "max_delta": 0.056122425294211964,
+      "mean_delta": 0.0013971564342820095,
+      "moved_vertices": 38480,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "thigh.L": {
+      "max_delta": 0.18388775846351485,
+      "mean_delta": 0.00865701483842198,
+      "moved_vertices": 66502,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "shin.L": {
+      "max_delta": 0.10321311345206285,
+      "mean_delta": 0.004072199864374283,
+      "moved_vertices": 57377,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "foot.L": {
+      "max_delta": 0.09829040869801647,
+      "mean_delta": 0.002020020107268905,
+      "moved_vertices": 34319,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "thigh.R": {
+      "max_delta": 0.19161679222423728,
+      "mean_delta": 0.011058067881592342,
+      "moved_vertices": 80483,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "shin.R": {
+      "max_delta": 0.10821849029174109,
+      "mean_delta": 0.004823352954452009,
+      "moved_vertices": 64512,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "foot.R": {
+      "max_delta": 0.08869768495849908,
+      "mean_delta": 0.0022740449564455367,
+      "moved_vertices": 40734,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "tail.001": {
+      "max_delta": 0.22112062875248645,
+      "mean_delta": 0.024582621967357107,
+      "moved_vertices": 160670,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "tail.002": {
+      "max_delta": 0.21422500593912944,
+      "mean_delta": 0.024524290790316438,
+      "moved_vertices": 156656,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "tail.003": {
+      "max_delta": 0.12901923640276458,
+      "mean_delta": 0.009448705170346164,
+      "moved_vertices": 121127,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "tail.004": {
+      "max_delta": 0.06678141040558488,
+      "mean_delta": 0.002251309177787132,
+      "moved_vertices": 75137,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "ear.L": {
+      "max_delta": 0.03273524019515083,
+      "mean_delta": 0.00027171813049973347,
+      "moved_vertices": 12871,
+      "vertex_count": 842697,
+      "exists": true
+    },
+    "ear.R": {
+      "max_delta": 0.02960999274144159,
+      "mean_delta": 0.0002134623561407454,
+      "moved_vertices": 11631,
+      "vertex_count": 842697,
+      "exists": true
+    }
+  }
+}

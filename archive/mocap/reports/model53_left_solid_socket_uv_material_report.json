@@ -1,0 +1,10 @@
+{
+  "source_material_index": 0,
+  "socket_material_indices": [
+    7
+  ],
+  "source_uv_samples": 308854,
+  "patched_faces": 64,
+  "patched_loops": 256,
+  "max_uv_sample_distance": 0.030153
+}

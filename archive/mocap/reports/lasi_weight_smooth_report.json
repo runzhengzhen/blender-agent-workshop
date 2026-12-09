@@ -1,0 +1,23 @@
+{
+  "band": {
+    "xmin": 0.1,
+    "xmax": 0.34,
+    "ymin": 0.33,
+    "ymax": 0.75,
+    "zmin": -0.12,
+    "zmax": 0.25
+  },
+  "selected_verts": 136870,
+  "smoothed_groups": [
+    "spine",
+    "spine.002",
+    "spine.003",
+    "shoulder.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R"
+  ],
+  "factor": 0.5,
+  "repeat": 14,
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_lasi_weight_smooth.blend"
+}

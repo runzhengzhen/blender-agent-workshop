@@ -1,0 +1,320 @@
+{
+  "blend": "workspace/mocap/output/blender/model53_rigify_human_metarig.blend",
+  "armature": "Model53_Rigify_Human_Metarig",
+  "mesh": "Model53_Mesh",
+  "mesh_vertices": 830420,
+  "mesh_faces": 1469446,
+  "primary_bone_count": 23,
+  "bone_tests": {
+    "spine": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.337119971116535,
+      "mean_delta": 0.1329991760509622,
+      "moved_vertices": 830417,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "spine.001": {
+      "exists": true,
+      "has_weights": false,
+      "real_deform": true,
+      "max_delta": 0.2346387809289247,
+      "mean_delta": 0.041254873637452394,
+      "moved_vertices": 295462,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "spine.002": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.2015809972910444,
+      "mean_delta": 0.03379881286343093,
+      "moved_vertices": 295458,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "spine.003": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.1655788527861986,
+      "mean_delta": 0.013345197261047817,
+      "moved_vertices": 133012,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "spine.004": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.1573343662633565,
+      "mean_delta": 0.00589421604456625,
+      "moved_vertices": 130876,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "upper_arm.L": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.3251874911309937,
+      "mean_delta": 0.016892558614650322,
+      "moved_vertices": 79257,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "forearm.L": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.17164677061882203,
+      "mean_delta": 0.005938899048887268,
+      "moved_vertices": 61094,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "hand.L": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.06816173745263349,
+      "mean_delta": 0.0016791627287066808,
+      "moved_vertices": 44744,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "upper_arm.R": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.3073206880437557,
+      "mean_delta": 0.0163694559377841,
+      "moved_vertices": 75096,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "forearm.R": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.16436527758979602,
+      "mean_delta": 0.006019583945547643,
+      "moved_vertices": 54787,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "hand.R": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.06830768157710763,
+      "mean_delta": 0.0017256468497982066,
+      "moved_vertices": 38595,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "thigh.L": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.2514341465259146,
+      "mean_delta": 0.01200838517906611,
+      "moved_vertices": 67244,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "shin.L": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.14112572796585693,
+      "mean_delta": 0.005648651984946211,
+      "moved_vertices": 57386,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "foot.L": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.09829040869801647,
+      "mean_delta": 0.0020486652405702836,
+      "moved_vertices": 34306,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "thigh.R": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.2620022327356625,
+      "mean_delta": 0.015342610935443987,
+      "moved_vertices": 80627,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "shin.R": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.14796973971749758,
+      "mean_delta": 0.006692128139250658,
+      "moved_vertices": 64591,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "foot.R": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.08869768495849908,
+      "mean_delta": 0.0023074048428874143,
+      "moved_vertices": 40731,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "tail.001": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.2834071185144908,
+      "mean_delta": 0.031956274640899694,
+      "moved_vertices": 161058,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "tail.002": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.3065978220812204,
+      "mean_delta": 0.03559902166267688,
+      "moved_vertices": 157482,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "tail.003": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.19829298382195376,
+      "mean_delta": 0.014726458911857119,
+      "moved_vertices": 121375,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "tail.004": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.10963465913570596,
+      "mean_delta": 0.003746183588836529,
+      "moved_vertices": 75773,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "ear.L": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.04194773061015433,
+      "mean_delta": 0.0003533334675715254,
+      "moved_vertices": 12871,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "ear.R": {
+      "exists": true,
+      "has_weights": true,
+      "real_deform": true,
+      "max_delta": 0.03794300673017993,
+      "mean_delta": 0.0002775799630318374,
+      "moved_vertices": 11632,
+      "artifact_count": 0,
+      "artifact_samples": []
+    }
+  },
+  "pose_tests": {
+    "left_arm_down": {
+      "max_delta": 0.29197903851772766,
+      "mean_delta": 0.016054293357315414,
+      "moved_vertices": 75215,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "right_arm_up": {
+      "max_delta": 0.3426213185038815,
+      "mean_delta": 0.016536650586599463,
+      "moved_vertices": 79256,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "both_arms_wide": {
+      "max_delta": 0.31343506006515826,
+      "mean_delta": 0.0253619556244077,
+      "moved_vertices": 154328,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "squat_legs": {
+      "max_delta": 0.19185504419091848,
+      "mean_delta": 0.07137923524360978,
+      "moved_vertices": 830398,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "head_neck_turn": {
+      "max_delta": 0.2174294486889455,
+      "mean_delta": 0.014165190090802637,
+      "moved_vertices": 133009,
+      "artifact_count": 0,
+      "artifact_samples": []
+    },
+    "tail_swing": {
+      "max_delta": 0.5059272810459858,
+      "mean_delta": 0.050195065980454014,
+      "moved_vertices": 160285,
+      "artifact_count": 0,
+      "artifact_samples": []
+    }
+  },
+  "materials": [
+    {
+      "material": "Material.001",
+      "uses_nodes": true,
+      "images": [
+        {
+          "node": "Image Texture",
+          "label": "BASE COLOR",
+          "image": "texture_pbr_20250901",
+          "image_exists_or_packed": true,
+          "links": [
+            {
+              "from": "Color",
+              "to_node": "Principled BSDF",
+              "to": "Base Color"
+            }
+          ]
+        },
+        {
+          "node": "Image Texture.002",
+          "label": "NORMAL MAP",
+          "image": "texture_pbr_20250901_normal",
+          "image_exists_or_packed": true,
+          "links": [
+            {
+              "from": "Color",
+              "to_node": "Normal Map",
+              "to": "Color"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocking_issues": [],
+  "status": "PASS"
+}

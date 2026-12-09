@@ -1,0 +1,11 @@
+# Replace /path/to/blender-agent-workshop with the cloned repository directory.
+[mcp_servers.blender]
+command = "uv"
+args = ["run", "--project", "/path/to/blender-agent-workshop/integrations/blender_mcp", "--frozen", "python", "/path/to/blender-agent-workshop/integrations/blender_mcp/launch.py"]
+startup_timeout_sec = 60
+tool_timeout_sec = 180
+
+[mcp_servers.blender.env]
+BLENDER_HOST = "127.0.0.1"
+BLENDER_PORT = "9876"
+DISABLE_TELEMETRY = "true"

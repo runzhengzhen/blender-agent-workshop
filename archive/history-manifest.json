@@ -1,0 +1,999 @@
+{
+  "note": "Historical source and engineering records; preserved findings are not new validation results. Paths sanitized. No user photos or model binaries.",
+  "files": [
+    {
+      "path": "archive/mocap/reports/arm_reassign_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "ecb52f40fd923ec116ea3c7fda48437ae2a35757eaa20bde9ee89acf3eeeb8ac",
+      "sanitized": true,
+      "published_sha256": "69df5b2429540249050fd9f15ff33188eedb7703298e4d33efa0c7d72a3c2c69"
+    },
+    {
+      "path": "archive/mocap/reports/diag_coord_align.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "f6d83a909a85fe4be5323c1980b72726fe85d9930765221ec6a564266cb87858",
+      "sanitized": true,
+      "published_sha256": "f6d83a909a85fe4be5323c1980b72726fe85d9930765221ec6a564266cb87858"
+    },
+    {
+      "path": "archive/mocap/reports/diag_lasi_faces.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "2679a68bffa76202da8ae9a5bd04fb991d6509037eb38458ae1ecaed2a6821cd",
+      "sanitized": true,
+      "published_sha256": "2679a68bffa76202da8ae9a5bd04fb991d6509037eb38458ae1ecaed2a6821cd"
+    },
+    {
+      "path": "archive/mocap/reports/diag_lasi_geometry.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "076496c5fbcafb70185cc2d7978f77d5991d27f7bfc2810950210d5e98d2f429",
+      "sanitized": true,
+      "published_sha256": "076496c5fbcafb70185cc2d7978f77d5991d27f7bfc2810950210d5e98d2f429"
+    },
+    {
+      "path": "archive/mocap/reports/diag_right_hand_lasi.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "248ae18865efe37d2f9cf80aa0894a8ad1325a972725d5796c7cac6062123273",
+      "sanitized": true,
+      "published_sha256": "248ae18865efe37d2f9cf80aa0894a8ad1325a972725d5796c7cac6062123273"
+    },
+    {
+      "path": "archive/mocap/reports/diag_right_hand_mix.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "ab13be2f7a288c763e17ca62dba3552f18b874b391bc8badaf62c3bf256725ae",
+      "sanitized": true,
+      "published_sha256": "ab13be2f7a288c763e17ca62dba3552f18b874b391bc8badaf62c3bf256725ae"
+    },
+    {
+      "path": "archive/mocap/reports/diag_stretched_edges.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "c24303eb3639a1498e1598aaeb0be2be79ffa65c85dcef1de925671bdd4c38f2",
+      "sanitized": true,
+      "published_sha256": "c24303eb3639a1498e1598aaeb0be2be79ffa65c85dcef1de925671bdd4c38f2"
+    },
+    {
+      "path": "archive/mocap/reports/final_right_hand_metric.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "a45c7c2661fa58cab1afb53d57a77f0035f52cb9dd26e7aa1c4f6f50ef99348f",
+      "sanitized": true,
+      "published_sha256": "a45c7c2661fa58cab1afb53d57a77f0035f52cb9dd26e7aa1c4f6f50ef99348f"
+    },
+    {
+      "path": "archive/mocap/reports/lasi_bridge_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "dc2c3f8d74d21ecb6115237d6154ceb27b08160b96ccd8353aca242bf526c696",
+      "sanitized": true,
+      "published_sha256": "19a73219df8b34225c81f4208c396bf3fb7e5d63b8c44d4e9b52c31697e5333b"
+    },
+    {
+      "path": "archive/mocap/reports/lasi_weight_smooth_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "ffbec89aca4cc2ad48deb5bcdb31609288835ccdb67c6e23259a1dd60a2d7372",
+      "sanitized": true,
+      "published_sha256": "c85156df8be7f643fcb099be8e770509fb8f8603d0785562134a16693a283893"
+    },
+    {
+      "path": "archive/mocap/reports/mediapipe33_to_puff_skinned_map.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "b7fceb7e75e4e5e6be62a32a8246acbcbc8d09beb934640254b45fa2d3ef5aac",
+      "sanitized": true,
+      "published_sha256": "49bead57d0249333fdcb1d55a9bfae02cf781d9f6601cf5160e71ccf0f11f4e1"
+    },
+    {
+      "path": "archive/mocap/reports/mediapipe_to_puff_bone_map.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "734b1c9022fcd582510bd30f2b3861e4caabe1f115afdbad41b2a87c743dc971",
+      "sanitized": true,
+      "published_sha256": "908a4081a4a5a111a3610309cd222b3f4c47e66e2bbca80516c15dd1c7a335c5"
+    },
+    {
+      "path": "archive/mocap/reports/model53_arm_axes_inspect.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "fbac7f02ee8a62aa40fd3a1f985c81b62cd70ea71b1442de7717bf486206ada0",
+      "sanitized": true,
+      "published_sha256": "9d3faeef7c9432abd99630ca901453a11c1465920f4ff27eec62e9c52cbff507"
+    },
+    {
+      "path": "archive/mocap/reports/model53_artifact_component_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "74d7ece03224fc069de57bb1361b91ee240419f537e94dbd0dec28c08c8d19cd",
+      "sanitized": true,
+      "published_sha256": "74d7ece03224fc069de57bb1361b91ee240419f537e94dbd0dec28c08c8d19cd"
+    },
+    {
+      "path": "archive/mocap/reports/model53_boundary_after_v2.log",
+      "kind": "historical-engineering-report",
+      "source_sha256": "276ee2b569ff8c7ef9f260a925c9cd7185b6ef23b77c23bd65158b8c01ed5065",
+      "sanitized": true,
+      "published_sha256": "51e61b8cf17e1b1f8008c772f3f5298c6fead58dd2f04168d575f94ac25480a3"
+    },
+    {
+      "path": "archive/mocap/reports/model53_deformation_check.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "95709627e599c9aac1841b30ea37f672fce68297d440883925d39a1c8c7df929",
+      "sanitized": true,
+      "published_sha256": "95709627e599c9aac1841b30ea37f672fce68297d440883925d39a1c8c7df929"
+    },
+    {
+      "path": "archive/mocap/reports/model53_full_right_arm_to_left_rebuild_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "2b12261ab9fef52ac30291ee7b483a9cfddbc4fc2a7e994adbc81cd40058c43f",
+      "sanitized": true,
+      "published_sha256": "127ff6293ab07bfc5ce41a86515ab379182c9454384c827d56c73fa8199bcc83"
+    },
+    {
+      "path": "archive/mocap/reports/model53_group_bboxes.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "5daeb7eb60f8eddc2600d69253da872da8918df8c6c0307c6d9b3ef391dc6104",
+      "sanitized": true,
+      "published_sha256": "5daeb7eb60f8eddc2600d69253da872da8918df8c6c0307c6d9b3ef391dc6104"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_artifact_faces_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "9538c923574c3b1f787b595133cc3429f4df59f5e1a98bc645d536760f649383",
+      "sanitized": true,
+      "published_sha256": "9538c923574c3b1f787b595133cc3429f4df59f5e1a98bc645d536760f649383"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_demo_pose_stretch_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "6bd0fa65a8072526863392fd2efd64c3742e7153344cabba87338494a7f7e8b4",
+      "sanitized": true,
+      "published_sha256": "6bd0fa65a8072526863392fd2efd64c3742e7153344cabba87338494a7f7e8b4"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_mirrored_strut_cleanup_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "f1345c5434eab1dd3ef774b3fce0c7c9df1d0969096eeb72898d16654477b662",
+      "sanitized": true,
+      "published_sha256": "b9cac65e3f92747039e9e91a52eb7dee8e0af225d1ddf06f4212b281b9b4432c"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_pivot_line_fix_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "08bbae6fe75ba3fc9ef67033779d3bb98c75c0256e8d81dd8b25091bb22105a8",
+      "sanitized": true,
+      "published_sha256": "e5e4dd925edc581773e8a4b5050ddd5a81de6a1d1096512a3831af4215fb0b57"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_pivot_only_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "69f6212991b34301a48f54565df540c9f30e2fd51fefd116bd8481208386db55",
+      "sanitized": true,
+      "published_sha256": "bb497bdc974f69244ceda6d47da894f8a69a77c47449182298c6684a1f150948"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_pose_stretch_faces_temp_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "f5e96a3fcaa72aabf31a3f59f959023dbbc664e0bfe521790d556b745584450c",
+      "sanitized": true,
+      "published_sha256": "71574fd8966db3e06cd839cc2970528441b2e48e56f7742e71b53615ef64bd46"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_pose_stretch_faces_temp_reweight_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "054c3d17a1401734c23f8b0b07230a7a863ec4add0de5ad8abdd6341fd541268",
+      "sanitized": true,
+      "published_sha256": "054c3d17a1401734c23f8b0b07230a7a863ec4add0de5ad8abdd6341fd541268"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_relayout_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "c2d77c8d69f0dfa1c21896effca68a66918fd976777cec410175a9127b98100e",
+      "sanitized": true,
+      "published_sha256": "e7cc870c6325053d1175926021b8e5a2de556388f8e838515aa5ca6c58156705"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_rest_symmetry_fix_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "6444718e157dc77d07f76df137c33154f3cc900632563f6923a2c1cd6af5cb61",
+      "sanitized": true,
+      "published_sha256": "97cf7e4ad814a43843e14c2aaf5253979f23d25b65afe674c7bc91f1d3a0ed83"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_shoulder_bridge_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "5f0b157588901ba23c7f531aa92e9c4260bc751f9c4a34b45fa803ef65331633",
+      "sanitized": true,
+      "published_sha256": "e4ead610df54d43bc0897fbdf5d3bb118b6047c4bfa16c61eeeb1cdd212ed0f7"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_arm_stitch_and_pivot_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "c7addacd546ff69fd36876d18948b3084fd5fd016a9a994ea8ff1722b1e487d3",
+      "sanitized": true,
+      "published_sha256": "827cc82d94173facc3554697ea562f9a90a01f6b59b823c15c099dc7fa39f11b"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_component_mark_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "4bc441da6d3afb5bfdd864a8b7869978ad6d09eb29e43321a75c56363064e372",
+      "sanitized": true,
+      "published_sha256": "4bc441da6d3afb5bfdd864a8b7869978ad6d09eb29e43321a75c56363064e372"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_component_temp_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "1c7d460e8ac3801ddeeb298cf30f12dacc503c0a0936d350132bf9db0000fb33",
+      "sanitized": true,
+      "published_sha256": "1c7d460e8ac3801ddeeb298cf30f12dacc503c0a0936d350132bf9db0000fb33"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_component_temp_reweight_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "b7abfc2e7086731292e0e2daaa9944fb5b4b7f3ff38845f12a83ceb44e480f2d",
+      "sanitized": true,
+      "published_sha256": "b7abfc2e7086731292e0e2daaa9944fb5b4b7f3ff38845f12a83ceb44e480f2d"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_components_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "6d94b9cb75ed33ac6f4dfea28a1940318a0ee83454959ce23e1d15a436cf453e",
+      "sanitized": true,
+      "published_sha256": "6d94b9cb75ed33ac6f4dfea28a1940318a0ee83454959ce23e1d15a436cf453e"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_cover_temp_patch_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "c9abef1be104fd65f173f2bb01b10edff6dfda9c58d9cd4c58696e64d93bdc28",
+      "sanitized": true,
+      "published_sha256": "c9abef1be104fd65f173f2bb01b10edff6dfda9c58d9cd4c58696e64d93bdc28"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_thin_cluster_temp_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "571c9ccf23be3403699607208063c763ef1978249cac6d9482f2f9dca77f6f5f",
+      "sanitized": true,
+      "published_sha256": "571c9ccf23be3403699607208063c763ef1978249cac6d9482f2f9dca77f6f5f"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_web_components_temp_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "610c66c189fcd6f7ba81fa55939fc139eb4e9dd1eb7090e38ba69cffbf1598a6",
+      "sanitized": true,
+      "published_sha256": "610c66c189fcd6f7ba81fa55939fc139eb4e9dd1eb7090e38ba69cffbf1598a6"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_web_pose_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "d1215364ba03a585d74a8c4909b7a415c2f426d8893d8052974466d5273d89d3",
+      "sanitized": true,
+      "published_sha256": "d1215364ba03a585d74a8c4909b7a415c2f426d8893d8052974466d5273d89d3"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_armpit_web_temp_tuck_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "dde327c70653ff4a65b021fc3b31d4af722287e1b7aa100dc464dac87df364c7",
+      "sanitized": true,
+      "published_sha256": "dde327c70653ff4a65b021fc3b31d4af722287e1b7aa100dc464dac87df364c7"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_remaining_tear_sheets_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "4dfd76958ffe8fc7bc5f4fc793d2e4f07b4ddc3c5e35957c50f81b894773f0ed",
+      "sanitized": true,
+      "published_sha256": "a911c432144337c4340bace18c16bdf206f6f6a655fae050f35d9248e837b3d0"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_artifact_zone_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "70b3d9ab9967cfe815b6924919c67ff439627ad1f94a739351f97c52c8b169aa",
+      "sanitized": true,
+      "published_sha256": "70b3d9ab9967cfe815b6924919c67ff439627ad1f94a739351f97c52c8b169aa"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_boundary_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "959c8e1112232835099528956a67c16dcf6ce908ea49a6b1bc7eb09bd3c379a4",
+      "sanitized": true,
+      "published_sha256": "959c8e1112232835099528956a67c16dcf6ce908ea49a6b1bc7eb09bd3c379a4"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_bridge_double_sided_material_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "62f08703a3075191ff56ba8ecb12ef06415eb983180fcb339d96843c107db376",
+      "sanitized": true,
+      "published_sha256": "1eac45670bf041015fa273cfcb116d2775617c5a57aa91821b3fb1efc2efe909"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_collar_remove_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "b9a0dd9d77993e51b5fe9cdb6bf61981460f8eec47ea17f61b0d504e03515031",
+      "sanitized": true,
+      "published_sha256": "b9a0dd9d77993e51b5fe9cdb6bf61981460f8eec47ea17f61b0d504e03515031"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_collar_sleeve_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "f572eb6b8ef6efea83af9c3bd89d150b7dcb6f05ed166448a1c780f11bbcb186",
+      "sanitized": true,
+      "published_sha256": "0e2ec640befa34d9345c96d1241c8b473f4f69a3ad5fd1abde8330a99c0cf81c"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_components_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "a35865f24de95975e211fbc2877936af77b1a97b8f340a4b0760189f28e86786",
+      "sanitized": true,
+      "published_sha256": "a35865f24de95975e211fbc2877936af77b1a97b8f340a4b0760189f28e86786"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_continuous_bridge_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "cb4eff59a36a48d3fbc4e3d7938ea344bd4571ece5014fe7a7bf26543143cbd5",
+      "sanitized": true,
+      "published_sha256": "e5183e70a3498011cf54917e617f14d3f8df14e2135dff90bc91ae957c24b481"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_continuous_bridge_v2_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "71b404b34bf5408593c753020268bf5469cb9a075b97692a96c6c3ae9dfee38f",
+      "sanitized": true,
+      "published_sha256": "151ba16b6afa726b5499e144a0a389950caf3522e80e44d5ada71daf7a05efc2"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_cover_shell_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "04f5c1b8604d8673f95bb2ab11dbce7da3dd916dda5392fd228bf0b7149692bd",
+      "sanitized": true,
+      "published_sha256": "c61670da4554c9e90b2d1f30f9f849e8abc09c2d7ab91bd1800bfcb7e171fbcc"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_front_sleeve_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "7311ea9ec80b16982d02a7ff1dd16dec84a31a452b23479eaf4b388386f3de45",
+      "sanitized": true,
+      "published_sha256": "1f45eb92107d1368e66405b4265f7becc4e7d9baa1586f87e6758aab67149cf6"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_gap_fill_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "dc3d8abce8ba3e17b4dfe40205137db88795f24fc0b0ef1f5bbabc25ad6324b1",
+      "sanitized": true,
+      "published_sha256": "dc3d8abce8ba3e17b4dfe40205137db88795f24fc0b0ef1f5bbabc25ad6324b1"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_long_faces_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "b3725355c3cc079b1ded42ca053f4607ada1ffd21c5c8f8103159ac9d19de770",
+      "sanitized": true,
+      "published_sha256": "b3725355c3cc079b1ded42ca053f4607ada1ffd21c5c8f8103159ac9d19de770"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_residual_sleeve_cleanup_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "8049e34bd00f22e969d9847442d289be209b31d6ab2ee995805481dc1eaddae1",
+      "sanitized": true,
+      "published_sha256": "12a4356b4507b0d6feb736880de785e8ba6209ac47187e2b2ba71e0c0d46fe21"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_skinny_faces_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "ba2c961a6709bed285e57a3f1deae2599595610a0c91c359a688879f7d0fa24d",
+      "sanitized": true,
+      "published_sha256": "ba2c961a6709bed285e57a3f1deae2599595610a0c91c359a688879f7d0fa24d"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_sliver_line_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "a0e8671802884efa946fdfcaa0a9488c1b53d1750653f006a1ef22a0f8dec78b",
+      "sanitized": true,
+      "published_sha256": "a0e8671802884efa946fdfcaa0a9488c1b53d1750653f006a1ef22a0f8dec78b"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_socket_combo_temp_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "4f8313c5183dae348551c4360a7716c8017462bac3d6aab52583762b0c43422c",
+      "sanitized": true,
+      "published_sha256": "4f8313c5183dae348551c4360a7716c8017462bac3d6aab52583762b0c43422c"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_socket_replace_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "ef94d2a72be8d3b43c4c6b6a934a3df558665770a7f4e9789a8ef51a7150c9c7",
+      "sanitized": true,
+      "published_sha256": "e9509ae92605ab5c96012041c5e2aaeac1e3d9958f7915cb058413dda7a39938"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_stray_triangle_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "b184e4f73c5b0ed2dc5f9054014060f0a1481d6768d30601544b2afad0b3e64a",
+      "sanitized": true,
+      "published_sha256": "b184e4f73c5b0ed2dc5f9054014060f0a1481d6768d30601544b2afad0b3e64a"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_stray_tuck_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "eed60f0992cdfdc34e3a16b422015dac886a4b8177fb46908a1d64c26324ba60",
+      "sanitized": true,
+      "published_sha256": "eed60f0992cdfdc34e3a16b422015dac886a4b8177fb46908a1d64c26324ba60"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_transition_patch_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "376e3174e67a9008d055a851da9445befa29a047daf5449e041e6c66633dc498",
+      "sanitized": true,
+      "published_sha256": "614843f25578c56c5c342a97c27b6aaa83d3787d7bdc2cd1e20dea896f5c4a48"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_shoulder_visible_lasi_temp_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "ee6f5bc0ec811e014be663e29f0d2a81d202ea28a4b287ac24e3675225626b1e",
+      "sanitized": true,
+      "published_sha256": "ee6f5bc0ec811e014be663e29f0d2a81d202ea28a4b287ac24e3675225626b1e"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_socket_fragment_delete_keep_bridge_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "0fba7b76741395af535c10d2faf57229a18c01ac7ef10b24d6e9f155a9b262d0",
+      "sanitized": true,
+      "published_sha256": "a6b24233ca6d16a10f3dd34399a394098007652cdb8158f37e7f22046d9623b4"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_socket_right_ring_rebuild_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "5d397a5faed496741e19d5eccb8c8f1c454d198c7ce8db89c12c4f6aeab58930",
+      "sanitized": true,
+      "published_sha256": "53b8a47a6fec630a8ba4fb3e14a72aa2c9cceb09f44e0d33fdd59eecc070a0bc"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_socket_tuck_to_body_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "6cf02ec6b933ff92c558e979098bf91322e872cf4d0550c49a7eaa9c1fba3ec6",
+      "sanitized": true,
+      "published_sha256": "4577fef7653030d3f554037370be95c7ff43e6b108aafd03bcb2329b6be644c4"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_solid_socket_sleeve_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "07d97ec383a698be2b3e13901a1af115394b19603cc148d758032093d7a09c84",
+      "sanitized": true,
+      "published_sha256": "4ab2750b542e260fb0f8924d9625a73273021d98ad89a78d1e3776b29f62e91b"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_solid_socket_uv_material_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "bfe648509cdcccc4ac64dc0ea2e524500d7dbacc9739bd7a6a81a18dd1400c9f",
+      "sanitized": true,
+      "published_sha256": "bfe648509cdcccc4ac64dc0ea2e524500d7dbacc9739bd7a6a81a18dd1400c9f"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_stitch_uv_material_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "9b7ef2823d4e0cfe11eb452666dc2459784ea48b4a654f51b0122475e26c2c73",
+      "sanitized": true,
+      "published_sha256": "a2de3bf6482a38a620afd89334ad3fba6a6a99fab623dfae20f35b22626c38c6"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_upper_shoulder_cover_temp_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "d2d933479142fca7f31a20dc1f48182651f16ad971717ce5ceb980fbf7b8b0b2",
+      "sanitized": true,
+      "published_sha256": "d2d933479142fca7f31a20dc1f48182651f16ad971717ce5ceb980fbf7b8b0b2"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_upper_shoulder_dark_uv_fix_map.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "c0819b79b6a53d6ab3cc68a843bbcb25aeb38b2811ab75bb6af17a83ba9536bc",
+      "sanitized": true,
+      "published_sha256": "c0819b79b6a53d6ab3cc68a843bbcb25aeb38b2811ab75bb6af17a83ba9536bc"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_upper_shoulder_dark_uv_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "5b402e92e1c6130d9635174869e0fc2aec2935eef56bb6e55d5dbe53b2161304",
+      "sanitized": true,
+      "published_sha256": "5b402e92e1c6130d9635174869e0fc2aec2935eef56bb6e55d5dbe53b2161304"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_upper_shoulder_dark_uv_weights_temp_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "be2920029e30153d9a77f2cc0d7c3a0566499f590e886cc43711e55f7da17934",
+      "sanitized": true,
+      "published_sha256": "be2920029e30153d9a77f2cc0d7c3a0566499f590e886cc43711e55f7da17934"
+    },
+    {
+      "path": "archive/mocap/reports/model53_left_upper_shoulder_uv_faces.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "8fa84a458c49c5a50507a9f87564698c17233fedf84c0d235b2958af4606bb34",
+      "sanitized": true,
+      "published_sha256": "8fa84a458c49c5a50507a9f87564698c17233fedf84c0d235b2958af4606bb34"
+    },
+    {
+      "path": "archive/mocap/reports/model53_leg_tail_stretch_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "58abe0a85e6664cc568084b0cb5d9e624585c788fc711f9da79618c7e3068a30",
+      "sanitized": true,
+      "published_sha256": "367657c28ff88d55dbd1675faeae8781fdf44bf030844c6b32b093ee200a805a"
+    },
+    {
+      "path": "archive/mocap/reports/model53_material_gltf_fix_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sanitized": true,
+      "published_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "archive/mocap/reports/model53_material_node_check.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "54d1d338b06d3b561f971c4877077e570d355a659d864a39cfd314655f41b1d8",
+      "sanitized": true,
+      "published_sha256": "54d1d338b06d3b561f971c4877077e570d355a659d864a39cfd314655f41b1d8"
+    },
+    {
+      "path": "archive/mocap/reports/model53_mediapipe33_map.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "ef5bbdda73738fdf6d52b4fa0afbc2bcb09408c54c4a7da47699ec27290d0673",
+      "sanitized": true,
+      "published_sha256": "80346674861b7bb255768698cbd347d24417bc8c82b21ad8fdc9aaeee8a8316e"
+    },
+    {
+      "path": "archive/mocap/reports/model53_mesh_component_inspect.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "07c3d4d4b00d3f6bac6f444953570039874a806012aa57431147c009cd7ca65d",
+      "sanitized": true,
+      "published_sha256": "07c3d4d4b00d3f6bac6f444953570039874a806012aa57431147c009cd7ca65d"
+    },
+    {
+      "path": "archive/mocap/reports/model53_pose_lasi_face_candidates.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "11d04433f0f9be75520b7b723a4af2e6524e270698e1523658bf7f19c43704ca",
+      "sanitized": true,
+      "published_sha256": "11d04433f0f9be75520b7b723a4af2e6524e270698e1523658bf7f19c43704ca"
+    },
+    {
+      "path": "archive/mocap/reports/model53_probe_after_v2.log",
+      "kind": "historical-engineering-report",
+      "source_sha256": "b297404a7d0dc2f5921d5a5f79af9ebad11249fa5490be73e0e068b1826f781f",
+      "sanitized": true,
+      "published_sha256": "2bd397486992b015e510d56172482b95cb18439f176ff0b2efcfebcd02c3b165"
+    },
+    {
+      "path": "archive/mocap/reports/model53_rig_acceptance_finalize_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "96772e076375400793cef4cefe3d3d22a47999e19062896dd3d20eb4ff53b447",
+      "sanitized": true,
+      "published_sha256": "96772e076375400793cef4cefe3d3d22a47999e19062896dd3d20eb4ff53b447"
+    },
+    {
+      "path": "archive/mocap/reports/model53_rig_stress_check.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "933c3b84e542ccfecc36d35c220db72403f3323e4c7f086b9ea223586c55f167",
+      "sanitized": true,
+      "published_sha256": "f2ca8be6aade0bfe08cbe4e7c3bea72503e803ba2f0e3b07ce09633c4b1d4e2f"
+    },
+    {
+      "path": "archive/mocap/reports/model53_right_arm_mirror_rebuild_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "5483670da794ebd1c85d19eca6f6838c7bc27ab9e3dab1d027e99d1e49a4324d",
+      "sanitized": true,
+      "published_sha256": "bfd2f7fddafbe5005208360f0925915a0847a9acac4b033376fe11d10ec1b4fa"
+    },
+    {
+      "path": "archive/mocap/reports/model53_right_hand_lasi_patch_to_hand_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "e6ff63fcfccbecc6fc2b4d46683f2f3ffa261f2d33779f8ad9048ff03a4297f8",
+      "sanitized": true,
+      "published_sha256": "e6ff63fcfccbecc6fc2b4d46683f2f3ffa261f2d33779f8ad9048ff03a4297f8"
+    },
+    {
+      "path": "archive/mocap/reports/model53_right_hand_lasi_to_hand_fix_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "fa6a525b27acd0ee0fc9cdff86d28e99ee9160a55169c569b791d0de9f9bac10",
+      "sanitized": true,
+      "published_sha256": "fa6a525b27acd0ee0fc9cdff86d28e99ee9160a55169c569b791d0de9f9bac10"
+    },
+    {
+      "path": "archive/mocap/reports/model53_right_hand_lasi_weight_fix_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "8a53c5997319e79ba1f571d2a1afb739b1b1af4d4e4f63793ad78a559c6da7c0",
+      "sanitized": true,
+      "published_sha256": "8a53c5997319e79ba1f571d2a1afb739b1b1af4d4e4f63793ad78a559c6da7c0"
+    },
+    {
+      "path": "archive/mocap/reports/model53_right_hand_weighted_artifact_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "434742eff195431d9e9a84cf81679fcb010812df9036436c16adb9404252eca0",
+      "sanitized": true,
+      "published_sha256": "434742eff195431d9e9a84cf81679fcb010812df9036436c16adb9404252eca0"
+    },
+    {
+      "path": "archive/mocap/reports/model53_rigify_human_metarig_map.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "e25ce670b453633163df5bb89f0673c26d90f4189f8625674e5fe8e9381934ff",
+      "sanitized": true,
+      "published_sha256": "6cad60e058ca12f5d50554c3c250ff1c1fae65c8ff53e9197e3335d608001117"
+    },
+    {
+      "path": "archive/mocap/reports/model53_scene_objects_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "a66519e3a2d1d3df5add816c35c2b5d5911df2a7c248c49209f195a96f59c172",
+      "sanitized": true,
+      "published_sha256": "a66519e3a2d1d3df5add816c35c2b5d5911df2a7c248c49209f195a96f59c172"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_arm_weight_faces.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "f1d866a0436acdc291dc57063771ad22459bd3a7fee85dad9b6619eef8b00330",
+      "sanitized": true,
+      "published_sha256": "f1d866a0436acdc291dc57063771ad22459bd3a7fee85dad9b6619eef8b00330"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_forearm_weight_fix_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "dd22e420a1684e2a2c56d9e1c839c732a702ff4db16491ea6acbbfe1b628c558",
+      "sanitized": true,
+      "published_sha256": "650e86389bcfa38cf7a7dac04f357404d961cbea5241b40d2e8f26dee9a57bfc"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_lasi_delete_probe.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "d1215364ba03a585d74a8c4909b7a415c2f426d8893d8052974466d5273d89d3",
+      "sanitized": true,
+      "published_sha256": "d1215364ba03a585d74a8c4909b7a415c2f426d8893d8052974466d5273d89d3"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_lasi_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "48aff5399c67dfaa27a46fc68c2b0a99b776257bd9e3bedc85d57a108c415b9c",
+      "sanitized": true,
+      "published_sha256": "4a1c95533215abd4f9671eaab36e6f6dcc313b7a3654fc5ea2c533bfd83f0144"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_lasi_mixed_weight_fix_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "10fa9027e6ba5cab895a573ec276e80250fc4f654c696f22337683b4ec826c99",
+      "sanitized": true,
+      "published_sha256": "10fa9027e6ba5cab895a573ec276e80250fc4f654c696f22337683b4ec826c99"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_leak_to_spine_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "fe000ee7fc5233a261ec636bbd1f1d6309995427ea4397d00faa14f14779d8a3",
+      "sanitized": true,
+      "published_sha256": "8c4acbb51761bbb601a7120d9365b78fe4430ddd18a347d0fcae82b09ec81aba"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_patch_candidates_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "159d55ed23ee189d1aae54b86ad08cec9de40a989296b7264a9dd9312ed49eed",
+      "sanitized": true,
+      "published_sha256": "159d55ed23ee189d1aae54b86ad08cec9de40a989296b7264a9dd9312ed49eed"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_region_materials.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "89b2722e3912f06dfdaef0e65cdcae33f0a03c7dd622925cc4e76e7747c345e4",
+      "sanitized": true,
+      "published_sha256": "89b2722e3912f06dfdaef0e65cdcae33f0a03c7dd622925cc4e76e7747c345e4"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_transition_weights_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "f6dd3fed46facfc384ffff2a82a9fe8f5f65d1cfffa993f155bcca533f8a96d9",
+      "sanitized": true,
+      "published_sha256": "f6dd3fed46facfc384ffff2a82a9fe8f5f65d1cfffa993f155bcca533f8a96d9"
+    },
+    {
+      "path": "archive/mocap/reports/model53_shoulder_weight_leak_face_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "44fb800a8a2b45aaa93bf0dbf79cec6c1a86ce4e625b1d4a3b37a3747e4ca6f4",
+      "sanitized": true,
+      "published_sha256": "4453b7062cdc727edee30237aaafacc7f4fd82aadb8ea0b49ea23c81f5b15489"
+    },
+    {
+      "path": "archive/mocap/reports/model53_skinny_artifact_cleanup_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "569857551650a6d22ca66228a975f3e2e0de8ab9ab1b8b130c6d41e7d745d0ab",
+      "sanitized": true,
+      "published_sha256": "569857551650a6d22ca66228a975f3e2e0de8ab9ab1b8b130c6d41e7d745d0ab"
+    },
+    {
+      "path": "archive/mocap/reports/model53_small_triangle_node_map.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "541d35eb95f297bddb0f98bc41a3dd617c1f6f893ec02fba12910555a8489f1a",
+      "sanitized": true,
+      "published_sha256": "541d35eb95f297bddb0f98bc41a3dd617c1f6f893ec02fba12910555a8489f1a"
+    },
+    {
+      "path": "archive/mocap/reports/model53_spatial_artifact_probe.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "91fb4f980a9df5f0f1b9b5f5ac69eb19cebeff99b0a84cc42bdd37502e5002e0",
+      "sanitized": true,
+      "published_sha256": "91fb4f980a9df5f0f1b9b5f5ac69eb19cebeff99b0a84cc42bdd37502e5002e0"
+    },
+    {
+      "path": "archive/mocap/reports/model53_weight_assignment_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "856e783a2979641499c8ff2104e1315241651d6d931bc5c621c15e53abb40c90",
+      "sanitized": true,
+      "published_sha256": "856e783a2979641499c8ff2104e1315241651d6d931bc5c621c15e53abb40c90"
+    },
+    {
+      "path": "archive/mocap/reports/model53_weight_paint_refine_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "e0fe82f6c0f505e34bd3af2dfbf4dcdca1993f44c9462294929b2b08906a4668",
+      "sanitized": true,
+      "published_sha256": "e0fe82f6c0f505e34bd3af2dfbf4dcdca1993f44c9462294929b2b08906a4668"
+    },
+    {
+      "path": "archive/mocap/reports/model53_weighted_artifact_probe.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "1e1d7765730f7b31a9743b109111fc22cb34a0748e222f0d7fde89435b30ac2a",
+      "sanitized": true,
+      "published_sha256": "1e1d7765730f7b31a9743b109111fc22cb34a0748e222f0d7fde89435b30ac2a"
+    },
+    {
+      "path": "archive/mocap/reports/needle_delete_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "410d2044c9ad9456c6bf9b4504f010c0344da80c37fdb0833422cf7a77582743",
+      "sanitized": true,
+      "published_sha256": "5bc38737510e54f796d2872ac4def004a3b4cb3d61a120f3c6a9309821fd175d"
+    },
+    {
+      "path": "archive/mocap/reports/puff_step1_bone_layout.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "3b0ff4cc55846846daaadbd3e09b112ca853e706eefbf5b9360d16cae4482936",
+      "sanitized": true,
+      "published_sha256": "1ad03e4c9a4dc714a8b6af158056a37a29ba1d6cbbe4fe5daef58698f04a2c58"
+    },
+    {
+      "path": "archive/mocap/reports/puff_step2_weight_audit.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "be07389d25493535b20def1adb90e33877d31101d84d9d159776d4409009288d",
+      "sanitized": true,
+      "published_sha256": "7d8cd54e7b0e4e711f3610eb2a9adb5a246b3f58173773622a850034d7dda347"
+    },
+    {
+      "path": "archive/mocap/reports/sliver_converge_report.json",
+      "kind": "historical-engineering-report",
+      "source_sha256": "d3af08e4a77117f6734372a7a628214fc0380c6de101d165138d019b1c627c02",
+      "sanitized": true,
+      "published_sha256": "7f3e809e4f15b9a9c9e55c38cb2f06ce2c4a62c643940879902a21be4c702dfa"
+    },
+    {
+      "path": "archive/notes/cat-mocap-implementation.md",
+      "kind": "historical-development-note",
+      "source_sha256": "56f314f565fc943ecd8050342f8f12321578287a4dc17521911692d4c7f8aa87",
+      "sanitized": true,
+      "published_sha256": "d4c0507fffd5f797b00ba581605c81366e86eabcfc466d15ed3324b183b03d27"
+    },
+    {
+      "path": "archive/notes/cat-dance-dev-guide.md",
+      "kind": "historical-development-note",
+      "source_sha256": "57c5463d91f4188c8d166d0daf5b87b3cd272714258c2c5241c7e914d9b62ee0",
+      "sanitized": true,
+      "published_sha256": "896ca703546b3990b985cd51a2e519061c56899ff08d968598e518159682bb95"
+    },
+    {
+      "path": "archive/notes/motion-stack-research.md",
+      "kind": "historical-development-note",
+      "source_sha256": "f48498f9dfd2057aae396212649471a0dabd1645fcbfc28539828f7358ea523f",
+      "sanitized": true,
+      "published_sha256": "7f40b04f99454226687647a6f65d4a85a5a43b43562278149ee0220ee63083c8"
+    },
+    {
+      "path": "archive/notes/cat-dance-prd.md",
+      "kind": "historical-development-note",
+      "source_sha256": "9af849ed998c7bd1992673499a988cd0b36e2a73557dcaff76e18ff0951119fd",
+      "sanitized": true,
+      "published_sha256": "fc99dd96b58eb4bb13fef34ce44aea49c414cc787615d56e82abdc618527ec4b"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/index.html",
+      "kind": "historical-frontend-source",
+      "source_sha256": "73cb825c4d26f6fc14b7816f5d4875718ebe94ce66d6dc0c23ed630a35914d4e",
+      "sanitized": true,
+      "published_sha256": "73cb825c4d26f6fc14b7816f5d4875718ebe94ce66d6dc0c23ed630a35914d4e"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/models/mediapipe33_to_puff_skinned_map.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "b7fceb7e75e4e5e6be62a32a8246acbcbc8d09beb934640254b45fa2d3ef5aac",
+      "sanitized": true,
+      "published_sha256": "49bead57d0249333fdcb1d55a9bfae02cf781d9f6601cf5160e71ccf0f11f4e1"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/models/mediapipe_to_puff_bone_map.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "734b1c9022fcd582510bd30f2b3861e4caabe1f115afdbad41b2a87c743dc971",
+      "sanitized": true,
+      "published_sha256": "908a4081a4a5a111a3610309cd222b3f4c47e66e2bbca80516c15dd1c7a335c5"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/models/model53_bone_map.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "96cd5a13adf2645b0637b78939371b7b29d9e78aa942c97c947ed0fee317154a",
+      "sanitized": true,
+      "published_sha256": "96cd5a13adf2645b0637b78939371b7b29d9e78aa942c97c947ed0fee317154a"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/models/model53_mediapipe33_map.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "ef5bbdda73738fdf6d52b4fa0afbc2bcb09408c54c4a7da47699ec27290d0673",
+      "sanitized": true,
+      "published_sha256": "80346674861b7bb255768698cbd347d24417bc8c82b21ad8fdc9aaeee8a8316e"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/models/model53_rigify_human_metarig_map.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "e25ce670b453633163df5bb89f0673c26d90f4189f8625674e5fe8e9381934ff",
+      "sanitized": true,
+      "published_sha256": "6cad60e058ca12f5d50554c3c250ff1c1fae65c8ff53e9197e3335d608001117"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/models/puff_step2_weight_audit.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "be07389d25493535b20def1adb90e33877d31101d84d9d159776d4409009288d",
+      "sanitized": true,
+      "published_sha256": "7d8cd54e7b0e4e711f3610eb2a9adb5a246b3f58173773622a850034d7dda347"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/package-lock.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "b4f67e88585a4554c2f04d35f85e97f4db4d8d1808123c0960c22b3629a1aa44",
+      "sanitized": true,
+      "published_sha256": "b4f67e88585a4554c2f04d35f85e97f4db4d8d1808123c0960c22b3629a1aa44"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/package.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "d4045f9b6d0dcaef09343378586742152af076f504365faec1edb3711f1d7483",
+      "sanitized": true,
+      "published_sha256": "d4045f9b6d0dcaef09343378586742152af076f504365faec1edb3711f1d7483"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/src/main.js",
+      "kind": "historical-frontend-source",
+      "source_sha256": "4dc4657431a76541a7beade860f21d05ca47d211b6670e7024e03cf868a03397",
+      "sanitized": true,
+      "published_sha256": "4dc4657431a76541a7beade860f21d05ca47d211b6670e7024e03cf868a03397"
+    },
+    {
+      "path": "archive/frontend/minimal-preview/src/styles.css",
+      "kind": "historical-frontend-source",
+      "source_sha256": "5af7bb11e6ec30607bec76259509eedc29c71f03b7659a1b795cee049069c6d8",
+      "sanitized": true,
+      "published_sha256": "5af7bb11e6ec30607bec76259509eedc29c71f03b7659a1b795cee049069c6d8"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/index.html",
+      "kind": "historical-frontend-source",
+      "source_sha256": "d7cd2d4fe0224c69f85d7f720605523ba32d0d5bec9832ee9f8c48461e2d019b",
+      "sanitized": true,
+      "published_sha256": "d7cd2d4fe0224c69f85d7f720605523ba32d0d5bec9832ee9f8c48461e2d019b"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/package-lock.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "cdf4ba44c67888a7f3a7e1107993c1a4f95b0658054edace8d8949bca40c4f3a",
+      "sanitized": true,
+      "published_sha256": "cdf4ba44c67888a7f3a7e1107993c1a4f95b0658054edace8d8949bca40c4f3a"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/package.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "75080c22ae61b78c63b658dc80900df96e9fe60d3be5bd0dc31e4f5983993e8b",
+      "sanitized": true,
+      "published_sha256": "75080c22ae61b78c63b658dc80900df96e9fe60d3be5bd0dc31e4f5983993e8b"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/App.css",
+      "kind": "historical-frontend-source",
+      "source_sha256": "443a45460ab709faa3d185a924bd472bb2fe84923ef4e8949e5e74921218c7b0",
+      "sanitized": true,
+      "published_sha256": "443a45460ab709faa3d185a924bd472bb2fe84923ef4e8949e5e74921218c7b0"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/App.tsx",
+      "kind": "historical-frontend-source",
+      "source_sha256": "b20870ad1c36c2ee83d39671c1b53333943cb8053652655bd4ae72d8a8fa2579",
+      "sanitized": true,
+      "published_sha256": "b20870ad1c36c2ee83d39671c1b53333943cb8053652655bd4ae72d8a8fa2579"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/cat/ProceduralCat.tsx",
+      "kind": "historical-frontend-source",
+      "source_sha256": "537dfe7ad4a02dbc03be01cd6df6a5dc0a86bfdc1834f59718352173d8899ca2",
+      "sanitized": true,
+      "published_sha256": "537dfe7ad4a02dbc03be01cd6df6a5dc0a86bfdc1834f59718352173d8899ca2"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/cat/RealModelCat.tsx",
+      "kind": "historical-frontend-source",
+      "source_sha256": "f2778fcfb8b7f4e394a6dd28d332c204742f54db333d7f95b58ec7fea26e004c",
+      "sanitized": true,
+      "published_sha256": "f2778fcfb8b7f4e394a6dd28d332c204742f54db333d7f95b58ec7fea26e004c"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/cat/model53RigMap.ts",
+      "kind": "historical-frontend-source",
+      "source_sha256": "15e49bc0a0924c5c758a089f1a8aafe1551e559986cdbc61e05b9ecda98f44f1",
+      "sanitized": true,
+      "published_sha256": "15e49bc0a0924c5c758a089f1a8aafe1551e559986cdbc61e05b9ecda98f44f1"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/main.tsx",
+      "kind": "historical-frontend-source",
+      "source_sha256": "055735c1f2a805ceeca8a1376b884c7a8ae1b9d69ad42753b2d23b4e277bfebb",
+      "sanitized": true,
+      "published_sha256": "055735c1f2a805ceeca8a1376b884c7a8ae1b9d69ad42753b2d23b4e277bfebb"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/pose/poseService.ts",
+      "kind": "historical-frontend-source",
+      "source_sha256": "468f6fca90890458dbdac5bda4d183790a12b7d69d1cd13b54eb1e8eafbf764d",
+      "sanitized": true,
+      "published_sha256": "468f6fca90890458dbdac5bda4d183790a12b7d69d1cd13b54eb1e8eafbf764d"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/pose/poseToCatMapper.ts",
+      "kind": "historical-frontend-source",
+      "source_sha256": "c2359f9ba5b98cc7294d5a941f5c81ec3baecb3fde2045728d0e41bf99ca9d1f",
+      "sanitized": true,
+      "published_sha256": "c2359f9ba5b98cc7294d5a941f5c81ec3baecb3fde2045728d0e41bf99ca9d1f"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/rig/driverRig.ts",
+      "kind": "historical-frontend-source",
+      "source_sha256": "a203a89ec751af8a0034ce6045d368b5936b85c62d0377b4e0300a9801d26102",
+      "sanitized": true,
+      "published_sha256": "a203a89ec751af8a0034ce6045d368b5936b85c62d0377b4e0300a9801d26102"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/state/useAppStore.ts",
+      "kind": "historical-frontend-source",
+      "source_sha256": "b7b8da9d7ed36dfe1e071cdb4a00111e1a77eb751ebb8b3ea36feba4ff65f8a7",
+      "sanitized": true,
+      "published_sha256": "b7b8da9d7ed36dfe1e071cdb4a00111e1a77eb751ebb8b3ea36feba4ff65f8a7"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/styles.css",
+      "kind": "historical-frontend-source",
+      "source_sha256": "3529c769dd03f904f73b9619eb157d521db39181f247651e793f55e21bee6c43",
+      "sanitized": true,
+      "published_sha256": "3529c769dd03f904f73b9619eb157d521db39181f247651e793f55e21bee6c43"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/src/vite-env.d.ts",
+      "kind": "historical-frontend-source",
+      "source_sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+      "sanitized": true,
+      "published_sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/tsconfig.app.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "18eef6f87ef638fb29585831d4c1898a1d06b725164f01d36be48120f6afa6d7",
+      "sanitized": true,
+      "published_sha256": "18eef6f87ef638fb29585831d4c1898a1d06b725164f01d36be48120f6afa6d7"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/tsconfig.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+      "sanitized": true,
+      "published_sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/tsconfig.node.json",
+      "kind": "historical-frontend-source",
+      "source_sha256": "2fba2f25e1859f193b54edef5d2d2cd08cae2a37fab64c08699f6f8672bea2cc",
+      "sanitized": true,
+      "published_sha256": "2fba2f25e1859f193b54edef5d2d2cd08cae2a37fab64c08699f6f8672bea2cc"
+    },
+    {
+      "path": "archive/frontend/cat-mocap-web/vite.config.ts",
+      "kind": "historical-frontend-source",
+      "source_sha256": "0709465427668ae85ef999f63762d7a06fd92962363fe8cc142ad656d3548115",
+      "sanitized": true,
+      "published_sha256": "0709465427668ae85ef999f63762d7a06fd92962363fe8cc142ad656d3548115"
+    },
+    {
+      "path": "archive/sculpture/photo/measure_portrait.swift",
+      "kind": "historical-portrait-landmark-code",
+      "source_sha256": "efbed78eb44f70ab222f1822dade9ef69dfcbc5c23016280e541f6b164bdaa5a",
+      "sanitized": true,
+      "published_sha256": "efbed78eb44f70ab222f1822dade9ef69dfcbc5c23016280e541f6b164bdaa5a"
+    }
+  ]
+}

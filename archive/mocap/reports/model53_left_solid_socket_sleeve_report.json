@@ -1,0 +1,11 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_solid_socket_sleeve.blend",
+  "material_index": 7,
+  "socket": {
+    "created_vertices": 81,
+    "created_faces": 64,
+    "rows": 9,
+    "cols": 9
+  },
+  "note": "Added a wider opaque skinned shoulder socket sleeve from the red shoulder root to the mirrored left upper arm. This is intended to cover the visible broken-arm gap without shortening the arm."
+}

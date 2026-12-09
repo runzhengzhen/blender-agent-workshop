@@ -16,3 +16,7 @@ output/
 .env
 .env.*
 !*.example
+*.egg-info/
+node_modules/
+dist/
+*.tsbuildinfo

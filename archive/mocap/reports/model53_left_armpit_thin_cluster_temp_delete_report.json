@@ -1,0 +1,19 @@
+{
+  "deleted_faces": 543,
+  "faces_before": 1461346,
+  "faces_after": 1460803,
+  "selected_components": [
+    {
+      "reason": "pure_arm_splinter",
+      "face_count": 543,
+      "center": [
+        -0.200977,
+        0.582351,
+        0.072789
+      ],
+      "avg_arm_weight": 1.0,
+      "avg_torso_weight": 0.0
+    }
+  ],
+  "note": "Temporary export only; source blend is not saved."
+}

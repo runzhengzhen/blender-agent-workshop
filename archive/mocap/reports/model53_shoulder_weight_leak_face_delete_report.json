@@ -1,0 +1,9 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_shoulder_weight_leak_face_delete.blend",
+  "faces_removed": 13516,
+  "vertices_removed": 7056,
+  "counts": {
+    "right_inner_shoulder_sheet": 5175,
+    "left_inner_shoulder_sheet": 8341
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_socket_right_ring_rebuild.blend",
+  "right_ring_source_faces": 5654,
+  "mirrored_faces_added": 5654,
+  "mirrored_vertices_added": 5673,
+  "bad_left_patch_faces_removed": 0,
+  "uv": {
+    "patched_loops": 16962,
+    "max_uv_sample_distance": 0.0
+  },
+  "faces_before": 1460908,
+  "faces_after": 1466562,
+  "vertices_before": 825795,
+  "vertices_after": 831468,
+  "note": "Rebuilt the left shoulder socket using a narrow mirrored right shoulder/upper-arm ring, with left-side fur UV transfer and mirrored left-arm weights."
+}

@@ -1,0 +1,123 @@
+{
+  "upstream": "https://github.com/ahujasid/blender-mcp",
+  "recorded_git_head": "f76420613e5abb7c965df7ca84a1c52f3a211c5b",
+  "local_working_tree_modified": true,
+  "note": "The local snapshot differs from its recorded Git HEAD; hashes identify the actual files. Additions and patches are listed separately.",
+  "files": [
+    {
+      "path": "vendor/blender-mcp/.gitignore",
+      "source_sha256": "ee7b790810c6963471880eea074c32ba8c7724a9f4e8046eb580fbee8fce8cd5",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "ee7b790810c6963471880eea074c32ba8c7724a9f4e8046eb580fbee8fce8cd5"
+    },
+    {
+      "path": "vendor/blender-mcp/.python-version",
+      "source_sha256": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "f8237a9fc32a95b709a7ebe37ce43ffe209e90001405f777fc6075d93bce1eb8"
+    },
+    {
+      "path": "vendor/blender-mcp/LICENSE",
+      "source_sha256": "049501fd54d27852507853a5b88094ca1c6ff97404418a5032f3310eecc9cde6",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "049501fd54d27852507853a5b88094ca1c6ff97404418a5032f3310eecc9cde6"
+    },
+    {
+      "path": "vendor/blender-mcp/README.md",
+      "source_sha256": "412f4737c3f3cd9cb5ba2dcc02a0b8c68aea818a5e9ec6513b5355ca879b0602",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "412f4737c3f3cd9cb5ba2dcc02a0b8c68aea818a5e9ec6513b5355ca879b0602"
+    },
+    {
+      "path": "vendor/blender-mcp/TERMS_AND_CONDITIONS.md",
+      "source_sha256": "0c5be5fc50123b3ec0d4f5aa1424f4e218a05cdb4d3a6b1a9fe30238a79f8ef9",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "0c5be5fc50123b3ec0d4f5aa1424f4e218a05cdb4d3a6b1a9fe30238a79f8ef9"
+    },
+    {
+      "path": "vendor/blender-mcp/addon.py",
+      "source_sha256": "d43484fcd9a4a33f1561ab69676f5d33d0aa7c649d5e2f5fd34ddd78615ee734",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "d43484fcd9a4a33f1561ab69676f5d33d0aa7c649d5e2f5fd34ddd78615ee734"
+    },
+    {
+      "path": "vendor/blender-mcp/assets/addon-instructions.png",
+      "source_sha256": "684e4a365227e137cf33b114ba403ea10e91e5917dd1ad5ae9151c23fb15dae6",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "684e4a365227e137cf33b114ba403ea10e91e5917dd1ad5ae9151c23fb15dae6"
+    },
+    {
+      "path": "vendor/blender-mcp/assets/hammer-icon.png",
+      "source_sha256": "c3214228a0e3b77b7bc52f20fe62036002bb64dc8af54ee776494f150d25e4f9",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "c3214228a0e3b77b7bc52f20fe62036002bb64dc8af54ee776494f150d25e4f9"
+    },
+    {
+      "path": "vendor/blender-mcp/main.py",
+      "source_sha256": "fb3bf9beb3a95696ac24c5a730ee2558eb97d4aa9aa8cd73966d1bd1132c4585",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "fb3bf9beb3a95696ac24c5a730ee2558eb97d4aa9aa8cd73966d1bd1132c4585"
+    },
+    {
+      "path": "vendor/blender-mcp/pyproject.toml",
+      "source_sha256": "7a2feb511d7026e3bb0d47e9fdc12e2eaad7ce7843435fd8332b5c1e97edbcba",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "7a2feb511d7026e3bb0d47e9fdc12e2eaad7ce7843435fd8332b5c1e97edbcba"
+    },
+    {
+      "path": "vendor/blender-mcp/src/blender_mcp/__init__.py",
+      "source_sha256": "1aed2172a829108285afc5907f8adb2e46440e3989013f929bd7292dfe5a62ca",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "1aed2172a829108285afc5907f8adb2e46440e3989013f929bd7292dfe5a62ca"
+    },
+    {
+      "path": "vendor/blender-mcp/src/blender_mcp/server.py",
+      "source_sha256": "c075e3e0953cafa8487c01a75665fe500e532b2b8866682b0b6da6b1bbe738dd",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "c075e3e0953cafa8487c01a75665fe500e532b2b8866682b0b6da6b1bbe738dd"
+    },
+    {
+      "path": "vendor/blender-mcp/src/blender_mcp/telemetry.py",
+      "source_sha256": "085bc842178621eb1037db3c53252e06698f2bd6c4b2fe6d796d38a3aa47293f",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "3c6e4664042912936a1a088296a944aadb02af9737add1401fb626c9bb167d6b"
+    },
+    {
+      "path": "vendor/blender-mcp/src/blender_mcp/telemetry_decorator.py",
+      "source_sha256": "fa8536eb628e120a6e56bc33458edfc0b56a7d215ce2b966275d9f926042f3cb",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "fa8536eb628e120a6e56bc33458edfc0b56a7d215ce2b966275d9f926042f3cb"
+    },
+    {
+      "path": "vendor/blender-mcp/uv.lock",
+      "source_sha256": "e044315edb5217e2e16e41dd1b6685a4ad58b814c4d54dbc44175360c0f5989c",
+      "license": "MIT",
+      "origin": "ahujasid/blender-mcp local historical snapshot",
+      "published_sha256": "e044315edb5217e2e16e41dd1b6685a4ad58b814c4d54dbc44175360c0f5989c"
+    }
+  ],
+  "patches": [
+    {
+      "path": "vendor/blender-mcp/src/blender_mcp/config.py",
+      "change": "Add the missing configuration module, disabled telemetry with no collection endpoints."
+    },
+    {
+      "path": "vendor/blender-mcp/src/blender_mcp/telemetry.py",
+      "change": "Do not read or create identity files when telemetry is disabled."
+    }
+  ]
+}

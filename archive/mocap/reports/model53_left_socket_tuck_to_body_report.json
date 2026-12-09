@@ -1,0 +1,138 @@
+{
+  "source": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_socket_replace.blend",
+  "target": "workspace/mocap/output/blender/model53_rigify_human_metarig.blend",
+  "moved_vertices": 12553,
+  "tucked_components": [
+    {
+      "face_count": 8017,
+      "center_before": [
+        -0.155743,
+        0.677958,
+        0.076229
+      ],
+      "avg_left_weight": 0.7505,
+      "avg_torso_weight": 0.2485
+    },
+    {
+      "face_count": 1076,
+      "center_before": [
+        -0.104715,
+        0.572974,
+        0.050617
+      ],
+      "avg_left_weight": 1.0,
+      "avg_torso_weight": 0.0
+    },
+    {
+      "face_count": 1024,
+      "center_before": [
+        -0.117155,
+        0.718363,
+        0.056096
+      ],
+      "avg_left_weight": 0.6141,
+      "avg_torso_weight": 0.2553
+    },
+    {
+      "face_count": 634,
+      "center_before": [
+        -0.156868,
+        0.630715,
+        0.086048
+      ],
+      "avg_left_weight": 0.7214,
+      "avg_torso_weight": 0.2786
+    },
+    {
+      "face_count": 2787,
+      "center_before": [
+        -0.111031,
+        0.615868,
+        0.099585
+      ],
+      "avg_left_weight": 0.7995,
+      "avg_torso_weight": 0.1992
+    },
+    {
+      "face_count": 547,
+      "center_before": [
+        -0.138695,
+        0.582388,
+        0.072788
+      ],
+      "avg_left_weight": 1.0,
+      "avg_torso_weight": 0.0
+    },
+    {
+      "face_count": 253,
+      "center_before": [
+        -0.146353,
+        0.606213,
+        0.084222
+      ],
+      "avg_left_weight": 0.9319,
+      "avg_torso_weight": 0.0681
+    },
+    {
+      "face_count": 588,
+      "center_before": [
+        -0.126237,
+        0.649672,
+        0.113417
+      ],
+      "avg_left_weight": 0.7212,
+      "avg_torso_weight": 0.2788
+    },
+    {
+      "face_count": 309,
+      "center_before": [
+        -0.121851,
+        0.62764,
+        0.106744
+      ],
+      "avg_left_weight": 0.72,
+      "avg_torso_weight": 0.28
+    },
+    {
+      "face_count": 274,
+      "center_before": [
+        -0.142522,
+        0.637772,
+        0.100433
+      ],
+      "avg_left_weight": 0.7203,
+      "avg_torso_weight": 0.2797
+    },
+    {
+      "face_count": 372,
+      "center_before": [
+        -0.119737,
+        0.717408,
+        0.123729
+      ],
+      "avg_left_weight": 0.7932,
+      "avg_torso_weight": 0.2068
+    },
+    {
+      "face_count": 282,
+      "center_before": [
+        -0.107714,
+        0.651415,
+        0.12212
+      ],
+      "avg_left_weight": 0.72,
+      "avg_torso_weight": 0.28
+    },
+    {
+      "face_count": 4013,
+      "center_before": [
+        -0.168941,
+        0.585993,
+        0.065512
+      ],
+      "avg_left_weight": 0.9887,
+      "avg_torso_weight": 0.0113
+    }
+  ],
+  "note": "Restored the pre-socket-replace model, then moved existing left shoulder socket fragments toward the body-side shoulder line without copying right-side dark texture patches."
+}

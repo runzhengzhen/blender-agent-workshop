@@ -8,7 +8,7 @@
 
 ## BlenderMCP
 
-旧项目中保存过 [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp)，作者 Siddharth Ahuja，MIT License。该项目提供 MCP 服务和 Blender 插件。本仓库不重新包装或分发其源代码；安装、版本、安全与许可证以官方仓库为准。旧快照中的 6 种 Python 源文件及其 18 个副本路径只记入来源清单，不计为本仓库原创的 139 个历史脚本。
+旧项目中保存过 [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp)，作者 Siddharth Ahuja，MIT License。该项目提供 MCP 服务和 Blender 插件。本仓库按 MIT 许可证将本地快照收录到 `vendor/blender-mcp/`，保留作者、许可证和上游说明；来源及兼容补丁记录在 `integrations/blender_mcp/upstream-manifest.json`。旧快照中的 6 种 Python 源文件及其 18 个副本路径独立记入来源清单，不计为本仓库原创的 139 个历史 Python 脚本。新增的兼容配置文件属于工作台补丁。
 
 ## Poly Haven
 

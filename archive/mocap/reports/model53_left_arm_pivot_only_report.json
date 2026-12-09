@@ -1,0 +1,62 @@
+{
+  "source": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_arm_pivot_line_fix.blend",
+  "target": "workspace/mocap/output/blender/model53_rigify_human_metarig.blend",
+  "target_upper_arm_head": [
+    -0.071,
+    -0.112,
+    0.706
+  ],
+  "bones_before": {
+    "shoulder.L": {
+      "head": [
+        0.02595939114689827,
+        -0.10611443221569061,
+        0.692713737487793
+      ],
+      "tail": [
+        -0.11105474829673767,
+        -0.1097366064786911,
+        0.7101802825927734
+      ]
+    },
+    "upper_arm.L": {
+      "head": [
+        -0.11105474829673767,
+        -0.1097366064786911,
+        0.7101802825927734
+      ],
+      "tail": [
+        -0.149154931306839,
+        -0.0197540745139122,
+        0.5684216022491455
+      ]
+    }
+  },
+  "bones_after": {
+    "shoulder.L": {
+      "head": [
+        0.02595939114689827,
+        -0.10611443221569061,
+        0.692713737487793
+      ],
+      "tail": [
+        -0.07100000232458115,
+        -0.1120000034570694,
+        0.7059999704360962
+      ]
+    },
+    "upper_arm.L": {
+      "head": [
+        -0.07100000232458115,
+        -0.1120000034570694,
+        0.7059999704360962
+      ],
+      "tail": [
+        -0.149154931306839,
+        -0.0197540745139122,
+        0.5684216022491455
+      ]
+    }
+  },
+  "note": "Restored the pre-weight-paint version and applied only the left arm pivot move to the user's shoulder line."
+}

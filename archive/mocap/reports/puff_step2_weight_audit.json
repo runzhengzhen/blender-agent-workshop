@@ -1,0 +1,168 @@
+{
+  "input_blend": "workspace/mocap/output/blender/puff_mediapipe_33_skinned.blend",
+  "output_blend": "workspace/mocap/output/blender/puff_mediapipe_33_weighted.blend",
+  "output_glb": "workspace/mocap/output/frontend/models/puff_mediapipe_33_weighted.glb",
+  "removed_driver_vertex_groups": [],
+  "before": {
+    "vertex_count": 749402,
+    "polygon_count": 1498932,
+    "armature": "Puff_MediaPipe33_Cat_Armature",
+    "deform_bone_count": 22,
+    "driver_bone_count": 33,
+    "vertex_group_count": 22,
+    "deform_vertex_group_count": 22,
+    "driver_vertex_groups": [],
+    "zero_weight_vertices": 0,
+    "weighted_vertices": 749402,
+    "over_four_influence_vertices": 324991,
+    "max_influences": 8,
+    "min_weight_sum": 0.8609730042517185,
+    "max_weight_sum": 0.9999469444155693,
+    "avg_weight_sum": 0.9495991861482609,
+    "top_group_usage": [
+      [
+        "RightUpperLeg",
+        442339
+      ],
+      [
+        "Spine",
+        425346
+      ],
+      [
+        "Hips",
+        389598
+      ],
+      [
+        "Chest",
+        331482
+      ],
+      [
+        "LeftUpperLeg",
+        292479
+      ],
+      [
+        "Neck",
+        217376
+      ],
+      [
+        "RightLowerLeg",
+        166871
+      ],
+      [
+        "LeftLowerLeg",
+        142267
+      ],
+      [
+        "RightUpperArm",
+        133468
+      ],
+      [
+        "Tail_01",
+        128756
+      ],
+      [
+        "Tail_02",
+        125572
+      ],
+      [
+        "RightEar",
+        100519
+      ]
+    ],
+    "armature_modifiers": [
+      {
+        "name": "Armature",
+        "type": "ARMATURE",
+        "object": "Puff_MediaPipe33_Cat_Armature"
+      }
+    ]
+  },
+  "after": {
+    "vertex_count": 749402,
+    "polygon_count": 1498932,
+    "armature": "Puff_MediaPipe33_Cat_Armature",
+    "deform_bone_count": 22,
+    "driver_bone_count": 33,
+    "vertex_group_count": 22,
+    "deform_vertex_group_count": 22,
+    "driver_vertex_groups": [],
+    "zero_weight_vertices": 0,
+    "weighted_vertices": 749402,
+    "over_four_influence_vertices": 0,
+    "max_influences": 4,
+    "min_weight_sum": 0.9999998211860657,
+    "max_weight_sum": 1.0000001788139343,
+    "avg_weight_sum": 1.0000000001172245,
+    "top_group_usage": [
+      [
+        "Spine",
+        406962
+      ],
+      [
+        "RightUpperLeg",
+        386161
+      ],
+      [
+        "Hips",
+        347681
+      ],
+      [
+        "Chest",
+        262252
+      ],
+      [
+        "LeftUpperLeg",
+        221121
+      ],
+      [
+        "Neck",
+        164918
+      ],
+      [
+        "RightLowerLeg",
+        126677
+      ],
+      [
+        "LeftLowerLeg",
+        123880
+      ],
+      [
+        "Tail_01",
+        113685
+      ],
+      [
+        "Tail_02",
+        109758
+      ],
+      [
+        "RightUpperArm",
+        96744
+      ],
+      [
+        "RightEar",
+        76657
+      ]
+    ],
+    "armature_modifiers": [
+      {
+        "name": "Armature",
+        "type": "ARMATURE",
+        "object": "Puff_MediaPipe33_Cat_Armature"
+      }
+    ]
+  },
+  "pose_motion_check": {
+    "sample_count": 2004,
+    "max_delta": 0.13194491845750944,
+    "avg_delta": 0.003098789532256438,
+    "moving_count": 258,
+    "moves": true
+  },
+  "status": {
+    "armature_modifier_present": true,
+    "no_driver_vertex_groups": true,
+    "all_vertices_weighted": true,
+    "glTF_influence_limit_ok": true,
+    "model_moves": true
+  }
+}

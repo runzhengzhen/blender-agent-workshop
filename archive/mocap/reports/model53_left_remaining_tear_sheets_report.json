@@ -1,0 +1,35 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_remaining_tear_sheets.blend",
+  "deleted_faces": 1709,
+  "faces_before": 1439339,
+  "faces_after": 1437630,
+  "vertices_before": 816297,
+  "vertices_after": 815505,
+  "removed_components": [
+    {
+      "reason": "remaining_top_socket_flap",
+      "face_count": 1709,
+      "center": [
+        -0.129759,
+        0.738741,
+        0.105191
+      ],
+      "avg_arm_weight": 0.7041,
+      "avg_torso_weight": 0.2954,
+      "max_aspect": 9.016
+    }
+  ],
+  "kept_large_components": [
+    {
+      "face_count": 4802,
+      "center": [
+        -0.187722,
+        0.599368,
+        0.025579
+      ],
+      "avg_arm_weight": 1.0,
+      "max_aspect": 11.157
+    }
+  ],
+  "note": "Deleted only the remaining left-shoulder tear sheets/black strand lamellae while keeping the real outer upper-arm component."
+}

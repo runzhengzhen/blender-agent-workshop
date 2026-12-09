@@ -1,0 +1,11 @@
+{
+  "seed_faces": 0,
+  "deleted_faces": 0,
+  "faces_before": 1461346,
+  "faces_after": 1461346,
+  "vertices_before": 826046,
+  "vertices_after": 826046,
+  "sample_deleted": [],
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_arm_mirrored_strut_cleanup.blend",
+  "note": "Removed only the high-aspect mirrored left-arm strut faces visible under the raised arm. Arm length, shoulder root bones, weights, UVs, and materials were not rebuilt or shortened."
+}

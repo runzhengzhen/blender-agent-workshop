@@ -1,0 +1,70 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_full_right_arm_to_left_rebuild.blend",
+  "mirror_x": 0.0,
+  "left_root": [
+    -0.071,
+    -0.112,
+    0.706
+  ],
+  "mesh": {
+    "right_source_faces": 126578,
+    "left_deleted_faces": 159613,
+    "mirrored_faces_added": 126578,
+    "mirrored_vertices_added": 73807,
+    "faces_before": 1500072,
+    "faces_after": 1467037,
+    "vertices_before": 842697,
+    "vertices_after": 827726
+  },
+  "bones": {
+    "shoulder.L": {
+      "head": [
+        0.032602,
+        -0.107138,
+        0.701101
+      ],
+      "tail": [
+        -0.071,
+        -0.112,
+        0.706
+      ]
+    },
+    "upper_arm.L": {
+      "head": [
+        -0.071,
+        -0.112,
+        0.706
+      ],
+      "tail": [
+        -0.211479,
+        -0.019754,
+        0.568422
+      ]
+    },
+    "forearm.L": {
+      "head": [
+        -0.211479,
+        -0.019754,
+        0.568422
+      ],
+      "tail": [
+        -0.275155,
+        -0.044858,
+        0.471123
+      ]
+    },
+    "hand.L": {
+      "head": [
+        -0.275155,
+        -0.044858,
+        0.471123
+      ],
+      "tail": [
+        -0.253712,
+        -0.08609,
+        0.376104
+      ]
+    }
+  },
+  "note": "Deleted the old damaged left arm mesh and rebuilt it from a full mirrored copy of the right arm/root transition. Right-side weights were remapped to left-side groups and upper_arm.L starts at the red-line root."
+}

@@ -92,6 +92,12 @@ def main(argv=None):
     info.add_argument("id")
     init = subs.add_parser("init", help="Initialize a NEW workspace; never copy private assets")
     init.add_argument("path")
+    mcp = subs.add_parser("mcp", help="Print client config or check the local Blender add-on")
+    mcp.add_argument("action", choices=["config", "doctor"])
+    mcp.add_argument("--client", choices=["codex", "cursor", "claude", "vscode"], default="codex")
+    mcp.add_argument("--port", type=int, default=9876)
+    mcp.add_argument("--uv", default="uv")
+    mcp.add_argument("--details", action="store_true")
     run = subs.add_parser("run", help="Run one script, not the whole historical repair sequence")
     run.add_argument("id")
     run.add_argument("--workspace", required=True)
@@ -118,6 +124,14 @@ def main(argv=None):
             print(json.dumps(resolve_script(args.id), ensure_ascii=False, indent=2))
         elif args.command == "init":
             initialize(args.path)
+        elif args.command == "mcp":
+            from tools.mcp_setup import main as mcp_main
+            values = [args.action, "--port", str(args.port)]
+            if args.action == "config":
+                values += ["--client", args.client, "--uv", args.uv]
+            elif args.details:
+                values.append("--details")
+            mcp_main(values)
         elif args.command == "run":
             if args.threads < 1:
                 raise ValueError("--threads must be positive")

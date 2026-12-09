@@ -1,0 +1,13 @@
+{
+  "deleted_lasi_faces": 86,
+  "socket": {
+    "created_vertices": 64,
+    "created_faces": 49
+  },
+  "faces_before": 1437630,
+  "faces_after": 1437593,
+  "vertices_before": 815505,
+  "vertices_after": 815502,
+  "uv_samples": 304791,
+  "note": "Temporary GLB preview only. Deletes visible left-shoulder lasi faces and adds a skinned shoulder socket surface with smooth spine/shoulder/upper-arm weights."
+}

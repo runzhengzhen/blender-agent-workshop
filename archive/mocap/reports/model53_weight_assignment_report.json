@@ -1,0 +1,28 @@
+{
+  "mesh": "Model53_Mesh",
+  "armature": "Model53_Rigify_Human_Metarig",
+  "assigned_total_vertices": 414566,
+  "assignments": {
+    "upper_arm.L": 9128,
+    "forearm.L": 22740,
+    "hand.L": 44434,
+    "upper_arm.R": 21517,
+    "forearm.R": 12529,
+    "hand.R": 29976,
+    "thigh.L": 7471,
+    "shin.L": 14308,
+    "foot.L": 18238,
+    "toe.L": 11484,
+    "thigh.R": 15621,
+    "shin.R": 15814,
+    "foot.R": 22208,
+    "toe.R": 13999,
+    "tail.001": 10490,
+    "tail.002": 30994,
+    "tail.003": 48086,
+    "tail.004": 44571,
+    "ear.L": 11052,
+    "ear.R": 9906
+  },
+  "note": "Assigned nearest-capsule weights to limb, foot, tail, and ear bones without moving existing bones."
+}

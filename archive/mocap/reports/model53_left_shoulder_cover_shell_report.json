@@ -1,0 +1,17 @@
+{
+  "blend": "workspace/mocap/output/blender/model53_rigify_human_metarig.blend",
+  "mesh": "Model53_Mesh",
+  "center_x": 0.031161801889538765,
+  "shell": {
+    "source_faces": 35874,
+    "duplicate_faces": 35874,
+    "duplicate_vertices": 22064,
+    "faces_before": 1429262,
+    "faces_after": 1465136,
+    "vertices_before": 807675,
+    "vertices_after": 829739,
+    "outward_x_offset": 0.006,
+    "front_z_offset": 0.003
+  },
+  "note": "Covered the left shoulder seam by mirroring a textured right-shoulder shell. This patch adds faces and does not delete existing shoulder geometry."
+}

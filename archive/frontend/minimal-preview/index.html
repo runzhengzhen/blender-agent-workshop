@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puff MediaPipe Rig Check</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="viewport">
+        <div id="scene"></div>
+        <div class="view-switch">
+          <a href="/?view=front">Front</a>
+          <a href="/?view=side">Side</a>
+          <a href="/?view=top">Top</a>
+        </div>
+        <div class="pose-switch">
+          <a href="/?view=front&pose=rest">Rest</a>
+          <a href="/?view=front&pose=wave">Right Paw</a>
+          <a href="/?view=front&pose=left-paw">Left Paw</a>
+          <a href="/?view=front&pose=squat">Squat</a>
+          <a href="/?view=side&pose=tail">Tail</a>
+          <a href="/?view=front&pose=head">Head</a>
+        </div>
+      </section>
+      <aside class="panel">
+        <header>
+          <p class="eyebrow">Model53 GLB Retarget</p>
+          <h1>Step 3 Rig Export Check</h1>
+        </header>
+        <div id="status" class="status-grid"></div>
+        <section>
+          <h2>Bone Mapping</h2>
+          <div id="mapping" class="mapping-list"></div>
+        </section>
+      </aside>
+    </main>
+  </body>
+</html>

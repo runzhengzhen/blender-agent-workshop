@@ -1,0 +1,27 @@
+{
+  "model": "model53_rigify_human_metarig",
+  "armature": "Model53_Rigify_Human_Metarig",
+  "glb": "/models/model53_rigify_human_metarig.glb",
+  "mapping": "/models/model53_rigify_human_metarig_map.json",
+  "bones": {
+    "hips": "spine",
+    "spine": "spine.001",
+    "chest": "spine.002",
+    "neck": "spine.003",
+    "head": "spine.004",
+    "leftUpperArm": "upper_arm.L",
+    "leftLowerArm": "forearm.L",
+    "leftHand": "hand.L",
+    "rightUpperArm": "upper_arm.R",
+    "rightLowerArm": "forearm.R",
+    "rightHand": "hand.R",
+    "leftUpperLeg": "thigh.L",
+    "leftLowerLeg": "shin.L",
+    "leftFoot": "foot.L",
+    "rightUpperLeg": "thigh.R",
+    "rightLowerLeg": "shin.R",
+    "rightFoot": "foot.R",
+    "tail": ["tail.001", "tail.002", "tail.003", "tail.004"],
+    "ears": ["ear.L", "ear.R"]
+  }
+}

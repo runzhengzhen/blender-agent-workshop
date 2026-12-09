@@ -1,0 +1,32 @@
+{
+  "mesh": "Model53_Mesh",
+  "armature": "Model53_Rigify_Human_Metarig",
+  "assigned_vertices": 483380,
+  "influence_counts": {
+    "ear.L": 12871,
+    "ear.R": 11637,
+    "foot.L": 28100,
+    "foot.R": 30990,
+    "forearm.L": 42486,
+    "forearm.R": 28282,
+    "hand.L": 53450,
+    "hand.R": 37374,
+    "pelvis.L": 1692,
+    "pelvis.R": 2421,
+    "shin.L": 31743,
+    "shin.R": 34807,
+    "shoulder.R": 2745,
+    "tail.001": 17083,
+    "tail.002": 54625,
+    "tail.003": 90059,
+    "tail.004": 76781,
+    "thigh.L": 15045,
+    "thigh.R": 23361,
+    "toe.L": 17098,
+    "toe.R": 24577,
+    "upper_arm.L": 14707,
+    "upper_arm.R": 28794
+  },
+  "weight_bucket_count": 965,
+  "note": "Refined limb/tail/ear weights with normalized multi-bone falloff. Existing bone positions were not moved."
+}

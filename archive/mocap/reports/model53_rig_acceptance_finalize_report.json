@@ -1,0 +1,119 @@
+{
+  "mesh": "Model53_Mesh",
+  "armature": "Model53_Rigify_Human_Metarig",
+  "parenting": {
+    "mesh_parent": "Model53_Rigify_Human_Metarig",
+    "modifier_object": "Model53_Rigify_Human_Metarig"
+  },
+  "transition_weight_zones": {
+    "left_shoulder": {
+      "affected_vertices": 14829,
+      "weight_buckets": 59
+    },
+    "right_shoulder": {
+      "affected_vertices": 13174,
+      "weight_buckets": 95
+    },
+    "left_hip": {
+      "affected_vertices": 9921,
+      "weight_buckets": 165
+    },
+    "right_hip": {
+      "affected_vertices": 10595,
+      "weight_buckets": 168
+    },
+    "tail_root": {
+      "affected_vertices": 19635,
+      "weight_buckets": 163
+    },
+    "neck_base": {
+      "affected_vertices": 7060,
+      "weight_buckets": 29
+    },
+    "neck_head": {
+      "affected_vertices": 7265,
+      "weight_buckets": 28
+    }
+  },
+  "influence_limit": {
+    "limit": 4,
+    "vertices_over_limit_before": 4926,
+    "vertices_over_limit_after": 0
+  },
+  "acceptance_action": "Model53_Acceptance_Poses",
+  "acceptance_poses": [
+    {
+      "frame": 1,
+      "label": "rest",
+      "rotated_bones": []
+    },
+    {
+      "frame": 20,
+      "label": "raise_left_paw",
+      "rotated_bones": [
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L"
+      ]
+    },
+    {
+      "frame": 40,
+      "label": "raise_right_paw",
+      "rotated_bones": [
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R"
+      ]
+    },
+    {
+      "frame": 60,
+      "label": "squat",
+      "rotated_bones": [
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "spine"
+      ]
+    },
+    {
+      "frame": 80,
+      "label": "tail_swing_left",
+      "rotated_bones": [
+        "tail.001",
+        "tail.002",
+        "tail.003",
+        "tail.004"
+      ]
+    },
+    {
+      "frame": 100,
+      "label": "tail_swing_right",
+      "rotated_bones": [
+        "tail.001",
+        "tail.002",
+        "tail.003",
+        "tail.004"
+      ]
+    },
+    {
+      "frame": 120,
+      "label": "nod",
+      "rotated_bones": [
+        "spine.003",
+        "spine.004"
+      ]
+    },
+    {
+      "frame": 140,
+      "label": "head_turn",
+      "rotated_bones": [
+        "spine.003",
+        "spine.004"
+      ]
+    }
+  ],
+  "note": "Refined shoulder/hip/tail-root/neck transitions, added acceptance pose action, and parented mesh to armature."
+}

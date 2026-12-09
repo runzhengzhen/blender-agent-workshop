@@ -1,0 +1,79 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_arm_stitch_and_pivot.blend",
+  "pivot": {
+    "target_upper_arm_head": [
+      -0.071,
+      -0.112,
+      0.706
+    ],
+    "before": {
+      "shoulder.L": {
+        "head": [
+          0.02595939114689827,
+          -0.10611443221569061,
+          0.692713737487793
+        ],
+        "tail": [
+          -0.07100000232458115,
+          -0.1120000034570694,
+          0.7059999704360962
+        ]
+      },
+      "upper_arm.L": {
+        "head": [
+          -0.07100000232458115,
+          -0.1120000034570694,
+          0.7059999704360962
+        ],
+        "tail": [
+          -0.149154931306839,
+          -0.0197540745139122,
+          0.5684216022491455
+        ]
+      }
+    },
+    "after": {
+      "shoulder.L": {
+        "head": [
+          0.02595939114689827,
+          -0.10611443221569061,
+          0.692713737487793
+        ],
+        "tail": [
+          -0.07100000232458115,
+          -0.1120000034570694,
+          0.7059999704360962
+        ]
+      },
+      "upper_arm.L": {
+        "head": [
+          -0.07100000232458115,
+          -0.1120000034570694,
+          0.7059999704360962
+        ],
+        "tail": [
+          -0.149154931306839,
+          -0.0197540745139122,
+          0.5684216022491455
+        ]
+      }
+    }
+  },
+  "cleanup": {
+    "old_stitch_faces": 30,
+    "deleted_faces": 30,
+    "removed_components": []
+  },
+  "bridge": {
+    "created_vertices": 36,
+    "reused_boundary_vertices": 13,
+    "created_faces": 30,
+    "rows": 7,
+    "columns": 7
+  },
+  "faces_before": 1452147,
+  "faces_after": 1452147,
+  "vertices_before": 822171,
+  "vertices_after": 822171,
+  "note": "Removed the old overlapping left-shoulder tear sheets, rebuilt a wider skinned stitch from the red shoulder pivot line to the upper-arm root, and kept upper_arm.L starting at the red-line pivot."
+}

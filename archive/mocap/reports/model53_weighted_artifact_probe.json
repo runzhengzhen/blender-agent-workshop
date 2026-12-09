@@ -1,0 +1,98 @@
+{
+  "w0.3_zmax-0.02": {
+    "threshold": 0.3,
+    "zmax": -0.02,
+    "face_count": 2934,
+    "vertex_count": 2047
+  },
+  "w0.3_zmax0.0": {
+    "threshold": 0.3,
+    "zmax": 0.0,
+    "face_count": 10367,
+    "vertex_count": 6805
+  },
+  "w0.3_zmax0.02": {
+    "threshold": 0.3,
+    "zmax": 0.02,
+    "face_count": 22935,
+    "vertex_count": 14311
+  },
+  "w0.3_zmax0.04": {
+    "threshold": 0.3,
+    "zmax": 0.04,
+    "face_count": 36937,
+    "vertex_count": 22164
+  },
+  "w0.5_zmax-0.02": {
+    "threshold": 0.5,
+    "zmax": -0.02,
+    "face_count": 2788,
+    "vertex_count": 1943
+  },
+  "w0.5_zmax0.0": {
+    "threshold": 0.5,
+    "zmax": 0.0,
+    "face_count": 9855,
+    "vertex_count": 6477
+  },
+  "w0.5_zmax0.02": {
+    "threshold": 0.5,
+    "zmax": 0.02,
+    "face_count": 21529,
+    "vertex_count": 13489
+  },
+  "w0.5_zmax0.04": {
+    "threshold": 0.5,
+    "zmax": 0.04,
+    "face_count": 34477,
+    "vertex_count": 20788
+  },
+  "w0.7_zmax-0.02": {
+    "threshold": 0.7,
+    "zmax": -0.02,
+    "face_count": 1581,
+    "vertex_count": 1154
+  },
+  "w0.7_zmax0.0": {
+    "threshold": 0.7,
+    "zmax": 0.0,
+    "face_count": 6692,
+    "vertex_count": 4469
+  },
+  "w0.7_zmax0.02": {
+    "threshold": 0.7,
+    "zmax": 0.02,
+    "face_count": 16468,
+    "vertex_count": 10471
+  },
+  "w0.7_zmax0.04": {
+    "threshold": 0.7,
+    "zmax": 0.04,
+    "face_count": 28328,
+    "vertex_count": 17209
+  },
+  "w0.9_zmax-0.02": {
+    "threshold": 0.9,
+    "zmax": -0.02,
+    "face_count": 1512,
+    "vertex_count": 1097
+  },
+  "w0.9_zmax0.0": {
+    "threshold": 0.9,
+    "zmax": 0.0,
+    "face_count": 6304,
+    "vertex_count": 4224
+  },
+  "w0.9_zmax0.02": {
+    "threshold": 0.9,
+    "zmax": 0.02,
+    "face_count": 15722,
+    "vertex_count": 10041
+  },
+  "w0.9_zmax0.04": {
+    "threshold": 0.9,
+    "zmax": 0.04,
+    "face_count": 27265,
+    "vertex_count": 16623
+  }
+}

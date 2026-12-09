@@ -1,0 +1,13 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_leg_tail_stretch_delete.blend",
+  "poses": {
+    "thigh.L": 436,
+    "thigh.R": 413,
+    "tail.001": 1442,
+    "tail.002": 1760,
+    "squat_legs": 259,
+    "tail_swing": 1773
+  },
+  "unique_faces_removed": 2630,
+  "vertices_removed": 176
+}

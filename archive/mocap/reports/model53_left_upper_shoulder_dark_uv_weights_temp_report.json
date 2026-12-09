@@ -1,0 +1,6 @@
+{
+  "patched_faces": 209,
+  "patched_loops": 627,
+  "reweighted_vertices": 171,
+  "note": "Temporary GLB preview only. Reassigned dark left-upper-shoulder UVs to nearby bright fur UVs and smoothed shoulder/root weights."
+}

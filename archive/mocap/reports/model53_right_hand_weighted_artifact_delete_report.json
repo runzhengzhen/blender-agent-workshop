@@ -1,0 +1,13 @@
+{
+  "mesh": "Model53_Mesh",
+  "target_groups": [
+    "forearm.R",
+    "hand.R"
+  ],
+  "faces_before": 1500072,
+  "faces_after": 1498560,
+  "faces_removed": 1512,
+  "vertices_before": 842697,
+  "vertices_after": 841818,
+  "vertices_removed": 879
+}

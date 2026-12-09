@@ -1,0 +1,10 @@
+{
+  "stretch_ratio": 3.0,
+  "min_len": 0.06,
+  "rx_min": 0.12,
+  "bad_polys": 569,
+  "faces_before": 1499975,
+  "faces_after": 1499406,
+  "faces_removed": 569,
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_needle_delete.blend"
+}

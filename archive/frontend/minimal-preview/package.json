@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "dev": "vite --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-basic-ssl": "^2.1.0",
+    "vite": "^7.1.5",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,29 @@
+{
+  "mesh": "Model53_Mesh",
+  "boundary_edges_selected": 23577,
+  "new_faces": 751,
+  "faces_before": 1463163,
+  "faces_after": 1463914,
+  "edges_before": 2291274,
+  "edges_after": 2291274,
+  "verts_before": 827316,
+  "verts_after": 827316,
+  "guide_points": {
+    "shoulder_head": [
+      0.025959,
+      0.692714,
+      0.106114
+    ],
+    "upper_head": [
+      -0.111055,
+      0.71018,
+      0.109736
+    ],
+    "upper_tail": [
+      -0.149155,
+      0.568422,
+      0.019754
+    ]
+  },
+  "note": "Filled boundary edges only around the mirrored left shoulder/upper-arm seam."
+}

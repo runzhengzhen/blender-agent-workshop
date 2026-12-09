@@ -1,0 +1,1465 @@
+{
+  "deleted_faces": 438,
+  "faces_before": 1461383,
+  "faces_after": 1460945,
+  "vertices_before": 826062,
+  "vertices_after": 825811,
+  "rounds": [
+    {
+      "round": 1,
+      "deleted_faces": 438,
+      "faces_before": 1461383,
+      "faces_after": 1460945,
+      "vertices_before": 826062,
+      "vertices_after": 825811
+    },
+    {
+      "round": 2,
+      "deleted_faces": 0
+    }
+  ],
+  "sample_deleted": [
+    {
+      "face": 1380324,
+      "rest_center": [
+        -0.228976,
+        0.625253,
+        -0.005317
+      ],
+      "posed_center": [
+        -0.216681,
+        0.707232,
+        0.052175
+      ],
+      "longest": 0.304131,
+      "aspect": 65.384,
+      "area": 2.13e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1370529,
+      "rest_center": [
+        -0.164263,
+        0.543339,
+        0.038609
+      ],
+      "posed_center": [
+        -0.211976,
+        0.693619,
+        0.142579
+      ],
+      "longest": 0.285023,
+      "aspect": 44.353,
+      "area": 5.2e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380965,
+      "rest_center": [
+        -0.227908,
+        0.643992,
+        0.010816
+      ],
+      "posed_center": [
+        -0.187984,
+        0.793172,
+        0.114246
+      ],
+      "longest": 0.278204,
+      "aspect": 58.758,
+      "area": 1.46e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1381372,
+      "rest_center": [
+        -0.227924,
+        0.650313,
+        0.01623
+      ],
+      "posed_center": [
+        -0.204981,
+        0.722476,
+        0.066058
+      ],
+      "longest": 0.273075,
+      "aspect": 113.944,
+      "area": 1.06e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1381169,
+      "rest_center": [
+        -0.227926,
+        0.65203,
+        0.018001
+      ],
+      "posed_center": [
+        -0.180184,
+        0.794566,
+        0.116255
+      ],
+      "longest": 0.271265,
+      "aspect": 344.483,
+      "area": 8.2e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1381228,
+      "rest_center": [
+        -0.228047,
+        0.651479,
+        0.017765
+      ],
+      "posed_center": [
+        -0.180753,
+        0.794594,
+        0.116477
+      ],
+      "longest": 0.271265,
+      "aspect": 189.687,
+      "area": 6.5e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380697,
+      "rest_center": [
+        -0.227589,
+        0.651965,
+        0.016999
+      ],
+      "posed_center": [
+        -0.203725,
+        0.723147,
+        0.066058
+      ],
+      "longest": 0.271053,
+      "aspect": 195.405,
+      "area": 1.41e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1381373,
+      "rest_center": [
+        -0.228054,
+        0.650805,
+        0.017091
+      ],
+      "posed_center": [
+        -0.181696,
+        0.79473,
+        0.116434
+      ],
+      "longest": 0.271039,
+      "aspect": 189.571,
+      "area": 6.4e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380500,
+      "rest_center": [
+        -0.227372,
+        0.652661,
+        0.017201
+      ],
+      "posed_center": [
+        -0.203508,
+        0.723844,
+        0.06626
+      ],
+      "longest": 0.271024,
+      "aspect": 119.459,
+      "area": 1.54e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380598,
+      "rest_center": [
+        -0.227601,
+        0.6534,
+        0.018652
+      ],
+      "posed_center": [
+        -0.179169,
+        0.79517,
+        0.116306
+      ],
+      "longest": 0.269276,
+      "aspect": 125.072,
+      "area": 1.45e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380554,
+      "rest_center": [
+        -0.227382,
+        0.65409,
+        0.018891
+      ],
+      "posed_center": [
+        -0.202815,
+        0.724678,
+        0.067486
+      ],
+      "longest": 0.269276,
+      "aspect": 121.316,
+      "area": 1.46e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380555,
+      "rest_center": [
+        -0.227604,
+        0.654533,
+        0.020023
+      ],
+      "posed_center": [
+        -0.178162,
+        0.795435,
+        0.117
+      ],
+      "longest": 0.267388,
+      "aspect": 277.483,
+      "area": 6.4e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380641,
+      "rest_center": [
+        -0.227377,
+        0.655202,
+        0.020255
+      ],
+      "posed_center": [
+        -0.17751,
+        0.795369,
+        0.116649
+      ],
+      "longest": 0.267388,
+      "aspect": 174.967,
+      "area": 1.34e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380503,
+      "rest_center": [
+        -0.226922,
+        0.655868,
+        0.019928
+      ],
+      "posed_center": [
+        -0.20193,
+        0.72572,
+        0.067941
+      ],
+      "longest": 0.267039,
+      "aspect": 122.833,
+      "area": 1.35e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380498,
+      "rest_center": [
+        -0.226656,
+        0.657019,
+        0.020772
+      ],
+      "posed_center": [
+        -0.201664,
+        0.726872,
+        0.068784
+      ],
+      "longest": 0.264935,
+      "aspect": 110.903,
+      "area": 1.55e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380499,
+      "rest_center": [
+        -0.22688,
+        0.657017,
+        0.021339
+      ],
+      "posed_center": [
+        -0.176591,
+        0.796444,
+        0.117147
+      ],
+      "longest": 0.262861,
+      "aspect": 269.594,
+      "area": 6.4e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380483,
+      "rest_center": [
+        -0.226657,
+        0.657919,
+        0.022009
+      ],
+      "posed_center": [
+        -0.175487,
+        0.796225,
+        0.116934
+      ],
+      "longest": 0.262861,
+      "aspect": 104.315,
+      "area": 9.7e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380564,
+      "rest_center": [
+        -0.226218,
+        0.658951,
+        0.022316
+      ],
+      "posed_center": [
+        -0.200346,
+        0.727682,
+        0.069445
+      ],
+      "longest": 0.262795,
+      "aspect": 142.688,
+      "area": 7.9e-07,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380703,
+      "rest_center": [
+        -0.22601,
+        0.660324,
+        0.023825
+      ],
+      "posed_center": [
+        -0.172902,
+        0.796208,
+        0.116843
+      ],
+      "longest": 0.261314,
+      "aspect": 202.038,
+      "area": 1.38e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380540,
+      "rest_center": [
+        -0.226237,
+        0.659542,
+        0.023255
+      ],
+      "posed_center": [
+        -0.173849,
+        0.796419,
+        0.117056
+      ],
+      "longest": 0.261314,
+      "aspect": 125.028,
+      "area": 1.27e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380542,
+      "rest_center": [
+        -0.225562,
+        0.660787,
+        0.023307
+      ],
+      "posed_center": [
+        -0.19897,
+        0.728526,
+        0.069653
+      ],
+      "longest": 0.260982,
+      "aspect": 143.85,
+      "area": 1.58e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380530,
+      "rest_center": [
+        -0.225336,
+        0.661683,
+        0.024096
+      ],
+      "posed_center": [
+        -0.171969,
+        0.796637,
+        0.116371
+      ],
+      "longest": 0.259253,
+      "aspect": 167.776,
+      "area": 1.33e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380488,
+      "rest_center": [
+        -0.224883,
+        0.662239,
+        0.023768
+      ],
+      "posed_center": [
+        -0.198109,
+        0.729454,
+        0.069696
+      ],
+      "longest": 0.258955,
+      "aspect": 156.491,
+      "area": 1.25e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380487,
+      "rest_center": [
+        -0.224656,
+        0.663026,
+        0.024447
+      ],
+      "posed_center": [
+        -0.171007,
+        0.796969,
+        0.115914
+      ],
+      "longest": 0.25734,
+      "aspect": 175.588,
+      "area": 1.05e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380563,
+      "rest_center": [
+        -0.22417,
+        0.663568,
+        0.024059
+      ],
+      "posed_center": [
+        -0.197295,
+        0.730296,
+        0.069597
+      ],
+      "longest": 0.256955,
+      "aspect": 168.316,
+      "area": 1.1e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380615,
+      "rest_center": [
+        -0.223943,
+        0.664462,
+        0.024968
+      ],
+      "posed_center": [
+        -0.169708,
+        0.797149,
+        0.115436
+      ],
+      "longest": 0.25561,
+      "aspect": 114.083,
+      "area": 1.71e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380632,
+      "rest_center": [
+        -0.223535,
+        0.664984,
+        0.024748
+      ],
+      "posed_center": [
+        -0.196175,
+        0.730943,
+        0.069678
+      ],
+      "longest": 0.255526,
+      "aspect": 175.403,
+      "area": 1.35e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380691,
+      "rest_center": [
+        -0.223095,
+        0.665713,
+        0.02473
+      ],
+      "posed_center": [
+        -0.195619,
+        0.73138,
+        0.069427
+      ],
+      "longest": 0.254108,
+      "aspect": 232.872,
+      "area": 8.4e-07,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380700,
+      "rest_center": [
+        -0.222996,
+        0.666234,
+        0.025281
+      ],
+      "posed_center": [
+        -0.19552,
+        0.731901,
+        0.069978
+      ],
+      "longest": 0.254108,
+      "aspect": 87.032,
+      "area": 1.42e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380492,
+      "rest_center": [
+        -0.223447,
+        0.665685,
+        0.025689
+      ],
+      "posed_center": [
+        -0.168612,
+        0.797311,
+        0.115316
+      ],
+      "longest": 0.254077,
+      "aspect": 299.836,
+      "area": 8.3e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380479,
+      "rest_center": [
+        -0.223148,
+        0.666822,
+        0.026698
+      ],
+      "posed_center": [
+        -0.167762,
+        0.797646,
+        0.115691
+      ],
+      "longest": 0.251892,
+      "aspect": 156.554,
+      "area": 7.9e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380489,
+      "rest_center": [
+        -0.222804,
+        0.667675,
+        0.026996
+      ],
+      "posed_center": [
+        -0.194893,
+        0.732831,
+        0.071292
+      ],
+      "longest": 0.251892,
+      "aspect": 104.297,
+      "area": 1.43e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380714,
+      "rest_center": [
+        -0.222431,
+        0.669227,
+        0.028325
+      ],
+      "posed_center": [
+        -0.16553,
+        0.797847,
+        0.115578
+      ],
+      "longest": 0.249529,
+      "aspect": 284.786,
+      "area": 3.2e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380403,
+      "rest_center": [
+        -0.222189,
+        0.669422,
+        0.027893
+      ],
+      "posed_center": [
+        -0.193626,
+        0.733589,
+        0.071406
+      ],
+      "longest": 0.249529,
+      "aspect": 229.285,
+      "area": 1.02e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380759,
+      "rest_center": [
+        -0.222693,
+        0.668418,
+        0.027842
+      ],
+      "posed_center": [
+        -0.166444,
+        0.798028,
+        0.115877
+      ],
+      "longest": 0.249499,
+      "aspect": 119.979,
+      "area": 9.8e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380452,
+      "rest_center": [
+        -0.221763,
+        0.670141,
+        0.027817
+      ],
+      "posed_center": [
+        -0.1932,
+        0.734308,
+        0.071331
+      ],
+      "longest": 0.248717,
+      "aspect": 173.379,
+      "area": 1.38e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380404,
+      "rest_center": [
+        -0.221532,
+        0.670787,
+        0.02824
+      ],
+      "posed_center": [
+        -0.192969,
+        0.734954,
+        0.071753
+      ],
+      "longest": 0.247541,
+      "aspect": 165.601,
+      "area": 1.72e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380412,
+      "rest_center": [
+        -0.22155,
+        0.671271,
+        0.029185
+      ],
+      "posed_center": [
+        -0.163985,
+        0.798558,
+        0.115378
+      ],
+      "longest": 0.246304,
+      "aspect": 81.103,
+      "area": 1.95e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380455,
+      "rest_center": [
+        -0.220958,
+        0.672239,
+        0.028986
+      ],
+      "posed_center": [
+        -0.191955,
+        0.735358,
+        0.071665
+      ],
+      "longest": 0.245951,
+      "aspect": 212.168,
+      "area": 9e-07,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380466,
+      "rest_center": [
+        -0.220434,
+        0.67371,
+        0.029736
+      ],
+      "posed_center": [
+        -0.190421,
+        0.735594,
+        0.071443
+      ],
+      "longest": 0.245395,
+      "aspect": 309.71,
+      "area": 1.89e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380453,
+      "rest_center": [
+        -0.220629,
+        0.673928,
+        0.03087
+      ],
+      "posed_center": [
+        -0.161011,
+        0.798222,
+        0.1147
+      ],
+      "longest": 0.245395,
+      "aspect": 152.869,
+      "area": 1.4e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380454,
+      "rest_center": [
+        -0.220851,
+        0.673007,
+        0.030013
+      ],
+      "posed_center": [
+        -0.162244,
+        0.798537,
+        0.114814
+      ],
+      "longest": 0.245239,
+      "aspect": 109.856,
+      "area": 1.61e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380383,
+      "rest_center": [
+        -0.220076,
+        0.674499,
+        0.029748
+      ],
+      "posed_center": [
+        -0.190063,
+        0.736383,
+        0.071455
+      ],
+      "longest": 0.24495,
+      "aspect": 127.936,
+      "area": 3.96e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380378,
+      "rest_center": [
+        -0.219985,
+        0.675553,
+        0.031272
+      ],
+      "posed_center": [
+        -0.159777,
+        0.798873,
+        0.11433
+      ],
+      "longest": 0.24317,
+      "aspect": 171.658,
+      "area": 2.95e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380389,
+      "rest_center": [
+        -0.219527,
+        0.676035,
+        0.030269
+      ],
+      "posed_center": [
+        -0.189332,
+        0.737471,
+        0.071619
+      ],
+      "longest": 0.243052,
+      "aspect": 126.222,
+      "area": 2.84e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380392,
+      "rest_center": [
+        -0.219464,
+        0.676923,
+        0.031555
+      ],
+      "posed_center": [
+        -0.189269,
+        0.738358,
+        0.072905
+      ],
+      "longest": 0.241153,
+      "aspect": 79.724,
+      "area": 2.17e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380393,
+      "rest_center": [
+        -0.219656,
+        0.677278,
+        0.032998
+      ],
+      "posed_center": [
+        -0.158804,
+        0.79961,
+        0.115274
+      ],
+      "longest": 0.239181,
+      "aspect": 140.848,
+      "area": 1.05e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380376,
+      "rest_center": [
+        -0.219322,
+        0.678244,
+        0.033276
+      ],
+      "posed_center": [
+        -0.188664,
+        0.739141,
+        0.074202
+      ],
+      "longest": 0.239181,
+      "aspect": 115.254,
+      "area": 1.4e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380386,
+      "rest_center": [
+        -0.219196,
+        0.679178,
+        0.034447
+      ],
+      "posed_center": [
+        -0.156992,
+        0.799809,
+        0.115384
+      ],
+      "longest": 0.23738,
+      "aspect": 204.517,
+      "area": 8e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380377,
+      "rest_center": [
+        -0.219385,
+        0.678525,
+        0.034096
+      ],
+      "posed_center": [
+        -0.157707,
+        0.799916,
+        0.115633
+      ],
+      "longest": 0.23738,
+      "aspect": 183.283,
+      "area": 1.02e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1380381,
+      "rest_center": [
+        -0.218883,
+        0.680016,
+        0.034473
+      ],
+      "posed_center": [
+        -0.1877,
+        0.740152,
+        0.074799
+      ],
+      "longest": 0.23735,
+      "aspect": 107.838,
+      "area": 1.07e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1380382,
+      "rest_center": [
+        -0.218936,
+        0.680353,
+        0.035389
+      ],
+      "posed_center": [
+        -0.156103,
+        0.800213,
+        0.115719
+      ],
+      "longest": 0.235612,
+      "aspect": 151.308,
+      "area": 1.07e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1378084,
+      "rest_center": [
+        -0.218743,
+        0.681096,
+        0.035789
+      ],
+      "posed_center": [
+        -0.155288,
+        0.800107,
+        0.11545
+      ],
+      "longest": 0.235612,
+      "aspect": 147.077,
+      "area": 1.06e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1378088,
+      "rest_center": [
+        -0.218348,
+        0.681937,
+        0.035267
+      ],
+      "posed_center": [
+        -0.186542,
+        0.741225,
+        0.074924
+      ],
+      "longest": 0.235545,
+      "aspect": 120.51,
+      "area": 1.28e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1378092,
+      "rest_center": [
+        -0.218121,
+        0.682893,
+        0.035763
+      ],
+      "posed_center": [
+        -0.186315,
+        0.742181,
+        0.07542
+      ],
+      "longest": 0.233972,
+      "aspect": 119.918,
+      "area": 1.69e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1378077,
+      "rest_center": [
+        -0.217987,
+        0.684149,
+        0.037193
+      ],
+      "posed_center": [
+        -0.185585,
+        0.742807,
+        0.076355
+      ],
+      "longest": 0.232805,
+      "aspect": 132.194,
+      "area": 1.2e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1378093,
+      "rest_center": [
+        -0.218257,
+        0.683032,
+        0.036708
+      ],
+      "posed_center": [
+        -0.154049,
+        0.800977,
+        0.115528
+      ],
+      "longest": 0.232805,
+      "aspect": 113.328,
+      "area": 1.39e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1378078,
+      "rest_center": [
+        -0.217974,
+        0.684596,
+        0.037873
+      ],
+      "posed_center": [
+        -0.152644,
+        0.801213,
+        0.115648
+      ],
+      "longest": 0.231517,
+      "aspect": 105.7,
+      "area": 8.6e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1378081,
+      "rest_center": [
+        -0.217601,
+        0.685935,
+        0.038032
+      ],
+      "posed_center": [
+        -0.184674,
+        0.743894,
+        0.076644
+      ],
+      "longest": 0.231517,
+      "aspect": 104.002,
+      "area": 9.3e-07,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379566,
+      "rest_center": [
+        -0.217045,
+        0.689749,
+        0.04131
+      ],
+      "posed_center": [
+        -0.18211,
+        0.745545,
+        0.078225
+      ],
+      "longest": 0.229531,
+      "aspect": 103.194,
+      "area": 1.95e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379594,
+      "rest_center": [
+        -0.217241,
+        0.68912,
+        0.041647
+      ],
+      "posed_center": [
+        -0.147965,
+        0.801434,
+        0.116045
+      ],
+      "longest": 0.229531,
+      "aspect": 100.02,
+      "area": 2.11e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1378079,
+      "rest_center": [
+        -0.217436,
+        0.686735,
+        0.038385
+      ],
+      "posed_center": [
+        -0.184508,
+        0.744694,
+        0.076997
+      ],
+      "longest": 0.229473,
+      "aspect": 348.503,
+      "area": 7e-07,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379577,
+      "rest_center": [
+        -0.217558,
+        0.68678,
+        0.039244
+      ],
+      "posed_center": [
+        -0.150784,
+        0.801751,
+        0.115725
+      ],
+      "longest": 0.229445,
+      "aspect": 191.847,
+      "area": 6.3e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1379607,
+      "rest_center": [
+        -0.217238,
+        0.687914,
+        0.039188
+      ],
+      "posed_center": [
+        -0.18374,
+        0.745222,
+        0.077288
+      ],
+      "longest": 0.229445,
+      "aspect": 132.102,
+      "area": 1.02e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1378080,
+      "rest_center": [
+        -0.217658,
+        0.686224,
+        0.038853
+      ],
+      "posed_center": [
+        -0.151454,
+        0.801846,
+        0.115846
+      ],
+      "longest": 0.22931,
+      "aspect": 199.425,
+      "area": 1.2e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1379579,
+      "rest_center": [
+        -0.217412,
+        0.687936,
+        0.040521
+      ],
+      "posed_center": [
+        -0.149573,
+        0.801762,
+        0.116105
+      ],
+      "longest": 0.228998,
+      "aspect": 81.011,
+      "area": 1.55e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1379608,
+      "rest_center": [
+        -0.217233,
+        0.688179,
+        0.039623
+      ],
+      "posed_center": [
+        -0.183735,
+        0.745488,
+        0.077723
+      ],
+      "longest": 0.228191,
+      "aspect": 212.999,
+      "area": 6.5e-07,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379567,
+      "rest_center": [
+        -0.216894,
+        0.690899,
+        0.042438
+      ],
+      "posed_center": [
+        -0.146695,
+        0.802058,
+        0.115926
+      ],
+      "longest": 0.227732,
+      "aspect": 158.139,
+      "area": 1.4e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1379572,
+      "rest_center": [
+        -0.216712,
+        0.691459,
+        0.042042
+      ],
+      "posed_center": [
+        -0.181448,
+        0.746823,
+        0.078615
+      ],
+      "longest": 0.227732,
+      "aspect": 112.214,
+      "area": 1.58e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379574,
+      "rest_center": [
+        -0.216511,
+        0.692649,
+        0.042828
+      ],
+      "posed_center": [
+        -0.181247,
+        0.748013,
+        0.079402
+      ],
+      "longest": 0.225824,
+      "aspect": 96.463,
+      "area": 1.64e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379575,
+      "rest_center": [
+        -0.216696,
+        0.692326,
+        0.043654
+      ],
+      "posed_center": [
+        -0.146044,
+        0.803099,
+        0.116842
+      ],
+      "longest": 0.223853,
+      "aspect": 188.828,
+      "area": 1.01e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1379570,
+      "rest_center": [
+        -0.21645,
+        0.69344,
+        0.043879
+      ],
+      "posed_center": [
+        -0.181062,
+        0.748851,
+        0.080493
+      ],
+      "longest": 0.223853,
+      "aspect": 152.752,
+      "area": 1.58e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1450298,
+      "rest_center": [
+        -0.160726,
+        0.57526,
+        0.071911
+      ],
+      "posed_center": [
+        -0.170589,
+        0.636834,
+        0.112455
+      ],
+      "longest": 0.223401,
+      "aspect": 45.156,
+      "area": 2.52e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379568,
+      "rest_center": [
+        -0.216205,
+        0.69572,
+        0.045858
+      ],
+      "posed_center": [
+        -0.142744,
+        0.803453,
+        0.116661
+      ],
+      "longest": 0.223263,
+      "aspect": 172.988,
+      "area": 1.13e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1379569,
+      "rest_center": [
+        -0.215909,
+        0.696609,
+        0.045361
+      ],
+      "posed_center": [
+        -0.179005,
+        0.750277,
+        0.080607
+      ],
+      "longest": 0.223263,
+      "aspect": 117.157,
+      "area": 1.95e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379576,
+      "rest_center": [
+        -0.216473,
+        0.694472,
+        0.045648
+      ],
+      "posed_center": [
+        -0.143836,
+        0.803337,
+        0.117344
+      ],
+      "longest": 0.222875,
+      "aspect": 83.881,
+      "area": 2.05e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1379571,
+      "rest_center": [
+        -0.216354,
+        0.694092,
+        0.044328
+      ],
+      "posed_center": [
+        -0.180966,
+        0.749503,
+        0.080943
+      ],
+      "longest": 0.222477,
+      "aspect": 232.957,
+      "area": 1.5e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379573,
+      "rest_center": [
+        -0.216688,
+        0.693185,
+        0.045016
+      ],
+      "posed_center": [
+        -0.145221,
+        0.803395,
+        0.11777
+      ],
+      "longest": 0.222411,
+      "aspect": 100.861,
+      "area": 4.11e-06,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    },
+    {
+      "face": 1379946,
+      "rest_center": [
+        -0.215867,
+        0.697284,
+        0.046037
+      ],
+      "posed_center": [
+        -0.178963,
+        0.750953,
+        0.081282
+      ],
+      "longest": 0.221708,
+      "aspect": 107.607,
+      "area": 1.77e-06,
+      "arm_weight": 0.3333,
+      "torso_weight": 0.6667
+    },
+    {
+      "face": 1379947,
+      "rest_center": [
+        -0.216032,
+        0.697228,
+        0.046936
+      ],
+      "posed_center": [
+        -0.141809,
+        0.8041,
+        0.117062
+      ],
+      "longest": 0.22125,
+      "aspect": 146.415,
+      "area": 5.8e-07,
+      "arm_weight": 0.6667,
+      "torso_weight": 0.3333
+    }
+  ],
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_arm_pose_stretch_cleanup.blend",
+  "note": "Saved cleanup: deleted only the left-arm faces that become extremely long/thin in the frontend raised-arm pose. The mirrored arm length and shoulder root are unchanged."
+}

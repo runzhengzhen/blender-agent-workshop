@@ -1,0 +1,178 @@
+{
+  "MP_11_LeftShoulder": {
+    "label": "left shoulder",
+    "target_bone": "upper_arm.L",
+    "target_endpoint": "head",
+    "target": "upper_arm.L.head",
+    "head": [
+      -0.09777,
+      -0.095247,
+      0.68711
+    ]
+  },
+  "MP_12_RightShoulder": {
+    "label": "right shoulder",
+    "target_bone": "upper_arm.R",
+    "target_endpoint": "head",
+    "target": "upper_arm.R.head",
+    "head": [
+      0.173378,
+      -0.109737,
+      0.71018
+    ]
+  },
+  "MP_13_LeftElbow": {
+    "label": "left elbow",
+    "target_bone": "upper_arm.L",
+    "target_endpoint": "tail",
+    "target": "upper_arm.L.tail",
+    "head": [
+      -0.167239,
+      -0.160485,
+      0.640862
+    ]
+  },
+  "MP_14_RightElbow": {
+    "label": "right elbow",
+    "target_bone": "upper_arm.R",
+    "target_endpoint": "tail",
+    "target": "upper_arm.R.tail",
+    "head": [
+      0.211479,
+      -0.019754,
+      0.568422
+    ]
+  },
+  "MP_15_LeftWrist": {
+    "label": "left wrist",
+    "target_bone": "forearm.L",
+    "target_endpoint": "tail",
+    "target": "forearm.L.tail",
+    "head": [
+      -0.192564,
+      -0.267123,
+      0.793785
+    ]
+  },
+  "MP_16_RightWrist": {
+    "label": "right wrist",
+    "target_bone": "forearm.R",
+    "target_endpoint": "tail",
+    "target": "forearm.R.tail",
+    "head": [
+      0.275155,
+      -0.044858,
+      0.471123
+    ]
+  },
+  "MP_23_LeftHip": {
+    "label": "left hip",
+    "target_bone": "thigh.L",
+    "target_endpoint": "head",
+    "target": "thigh.L.head",
+    "head": [
+      -0.033451,
+      0.046977,
+      0.404592
+    ]
+  },
+  "MP_24_RightHip": {
+    "label": "right hip",
+    "target_bone": "thigh.R",
+    "target_endpoint": "head",
+    "target": "thigh.R.head",
+    "head": [
+      0.110213,
+      0.078249,
+      0.414646
+    ]
+  },
+  "MP_25_LeftKnee": {
+    "label": "left knee",
+    "target_bone": "thigh.L",
+    "target_endpoint": "tail",
+    "target": "thigh.L.tail",
+    "head": [
+      -0.057888,
+      -0.049109,
+      0.262965
+    ]
+  },
+  "MP_26_RightKnee": {
+    "label": "right knee",
+    "target_bone": "thigh.R",
+    "target_endpoint": "tail",
+    "target": "thigh.R.tail",
+    "head": [
+      0.16052,
+      -0.016578,
+      0.257638
+    ]
+  },
+  "MP_27_LeftAnkle": {
+    "label": "left ankle",
+    "target_bone": "shin.L",
+    "target_endpoint": "tail",
+    "target": "shin.L.tail",
+    "head": [
+      -0.022615,
+      0.077425,
+      0.123586
+    ]
+  },
+  "MP_28_RightAnkle": {
+    "label": "right ankle",
+    "target_bone": "shin.R",
+    "target_endpoint": "tail",
+    "target": "shin.R.tail",
+    "head": [
+      0.11026,
+      0.07992,
+      0.121576
+    ]
+  },
+  "MP_29_LeftHeel": {
+    "label": "left heel",
+    "target_bone": "foot.L",
+    "target_endpoint": "head",
+    "target": "foot.L.head",
+    "head": [
+      -0.022615,
+      0.077425,
+      0.123586
+    ]
+  },
+  "MP_30_RightHeel": {
+    "label": "right heel",
+    "target_bone": "foot.R",
+    "target_endpoint": "head",
+    "target": "foot.R.head",
+    "head": [
+      0.11026,
+      0.07992,
+      0.121576
+    ]
+  },
+  "MP_31_LeftFootIndex": {
+    "label": "left foot tip",
+    "target_bone": "foot.L",
+    "target_endpoint": "tail",
+    "target": "foot.L.tail",
+    "head": [
+      -0.042453,
+      -0.028607,
+      0.044873
+    ]
+  },
+  "MP_32_RightFootIndex": {
+    "label": "right foot tip",
+    "target_bone": "foot.R",
+    "target_endpoint": "tail",
+    "target": "foot.R.tail",
+    "head": [
+      0.172991,
+      0.026105,
+      0.03521
+    ]
+  }
+}

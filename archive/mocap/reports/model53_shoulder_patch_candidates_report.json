@@ -1,0 +1,25 @@
+{
+  "cases": {
+    "tight": {
+      "face_count": 13469,
+      "material_counts": {
+        "0": 13469
+      }
+    },
+    "medium": {
+      "face_count": 35902,
+      "material_counts": {
+        "0": 35902
+      }
+    },
+    "wide": {
+      "face_count": 55920,
+      "material_counts": {
+        "0": 55920
+      }
+    }
+  },
+  "materials": [
+    "Material.001"
+  ]
+}

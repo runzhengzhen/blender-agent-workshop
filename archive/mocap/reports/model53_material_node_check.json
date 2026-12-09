@@ -1,0 +1,32 @@
+[
+  {
+    "material": "Material.001",
+    "image_texture_node_count": 2,
+    "image_texture_nodes": [
+      {
+        "node": "Image Texture",
+        "label": "BASE COLOR",
+        "image": "texture_pbr_20250901",
+        "links": [
+          {
+            "from_socket": "Color",
+            "to_node": "Principled BSDF",
+            "to_socket": "Base Color"
+          }
+        ]
+      },
+      {
+        "node": "Image Texture.002",
+        "label": "NORMAL MAP",
+        "image": "texture_pbr_20250901_normal",
+        "links": [
+          {
+            "from_socket": "Color",
+            "to_node": "Normal Map",
+            "to_socket": "Color"
+          }
+        ]
+      }
+    ]
+  }
+]

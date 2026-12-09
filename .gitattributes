@@ -1,0 +1,2 @@
+# Preserve upstream snapshot formatting while reviewing our own files normally.
+vendor/blender-mcp/** -whitespace

@@ -1,24 +1,26 @@
 # Blender Agent Workshop
 
-**把 agent 控制 Blender 时积累的建模、动捕绑定、权重修复和渲染脚本，整理成一个能查、能读、能复用的工作台。**
+### Blender 创作工作台
 
-139 个去重后的历史脚本，来自 2026 年 6 月至 12 月的实际项目；统一命令行入口、独立工作目录、完整脚本索引，以及不依赖个人素材的可运行示例。
+**用脚本和 AI Agent 完成建模、角色绑定、场景搭建与渲染。**
 
-![用公开合成轮廓生成的旋转曲面](docs/lathe-preview.png)
+Blender Agent Workshop 把创作脚本、MCP 接入、素材管理和场景检查放在同一个工作目录流程里：从一个可运行的模型开始，逐步构建自己的 Blender 工程，也可以连接 Codex、Cursor 或 Claude，在对话中操作 Blender。
 
-*上图由仓库自带的合成花瓶轮廓和 Blender 脚本生成，不使用照片或外部模型。*
+![Blender 工作台生成的旋转曲面](docs/lathe-preview.png)
 
-## 三条工作流
+*内置示例：通过轮廓数据生成旋转曲面，完成材质、灯光、相机和渲染。*
 
-- **动捕与角色修复 · 123 个脚本**：MediaPipe 33 点、骨架布局、Rigify metarig、权重分配、肩部／手部变形检查、几何修复和 glTF 导出。
-- **程序化场景 · 10 个脚本**：山谷、林间小径、植被布置、扫描材质、灯光、多轮细化和渲染交付。
-- **连续侧影 · 6 个脚本**：旋转曲面雕塑、照片条件轮廓提取、材质与光照、几何一致性检查。
+## 创作模块
 
-另附两个公共入口：合成旋转曲面示例和通用场景检查器。重复源码只保留一份，不把 BlenderMCP 或其他外部工具当成原创脚本。
+- **建模与几何**：参数化旋转曲面、模型处理、拓扑与几何一致性检查。
+- **角色与动作**：骨架布局、MediaPipe 动捕映射、蒙皮权重、局部变形修复与 glTF 导出。
+- **场景与渲染**：山谷、林间小径、植被布置、扫描材质、灯光与多视角交付。
+- **Agent 接入**：内置 BlenderMCP 桥接代码，提供客户端配置生成、端口检查与连接说明。
+- **工程资料**：配套前端预览代码、骨骼映射、诊断报告和技术参考，便于检查、复用与扩展。
 
-## 五分钟开始
+## 立即创建第一个模型
 
-需要 Python 3.9+ 和 Blender。公开示例已在 Blender 5.1.2 上运行验证。Python 侧的命令行入口仅用标准库；无需安装 MCP 或注册任何服务。
+准备 Python 3.9+ 与 Blender。下面的示例无需外部模型、账号或 API Key：
 
 ```bash
 git clone https://github.com/runzhengzhen/blender-agent-workshop.git
@@ -27,58 +29,86 @@ python3 workshop.py init ../blender-workspace
 python3 workshop.py run demo/lathe --workspace ../blender-workspace
 ```
 
-结果保存在 `../blender-workspace/demos/lathe/`：
+在 `../blender-workspace/demos/lathe/` 得到可编辑的 `lathe.blend`、渲染图 `preview.png` 和几何报告 `geometry-report.json`。
 
-- `lathe.blend`：可编辑场景。
-- `preview.png`：CPU 渲染预览。
-- `geometry-report.json`：闭合网格与旋转半径误差检查。
-
-若没有自动找到 Blender，设置 `BLENDER_BIN`，或增加 `--blender /path/to/blender`。macOS 默认识别标准 Applications 安装位置。
-
-低负载预览或只生成几何：
+未自动找到 Blender 时，设置 `BLENDER_BIN` 或传入 `--blender /path/to/blender`。macOS 可识别标准 Applications 安装位置。
 
 ```bash
+# 快速预览
 python3 workshop.py run demo/lathe --workspace ../blender-workspace -- --resolution 256 --samples 8
-python3 workshop.py run demo/lathe --workspace ../blender-workspace -- --no-render
+
+# 检查生成的场景
 python3 workshop.py run demo/inspect --workspace ../blender-workspace --input ../blender-workspace/demos/lathe/lathe.blend
 ```
 
-## 找到并运行某个历史脚本
+## 连接 AI Agent
+
+MCP 桥接需要 Python 3.10+ 和 [uv](https://docs.astral.sh/uv/)。先准备本地服务环境：
+
+```bash
+uv sync --project integrations/blender_mcp --frozen
+python3 workshop.py mcp config --client codex
+```
+
+再在 Blender 中安装并启用 `vendor/blender-mcp/addon.py`，点击侧栏的连接按钮，将生成的配置合并到客户端，重启连接。可选择 `--client cursor`、`claude` 或 `vscode`。
+
+```bash
+python3 workshop.py mcp doctor
+```
+
+完整步骤、各客户端配置、连通性分层和常见问题见 **[Agent 接入指南](docs/mcp-setup.md)**。配置命令只输出文本，不修改已有设置；自带启动器关闭遥测。
+
+## 选择创作工具
 
 ```bash
 python3 workshop.py list --group mocap
+python3 workshop.py list --group landscape
+python3 workshop.py list --group sculpture
 python3 workshop.py show mocap/check_model53_deformation
+```
+
+选好工具后，可以先看命令，再执行：
+
+```bash
 python3 workshop.py run mocap/check_model53_deformation --workspace ../blender-workspace --dry-run
 ```
 
-先看 [工作流与输入约定](docs/workflows.md) 和 [完整脚本目录](docs/catalog.md)。`--dry-run` 只打印命令，不执行脚本。使用 `--` 把参数传给脚本；它不是运行多个步骤的分隔符。
+[工具目录](docs/catalog.md) · [创作流程与输入准备](docs/workflows.md) · [参考工程与实验资料](docs/reference-library.md)
 
-`archive/` 保留了项目特定的对象名、骨骼名、顶点选择与实验参数。**它们不是经过通用化验证的一键修复插件，也不应整目录顺序执行。** 很多 `temp_`、`delete_`、`rebuild_` 脚本是同一个问题的不同尝试。公开版已迁移本机绝对路径，但运行前仍需准备匹配的模型和前置结果。
+部分角色工具按特定骨骼名、网格结构和输入文件工作。使用前查看对应参数与前置文件，在独立工作目录中处理模型副本；不要把所有修复工具依次执行。
 
-## 给 agent 使用
+## 项目结构
 
-让 agent 先阅读 [AGENTS.md](AGENTS.md)，通过 `list`、`show` 选步骤，再在新工作目录里执行。输入 `.blend` 只接受工作目录内的副本；命令默认使用后台模式、关闭文件自动执行，并限制为 4 个线程。它是本地脚本入口，不是远程服务，也不依赖特定聊天模型。
+```text
+workshop.py                 命令行入口
+blender_workshop/            工作目录与路径管理
+examples/                   可运行示例与公开素材清单
+archive/mocap/              角色工具、映射与诊断报告
+archive/landscape/          场景创作脚本
+archive/sculpture/          旋转曲面与轮廓工具
+archive/frontend/           动捕与模型预览配套代码
+archive/notes/              工程参考
+integrations/blender_mcp/   接入配置、启动器与版本记录
+vendor/blender-mcp/         带上游许可证的 MCP 桥接代码
+tools/                      接入、检查与发布辅助工具
+```
 
-如果需要通过 MCP 操控正在打开的 Blender，可另行安装 [上游 BlenderMCP](https://github.com/ahujasid/blender-mcp)。本项目重点是复用工作脚本；MCP 安装与连接请遵循上游文档。
+## 文档与开发
 
-## 发布范围与来源
-
-- 289 个本地脚本路径 → 146 种源码内容；其中 139 种属于这里的项目脚本。
-- 其余 6 种为 BlenderMCP 上游源码，1 种为已安装的外部预演工具；仅记录来源，不随仓库重新分发。
-- 139 个脚本保留原算法，做了工作目录迁移和少量入口适配；原始文件摘要与重复数量见 [catalog.json](catalog.json)。
-- 不包含个人照片、测点、聊天、模型工程和凭据。场景扫描素材通过公开下载清单另行获取。
-
-阅读 [第三方来源](THIRD_PARTY.md)、[迁移说明](docs/portability.md) 和 [验证范围](docs/validation.md)。本仓库代码采用 [MIT License](LICENSE)。
-
-## 开发检查
+- [Agent 接入](docs/mcp-setup.md)
+- [建模、角色与场景工作流](docs/workflows.md)
+- [工具目录](docs/catalog.md)
+- [工程资料索引](docs/reference-library.md)
+- [运行与验证范围](docs/validation.md)
+- [第三方许可证](THIRD_PARTY.md)
 
 ```bash
 python3 tools/check_release.py
 python3 -m unittest discover -s tests -v
 ```
 
-CI 运行 Python 静态与工作目录检查，不下载 Blender 或素材，不代替完整场景渲染验证。
+示例建模、渲染与场景检查已在 Blender 5.1.2 验证。其他工具的模型约定、平台条件和验证范围见对应文档。项目使用 [MIT License](LICENSE)，第三方组件保留其许可证。输入素材由使用者自行准备。
 
 ---
 
-**English:** A local, agent-friendly Blender scripting workbench: 139 deduplicated historical scripts covering motion-capture rigging, mesh/weight repair, procedural landscapes and lathe sculpture. Includes a standard-library CLI, isolated workspace conventions, provenance catalog and an asset-free Blender demo. Historical scripts remain model-specific experiments; see the workflow and validation notes before running them. No personal photos, chats or original model files are distributed.
+**English:** A Blender creation workbench for modeling, rigging, scene building, rendering and AI-agent control. Includes a CLI, reusable tools, an asset-free demo, a vendored BlenderMCP bridge, client configuration helpers and technical references. See the workflow and validation documentation for model-specific requirements.

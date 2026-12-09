@@ -1,0 +1,12 @@
+{
+  "candidate_faces": 7624,
+  "component_count": 5171,
+  "selected_component_count": 0,
+  "deleted_faces": 0,
+  "faces_before": 1469446,
+  "faces_after": 1469446,
+  "vertices_before": 830420,
+  "vertices_after": 830420,
+  "selected_components": [],
+  "note": "Deleted only long, thin, boundary sliver components protruding from the left shoulder."
+}

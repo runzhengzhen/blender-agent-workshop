@@ -1,0 +1,6 @@
+{
+  "radius": 0.06,
+  "verts_near_arm": 75573,
+  "verts_reassigned": 16323,
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_arm_reassign.blend"
+}

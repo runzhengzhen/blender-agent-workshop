@@ -1,0 +1,42 @@
+{
+  "vertex_groups": [
+    "ear.L",
+    "ear.R",
+    "foot.L",
+    "foot.R",
+    "forearm.L",
+    "forearm.R",
+    "hand.L",
+    "hand.R",
+    "pelvis.L",
+    "pelvis.R",
+    "shin.L",
+    "shin.R",
+    "shoulder.L",
+    "shoulder.R",
+    "spine",
+    "spine.001",
+    "spine.002",
+    "spine.003",
+    "spine.004",
+    "spine.005",
+    "spine.006",
+    "tail.001",
+    "tail.002",
+    "tail.003",
+    "tail.004",
+    "thigh.L",
+    "thigh.R",
+    "toe.L",
+    "toe.R",
+    "upper_arm.L",
+    "upper_arm.R"
+  ],
+  "hand_center": [
+    0.266,
+    0.407,
+    0.063
+  ],
+  "spike_count": 0,
+  "spikes_top": []
+}

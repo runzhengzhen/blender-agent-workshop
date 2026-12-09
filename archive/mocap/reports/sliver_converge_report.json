@@ -1,0 +1,19 @@
+{
+  "region": {
+    "xmin": 0.1,
+    "xmax": 0.45,
+    "ymin": 0.3,
+    "ymax": 0.8,
+    "zmin": -0.2,
+    "zmax": 0.3
+  },
+  "abs_long": 0.09,
+  "aspect": 6.0,
+  "rounds_bad_counts": [
+    0
+  ],
+  "faces_before": 1499406,
+  "faces_after": 1499406,
+  "faces_removed": 0,
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_sliver_converge.blend"
+}

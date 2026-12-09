@@ -1,0 +1,9 @@
+[project]
+name = "blender-workshop-mcp-runtime"
+version = "0.2.0"
+description = "Minimal runtime for the vendored BlenderMCP bridge, without telemetry backends"
+requires-python = ">=3.10"
+dependencies = ["mcp==1.3.0", "tomli==2.2.1"]
+
+[tool.uv]
+package = false

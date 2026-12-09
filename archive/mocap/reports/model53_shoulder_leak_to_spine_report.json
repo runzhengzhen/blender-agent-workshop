@@ -1,0 +1,9 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_shoulder_leak_to_spine.blend",
+  "target": "spine.002",
+  "vertices_touched": 51362,
+  "counts": {
+    "right_body_shoulder_sheet": 13625,
+    "left_body_shoulder_sheet": 37737
+  }
+}

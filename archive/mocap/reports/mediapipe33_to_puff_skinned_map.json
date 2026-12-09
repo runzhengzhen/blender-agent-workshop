@@ -1,0 +1,2384 @@
+{
+  "schema": "puff_cat_mediapipe_33_driver_skinned_v1",
+  "source_model": "workspace/mocapbu/\u7d20\u6750/\u6ce1\u8299.fbx",
+  "cat_armature": "Puff_MediaPipe33_Cat_Armature",
+  "landmark_schema": {
+    "name": "MediaPipe Pose Landmarker",
+    "landmark_count": 33,
+    "landmarks": {
+      "NOSE": 0,
+      "LEFT_EYE_INNER": 1,
+      "LEFT_EYE": 2,
+      "LEFT_EYE_OUTER": 3,
+      "RIGHT_EYE_INNER": 4,
+      "RIGHT_EYE": 5,
+      "RIGHT_EYE_OUTER": 6,
+      "LEFT_EAR": 7,
+      "RIGHT_EAR": 8,
+      "MOUTH_LEFT": 9,
+      "MOUTH_RIGHT": 10,
+      "LEFT_SHOULDER": 11,
+      "RIGHT_SHOULDER": 12,
+      "LEFT_ELBOW": 13,
+      "RIGHT_ELBOW": 14,
+      "LEFT_WRIST": 15,
+      "RIGHT_WRIST": 16,
+      "LEFT_PINKY": 17,
+      "RIGHT_PINKY": 18,
+      "LEFT_INDEX": 19,
+      "RIGHT_INDEX": 20,
+      "LEFT_THUMB": 21,
+      "RIGHT_THUMB": 22,
+      "LEFT_HIP": 23,
+      "RIGHT_HIP": 24,
+      "LEFT_KNEE": 25,
+      "RIGHT_KNEE": 26,
+      "LEFT_ANKLE": 27,
+      "RIGHT_ANKLE": 28,
+      "LEFT_HEEL": 29,
+      "RIGHT_HEEL": 30,
+      "LEFT_FOOT_INDEX": 31,
+      "RIGHT_FOOT_INDEX": 32
+    }
+  },
+  "frontend_bone_map": {
+    "hips": "Hips",
+    "spine": "Spine",
+    "chest": "Chest",
+    "neck": "Neck",
+    "head": "Head",
+    "leftUpperArm": "LeftUpperArm",
+    "leftLowerArm": "LeftLowerArm",
+    "leftHand": "LeftHand",
+    "rightUpperArm": "RightUpperArm",
+    "rightLowerArm": "RightLowerArm",
+    "rightHand": "RightHand",
+    "leftUpperLeg": "LeftUpperLeg",
+    "leftLowerLeg": "LeftLowerLeg",
+    "leftFoot": "LeftFoot",
+    "rightUpperLeg": "RightUpperLeg",
+    "rightLowerLeg": "RightLowerLeg",
+    "rightFoot": "RightFoot",
+    "tail": [
+      "Tail_01",
+      "Tail_02",
+      "Tail_03"
+    ],
+    "ears": [
+      "LeftEar",
+      "RightEar"
+    ]
+  },
+  "mediapipe_to_cat_bones": {
+    "Hips": {
+      "from": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_HIP",
+            "index": 23
+          },
+          {
+            "name": "RIGHT_HIP",
+            "index": 24
+          }
+        ]
+      },
+      "to": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_SHOULDER",
+            "index": 11
+          },
+          {
+            "name": "RIGHT_SHOULDER",
+            "index": 12
+          }
+        ]
+      },
+      "rotation_hint": "derive pelvis orientation from hip line and shoulder midpoint",
+      "drives": [
+        "Hips"
+      ]
+    },
+    "Spine": {
+      "from": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_HIP",
+            "index": 23
+          },
+          {
+            "name": "RIGHT_HIP",
+            "index": 24
+          }
+        ]
+      },
+      "to": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_SHOULDER",
+            "index": 11
+          },
+          {
+            "name": "RIGHT_SHOULDER",
+            "index": 12
+          }
+        ]
+      },
+      "rotation_hint": "derive torso forward/up from hip midpoint to shoulder midpoint",
+      "drives": [
+        "Spine",
+        "Chest"
+      ]
+    },
+    "Chest": {
+      "from": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_SHOULDER",
+            "index": 11
+          },
+          {
+            "name": "RIGHT_SHOULDER",
+            "index": 12
+          }
+        ]
+      },
+      "to": {
+        "type": "landmark",
+        "name": "NOSE",
+        "index": 0
+      },
+      "rotation_hint": "derive upper torso pitch/yaw from shoulder line and nose direction",
+      "drives": [
+        "Chest"
+      ]
+    },
+    "Neck": {
+      "from": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_SHOULDER",
+            "index": 11
+          },
+          {
+            "name": "RIGHT_SHOULDER",
+            "index": 12
+          }
+        ]
+      },
+      "to": {
+        "type": "landmark",
+        "name": "NOSE",
+        "index": 0
+      },
+      "rotation_hint": "derive neck direction from shoulders midpoint to nose",
+      "drives": [
+        "Neck"
+      ]
+    },
+    "Head": {
+      "from": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_EAR",
+            "index": 7
+          },
+          {
+            "name": "RIGHT_EAR",
+            "index": 8
+          }
+        ]
+      },
+      "to": {
+        "type": "landmark",
+        "name": "NOSE",
+        "index": 0
+      },
+      "rotation_hint": "derive head yaw from ears and pitch from nose vs ears",
+      "drives": [
+        "Head"
+      ]
+    },
+    "LeftUpperArm": {
+      "from": {
+        "type": "landmark",
+        "name": "LEFT_SHOULDER",
+        "index": 11
+      },
+      "to": {
+        "type": "landmark",
+        "name": "LEFT_ELBOW",
+        "index": 13
+      },
+      "rotation_hint": "vector LEFT_SHOULDER -> LEFT_ELBOW",
+      "drives": [
+        "LeftUpperArm"
+      ]
+    },
+    "LeftLowerArm": {
+      "from": {
+        "type": "landmark",
+        "name": "LEFT_ELBOW",
+        "index": 13
+      },
+      "to": {
+        "type": "landmark",
+        "name": "LEFT_WRIST",
+        "index": 15
+      },
+      "rotation_hint": "vector LEFT_ELBOW -> LEFT_WRIST",
+      "drives": [
+        "LeftLowerArm"
+      ]
+    },
+    "LeftHand": {
+      "from": {
+        "type": "landmark",
+        "name": "LEFT_WRIST",
+        "index": 15
+      },
+      "to": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_INDEX",
+            "index": 19
+          },
+          {
+            "name": "LEFT_PINKY",
+            "index": 17
+          },
+          {
+            "name": "LEFT_THUMB",
+            "index": 21
+          }
+        ]
+      },
+      "rotation_hint": "wrist to average finger landmarks; optional for MVP",
+      "drives": [
+        "LeftHand"
+      ]
+    },
+    "RightUpperArm": {
+      "from": {
+        "type": "landmark",
+        "name": "RIGHT_SHOULDER",
+        "index": 12
+      },
+      "to": {
+        "type": "landmark",
+        "name": "RIGHT_ELBOW",
+        "index": 14
+      },
+      "rotation_hint": "vector RIGHT_SHOULDER -> RIGHT_ELBOW",
+      "drives": [
+        "RightUpperArm"
+      ]
+    },
+    "RightLowerArm": {
+      "from": {
+        "type": "landmark",
+        "name": "RIGHT_ELBOW",
+        "index": 14
+      },
+      "to": {
+        "type": "landmark",
+        "name": "RIGHT_WRIST",
+        "index": 16
+      },
+      "rotation_hint": "vector RIGHT_ELBOW -> RIGHT_WRIST",
+      "drives": [
+        "RightLowerArm"
+      ]
+    },
+    "RightHand": {
+      "from": {
+        "type": "landmark",
+        "name": "RIGHT_WRIST",
+        "index": 16
+      },
+      "to": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "RIGHT_INDEX",
+            "index": 20
+          },
+          {
+            "name": "RIGHT_PINKY",
+            "index": 18
+          },
+          {
+            "name": "RIGHT_THUMB",
+            "index": 22
+          }
+        ]
+      },
+      "rotation_hint": "wrist to average finger landmarks; optional for MVP",
+      "drives": [
+        "RightHand"
+      ]
+    },
+    "LeftUpperLeg": {
+      "from": {
+        "type": "landmark",
+        "name": "LEFT_HIP",
+        "index": 23
+      },
+      "to": {
+        "type": "landmark",
+        "name": "LEFT_KNEE",
+        "index": 25
+      },
+      "rotation_hint": "vector LEFT_HIP -> LEFT_KNEE",
+      "drives": [
+        "LeftUpperLeg"
+      ]
+    },
+    "LeftLowerLeg": {
+      "from": {
+        "type": "landmark",
+        "name": "LEFT_KNEE",
+        "index": 25
+      },
+      "to": {
+        "type": "landmark",
+        "name": "LEFT_ANKLE",
+        "index": 27
+      },
+      "rotation_hint": "vector LEFT_KNEE -> LEFT_ANKLE",
+      "drives": [
+        "LeftLowerLeg"
+      ]
+    },
+    "LeftFoot": {
+      "from": {
+        "type": "landmark",
+        "name": "LEFT_ANKLE",
+        "index": 27
+      },
+      "to": {
+        "type": "landmark",
+        "name": "LEFT_FOOT_INDEX",
+        "index": 31
+      },
+      "secondary": {
+        "type": "landmark",
+        "name": "LEFT_HEEL",
+        "index": 29
+      },
+      "rotation_hint": "ankle to toe controls foot pitch; heel stabilizes roll",
+      "drives": [
+        "LeftFoot"
+      ]
+    },
+    "RightUpperLeg": {
+      "from": {
+        "type": "landmark",
+        "name": "RIGHT_HIP",
+        "index": 24
+      },
+      "to": {
+        "type": "landmark",
+        "name": "RIGHT_KNEE",
+        "index": 26
+      },
+      "rotation_hint": "vector RIGHT_HIP -> RIGHT_KNEE",
+      "drives": [
+        "RightUpperLeg"
+      ]
+    },
+    "RightLowerLeg": {
+      "from": {
+        "type": "landmark",
+        "name": "RIGHT_KNEE",
+        "index": 26
+      },
+      "to": {
+        "type": "landmark",
+        "name": "RIGHT_ANKLE",
+        "index": 28
+      },
+      "rotation_hint": "vector RIGHT_KNEE -> RIGHT_ANKLE",
+      "drives": [
+        "RightLowerLeg"
+      ]
+    },
+    "RightFoot": {
+      "from": {
+        "type": "landmark",
+        "name": "RIGHT_ANKLE",
+        "index": 28
+      },
+      "to": {
+        "type": "landmark",
+        "name": "RIGHT_FOOT_INDEX",
+        "index": 32
+      },
+      "secondary": {
+        "type": "landmark",
+        "name": "RIGHT_HEEL",
+        "index": 30
+      },
+      "rotation_hint": "ankle to toe controls foot pitch; heel stabilizes roll",
+      "drives": [
+        "RightFoot"
+      ]
+    },
+    "Tail_01": {
+      "from": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_HIP",
+            "index": 23
+          },
+          {
+            "name": "RIGHT_HIP",
+            "index": 24
+          }
+        ]
+      },
+      "to": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_SHOULDER",
+            "index": 11
+          },
+          {
+            "name": "RIGHT_SHOULDER",
+            "index": 12
+          }
+        ]
+      },
+      "rotation_hint": "procedural; use torso velocity/hip sway, not direct landmark bone",
+      "drives": [
+        "Tail_01"
+      ]
+    },
+    "Tail_02": {
+      "from": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_HIP",
+            "index": 23
+          },
+          {
+            "name": "RIGHT_HIP",
+            "index": 24
+          }
+        ]
+      },
+      "to": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_SHOULDER",
+            "index": 11
+          },
+          {
+            "name": "RIGHT_SHOULDER",
+            "index": 12
+          }
+        ]
+      },
+      "rotation_hint": "procedural follow-through from Tail_01 with phase delay",
+      "drives": [
+        "Tail_02"
+      ]
+    },
+    "Tail_03": {
+      "from": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_HIP",
+            "index": 23
+          },
+          {
+            "name": "RIGHT_HIP",
+            "index": 24
+          }
+        ]
+      },
+      "to": {
+        "type": "midpoint",
+        "landmarks": [
+          {
+            "name": "LEFT_SHOULDER",
+            "index": 11
+          },
+          {
+            "name": "RIGHT_SHOULDER",
+            "index": 12
+          }
+        ]
+      },
+      "rotation_hint": "procedural follow-through from Tail_02 with larger phase delay",
+      "drives": [
+        "Tail_03"
+      ]
+    },
+    "LeftEar": {
+      "from": {
+        "type": "landmark",
+        "name": "LEFT_EAR",
+        "index": 7
+      },
+      "to": {
+        "type": "landmark",
+        "name": "NOSE",
+        "index": 0
+      },
+      "rotation_hint": "procedural; optional head-follow secondary motion",
+      "drives": [
+        "LeftEar"
+      ]
+    },
+    "RightEar": {
+      "from": {
+        "type": "landmark",
+        "name": "RIGHT_EAR",
+        "index": 8
+      },
+      "to": {
+        "type": "landmark",
+        "name": "NOSE",
+        "index": 0
+      },
+      "rotation_hint": "procedural; optional head-follow secondary motion",
+      "drives": [
+        "RightEar"
+      ]
+    }
+  },
+  "retarget_order": [
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "Tail_01",
+    "Tail_02",
+    "Tail_03",
+    "LeftEar",
+    "RightEar"
+  ],
+  "axis_correction_defaults": {
+    "coordinate_space": "Blender Z-up model, MediaPipe camera/world landmarks converted in runtime",
+    "mirror_camera_input": true,
+    "smoothing": 0.45,
+    "rotation_intensity": {
+      "hips": 0.7,
+      "spine": 0.6,
+      "head": 0.8,
+      "arms": 1.0,
+      "legs": 0.8,
+      "tail": 0.35,
+      "ears": 0.25
+    }
+  },
+  "blend": "workspace/mocap/output/blender/puff_mediapipe_33_skinned.blend",
+  "bbox_min": [
+    -0.341274,
+    -0.482087,
+    -0.0
+  ],
+  "bbox_max": [
+    0.220383,
+    0.193216,
+    1.045633
+  ],
+  "bbox_size": [
+    0.561657,
+    0.675303,
+    1.045633
+  ],
+  "deformation_bone_count": 22,
+  "mediapipe_driver_bone_count": 33,
+  "total_bone_count": 55,
+  "deformation_bone_layout": {
+    "Hips": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.407797
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        0.575098
+      ],
+      "parent": null,
+      "use_deform": true
+    },
+    "Spine": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.575098
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        0.71103
+      ],
+      "parent": "Hips",
+      "use_deform": true
+    },
+    "Chest": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.71103
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        0.836506
+      ],
+      "parent": "Spine",
+      "use_deform": true
+    },
+    "Neck": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.836506
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        0.951526
+      ],
+      "parent": "Chest",
+      "use_deform": true
+    },
+    "Head": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.951526
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        1.035177
+      ],
+      "parent": "Neck",
+      "use_deform": true
+    },
+    "LeftUpperArm": {
+      "head": [
+        -0.144694,
+        -0.26599,
+        0.690118
+      ],
+      "tail": [
+        -0.206476,
+        -0.26599,
+        0.51236
+      ],
+      "parent": "Chest",
+      "use_deform": true
+    },
+    "LeftLowerArm": {
+      "head": [
+        -0.206476,
+        -0.26599,
+        0.51236
+      ],
+      "tail": [
+        -0.191649,
+        -0.26599,
+        0.324146
+      ],
+      "parent": "LeftUpperArm",
+      "use_deform": true
+    },
+    "LeftHand": {
+      "head": [
+        -0.191649,
+        -0.26599,
+        0.324146
+      ],
+      "tail": [
+        -0.173114,
+        -0.293002,
+        0.271865
+      ],
+      "parent": "LeftLowerArm",
+      "use_deform": true
+    },
+    "RightUpperArm": {
+      "head": [
+        0.102435,
+        -0.26599,
+        0.690118
+      ],
+      "tail": [
+        0.164217,
+        -0.26599,
+        0.51236
+      ],
+      "parent": "Chest",
+      "use_deform": true
+    },
+    "RightLowerArm": {
+      "head": [
+        0.164217,
+        -0.26599,
+        0.51236
+      ],
+      "tail": [
+        0.14939,
+        -0.26599,
+        0.324146
+      ],
+      "parent": "RightUpperArm",
+      "use_deform": true
+    },
+    "RightHand": {
+      "head": [
+        0.14939,
+        -0.26599,
+        0.324146
+      ],
+      "tail": [
+        0.130855,
+        -0.293002,
+        0.271865
+      ],
+      "parent": "RightLowerArm",
+      "use_deform": true
+    },
+    "LeftUpperLeg": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.407797
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.230039
+      ],
+      "parent": "Hips",
+      "use_deform": true
+    },
+    "LeftLowerLeg": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.230039
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.031369
+      ],
+      "parent": "LeftUpperLeg",
+      "use_deform": true
+    },
+    "LeftFoot": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        -0.094145,
+        -0.26599,
+        0.031369
+      ],
+      "parent": "LeftLowerLeg",
+      "use_deform": true
+    },
+    "RightUpperLeg": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.407797
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.230039
+      ],
+      "parent": "Hips",
+      "use_deform": true
+    },
+    "RightLowerLeg": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.230039
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.031369
+      ],
+      "parent": "RightUpperLeg",
+      "use_deform": true
+    },
+    "RightFoot": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        0.051886,
+        -0.26599,
+        0.031369
+      ],
+      "parent": "RightLowerLeg",
+      "use_deform": true
+    },
+    "Tail_01": {
+      "head": [
+        -0.144694,
+        -0.056646,
+        0.282321
+      ],
+      "tail": [
+        -0.212093,
+        0.11218,
+        0.240496
+      ],
+      "parent": "Hips",
+      "use_deform": true
+    },
+    "Tail_02": {
+      "head": [
+        -0.212093,
+        0.11218,
+        0.240496
+      ],
+      "tail": [
+        -0.268259,
+        0.274252,
+        0.324146
+      ],
+      "parent": "Tail_01",
+      "use_deform": true
+    },
+    "Tail_03": {
+      "head": [
+        -0.268259,
+        0.274252,
+        0.324146
+      ],
+      "tail": [
+        -0.335657,
+        0.409313,
+        0.42871
+      ],
+      "parent": "Tail_02",
+      "use_deform": true
+    },
+    "LeftEar": {
+      "head": [
+        -0.094145,
+        -0.090411,
+        1.014264
+      ],
+      "tail": [
+        -0.144694,
+        -0.090411,
+        1.118827
+      ],
+      "parent": "Head",
+      "use_deform": true
+    },
+    "RightEar": {
+      "head": [
+        0.051886,
+        -0.090411,
+        1.014264
+      ],
+      "tail": [
+        0.102435,
+        -0.090411,
+        1.118827
+      ],
+      "parent": "Head",
+      "use_deform": true
+    }
+  },
+  "mediapipe_driver_bone_layout": {
+    "MP_00_Nose": {
+      "landmark": "NOSE",
+      "index": 0,
+      "head": [
+        -0.02113,
+        -0.299755,
+        0.951526
+      ],
+      "tail": [
+        -0.02113,
+        -0.299755,
+        0.977667
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_01_LeftEyeInner": {
+      "landmark": "LEFT_EYE_INNER",
+      "index": 1,
+      "head": [
+        -0.033767,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        -0.033767,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_02_LeftEye": {
+      "landmark": "LEFT_EYE",
+      "index": 2,
+      "head": [
+        -0.046405,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        -0.046405,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_03_LeftEyeOuter": {
+      "landmark": "LEFT_EYE_OUTER",
+      "index": 3,
+      "head": [
+        -0.059042,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        -0.059042,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_04_RightEyeInner": {
+      "landmark": "RIGHT_EYE_INNER",
+      "index": 4,
+      "head": [
+        -0.008493,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        -0.008493,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_05_RightEye": {
+      "landmark": "RIGHT_EYE",
+      "index": 5,
+      "head": [
+        0.004145,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        0.004145,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_06_RightEyeOuter": {
+      "landmark": "RIGHT_EYE_OUTER",
+      "index": 6,
+      "head": [
+        0.016782,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        0.016782,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_07_LeftEar": {
+      "landmark": "LEFT_EAR",
+      "index": 7,
+      "head": [
+        -0.11942,
+        -0.090411,
+        1.066545
+      ],
+      "tail": [
+        -0.11942,
+        -0.090411,
+        1.092686
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_08_RightEar": {
+      "landmark": "RIGHT_EAR",
+      "index": 8,
+      "head": [
+        0.07716,
+        -0.090411,
+        1.066545
+      ],
+      "tail": [
+        0.07716,
+        -0.090411,
+        1.092686
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_09_MouthLeft": {
+      "landmark": "MOUTH_LEFT",
+      "index": 9,
+      "head": [
+        -0.040788,
+        -0.299755,
+        0.888788
+      ],
+      "tail": [
+        -0.040788,
+        -0.299755,
+        0.914928
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_10_MouthRight": {
+      "landmark": "MOUTH_RIGHT",
+      "index": 10,
+      "head": [
+        -0.001472,
+        -0.299755,
+        0.888788
+      ],
+      "tail": [
+        -0.001472,
+        -0.299755,
+        0.914928
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_11_LeftShoulder": {
+      "landmark": "LEFT_SHOULDER",
+      "index": 11,
+      "head": [
+        -0.144694,
+        -0.26599,
+        0.690118
+      ],
+      "tail": [
+        -0.144694,
+        -0.26599,
+        0.716259
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_12_RightShoulder": {
+      "landmark": "RIGHT_SHOULDER",
+      "index": 12,
+      "head": [
+        0.102435,
+        -0.26599,
+        0.690118
+      ],
+      "tail": [
+        0.102435,
+        -0.26599,
+        0.716259
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_13_LeftElbow": {
+      "landmark": "LEFT_ELBOW",
+      "index": 13,
+      "head": [
+        -0.206476,
+        -0.26599,
+        0.51236
+      ],
+      "tail": [
+        -0.206476,
+        -0.26599,
+        0.538501
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_14_RightElbow": {
+      "landmark": "RIGHT_ELBOW",
+      "index": 14,
+      "head": [
+        0.164217,
+        -0.26599,
+        0.51236
+      ],
+      "tail": [
+        0.164217,
+        -0.26599,
+        0.538501
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_15_LeftWrist": {
+      "landmark": "LEFT_WRIST",
+      "index": 15,
+      "head": [
+        -0.191649,
+        -0.26599,
+        0.324146
+      ],
+      "tail": [
+        -0.191649,
+        -0.26599,
+        0.350287
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_16_RightWrist": {
+      "landmark": "RIGHT_WRIST",
+      "index": 16,
+      "head": [
+        0.14939,
+        -0.26599,
+        0.324146
+      ],
+      "tail": [
+        0.14939,
+        -0.26599,
+        0.350287
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_17_LeftPinky": {
+      "landmark": "LEFT_PINKY",
+      "index": 17,
+      "head": [
+        -0.181539,
+        -0.303132,
+        0.271865
+      ],
+      "tail": [
+        -0.181539,
+        -0.303132,
+        0.298006
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_18_RightPinky": {
+      "landmark": "RIGHT_PINKY",
+      "index": 18,
+      "head": [
+        0.13928,
+        -0.303132,
+        0.271865
+      ],
+      "tail": [
+        0.13928,
+        -0.303132,
+        0.298006
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_19_LeftIndex": {
+      "landmark": "LEFT_INDEX",
+      "index": 19,
+      "head": [
+        -0.173114,
+        -0.313261,
+        0.277093
+      ],
+      "tail": [
+        -0.173114,
+        -0.313261,
+        0.303234
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_20_RightIndex": {
+      "landmark": "RIGHT_INDEX",
+      "index": 20,
+      "head": [
+        0.130855,
+        -0.313261,
+        0.277093
+      ],
+      "tail": [
+        0.130855,
+        -0.313261,
+        0.303234
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_21_LeftThumb": {
+      "landmark": "LEFT_THUMB",
+      "index": 21,
+      "head": [
+        -0.164689,
+        -0.299755,
+        0.282321
+      ],
+      "tail": [
+        -0.164689,
+        -0.299755,
+        0.308462
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_22_RightThumb": {
+      "landmark": "RIGHT_THUMB",
+      "index": 22,
+      "head": [
+        0.12243,
+        -0.299755,
+        0.282321
+      ],
+      "tail": [
+        0.12243,
+        -0.299755,
+        0.308462
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_23_LeftHip": {
+      "landmark": "LEFT_HIP",
+      "index": 23,
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.407797
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.433938
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_24_RightHip": {
+      "landmark": "RIGHT_HIP",
+      "index": 24,
+      "head": [
+        0.051886,
+        -0.056646,
+        0.407797
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.433938
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_25_LeftKnee": {
+      "landmark": "LEFT_KNEE",
+      "index": 25,
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.230039
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.25618
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_26_RightKnee": {
+      "landmark": "RIGHT_KNEE",
+      "index": 26,
+      "head": [
+        0.051886,
+        -0.056646,
+        0.230039
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.25618
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_27_LeftAnkle": {
+      "landmark": "LEFT_ANKLE",
+      "index": 27,
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_28_RightAnkle": {
+      "landmark": "RIGHT_ANKLE",
+      "index": 28,
+      "head": [
+        0.051886,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_29_LeftHeel": {
+      "landmark": "LEFT_HEEL",
+      "index": 29,
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_30_RightHeel": {
+      "landmark": "RIGHT_HEEL",
+      "index": 30,
+      "head": [
+        0.051886,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_31_LeftFootIndex": {
+      "landmark": "LEFT_FOOT_INDEX",
+      "index": 31,
+      "head": [
+        -0.094145,
+        -0.26599,
+        0.031369
+      ],
+      "tail": [
+        -0.094145,
+        -0.26599,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_32_RightFootIndex": {
+      "landmark": "RIGHT_FOOT_INDEX",
+      "index": 32,
+      "head": [
+        0.051886,
+        -0.26599,
+        0.031369
+      ],
+      "tail": [
+        0.051886,
+        -0.26599,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    }
+  },
+  "cat_bone_layout": {
+    "Hips": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.407797
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        0.575098
+      ],
+      "parent": null,
+      "use_deform": true
+    },
+    "Spine": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.575098
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        0.71103
+      ],
+      "parent": "Hips",
+      "use_deform": true
+    },
+    "Chest": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.71103
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        0.836506
+      ],
+      "parent": "Spine",
+      "use_deform": true
+    },
+    "Neck": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.836506
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        0.951526
+      ],
+      "parent": "Chest",
+      "use_deform": true
+    },
+    "Head": {
+      "head": [
+        -0.02113,
+        -0.090411,
+        0.951526
+      ],
+      "tail": [
+        -0.02113,
+        -0.090411,
+        1.035177
+      ],
+      "parent": "Neck",
+      "use_deform": true
+    },
+    "LeftEar": {
+      "head": [
+        -0.094145,
+        -0.090411,
+        1.014264
+      ],
+      "tail": [
+        -0.144694,
+        -0.090411,
+        1.118827
+      ],
+      "parent": "Head",
+      "use_deform": true
+    },
+    "RightEar": {
+      "head": [
+        0.051886,
+        -0.090411,
+        1.014264
+      ],
+      "tail": [
+        0.102435,
+        -0.090411,
+        1.118827
+      ],
+      "parent": "Head",
+      "use_deform": true
+    },
+    "LeftUpperArm": {
+      "head": [
+        -0.144694,
+        -0.26599,
+        0.690118
+      ],
+      "tail": [
+        -0.206476,
+        -0.26599,
+        0.51236
+      ],
+      "parent": "Chest",
+      "use_deform": true
+    },
+    "LeftLowerArm": {
+      "head": [
+        -0.206476,
+        -0.26599,
+        0.51236
+      ],
+      "tail": [
+        -0.191649,
+        -0.26599,
+        0.324146
+      ],
+      "parent": "LeftUpperArm",
+      "use_deform": true
+    },
+    "LeftHand": {
+      "head": [
+        -0.191649,
+        -0.26599,
+        0.324146
+      ],
+      "tail": [
+        -0.173114,
+        -0.293002,
+        0.271865
+      ],
+      "parent": "LeftLowerArm",
+      "use_deform": true
+    },
+    "RightUpperArm": {
+      "head": [
+        0.102435,
+        -0.26599,
+        0.690118
+      ],
+      "tail": [
+        0.164217,
+        -0.26599,
+        0.51236
+      ],
+      "parent": "Chest",
+      "use_deform": true
+    },
+    "RightLowerArm": {
+      "head": [
+        0.164217,
+        -0.26599,
+        0.51236
+      ],
+      "tail": [
+        0.14939,
+        -0.26599,
+        0.324146
+      ],
+      "parent": "RightUpperArm",
+      "use_deform": true
+    },
+    "RightHand": {
+      "head": [
+        0.14939,
+        -0.26599,
+        0.324146
+      ],
+      "tail": [
+        0.130855,
+        -0.293002,
+        0.271865
+      ],
+      "parent": "RightLowerArm",
+      "use_deform": true
+    },
+    "LeftUpperLeg": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.407797
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.230039
+      ],
+      "parent": "Hips",
+      "use_deform": true
+    },
+    "LeftLowerLeg": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.230039
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.031369
+      ],
+      "parent": "LeftUpperLeg",
+      "use_deform": true
+    },
+    "LeftFoot": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        -0.094145,
+        -0.26599,
+        0.031369
+      ],
+      "parent": "LeftLowerLeg",
+      "use_deform": true
+    },
+    "RightUpperLeg": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.407797
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.230039
+      ],
+      "parent": "Hips",
+      "use_deform": true
+    },
+    "RightLowerLeg": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.230039
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.031369
+      ],
+      "parent": "RightUpperLeg",
+      "use_deform": true
+    },
+    "RightFoot": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        0.051886,
+        -0.26599,
+        0.031369
+      ],
+      "parent": "RightLowerLeg",
+      "use_deform": true
+    },
+    "Tail_01": {
+      "head": [
+        -0.144694,
+        -0.056646,
+        0.282321
+      ],
+      "tail": [
+        -0.212093,
+        0.11218,
+        0.240496
+      ],
+      "parent": "Hips",
+      "use_deform": true
+    },
+    "Tail_02": {
+      "head": [
+        -0.212093,
+        0.11218,
+        0.240496
+      ],
+      "tail": [
+        -0.268259,
+        0.274252,
+        0.324146
+      ],
+      "parent": "Tail_01",
+      "use_deform": true
+    },
+    "Tail_03": {
+      "head": [
+        -0.268259,
+        0.274252,
+        0.324146
+      ],
+      "tail": [
+        -0.335657,
+        0.409313,
+        0.42871
+      ],
+      "parent": "Tail_02",
+      "use_deform": true
+    },
+    "MP_00_Nose": {
+      "head": [
+        -0.02113,
+        -0.299755,
+        0.951526
+      ],
+      "tail": [
+        -0.02113,
+        -0.299755,
+        0.977667
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_01_LeftEyeInner": {
+      "head": [
+        -0.033767,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        -0.033767,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_02_LeftEye": {
+      "head": [
+        -0.046405,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        -0.046405,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_03_LeftEyeOuter": {
+      "head": [
+        -0.059042,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        -0.059042,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_04_RightEyeInner": {
+      "head": [
+        -0.008493,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        -0.008493,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_05_RightEye": {
+      "head": [
+        0.004145,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        0.004145,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_06_RightEyeOuter": {
+      "head": [
+        0.016782,
+        -0.299755,
+        0.972439
+      ],
+      "tail": [
+        0.016782,
+        -0.299755,
+        0.998579
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_07_LeftEar": {
+      "head": [
+        -0.11942,
+        -0.090411,
+        1.066545
+      ],
+      "tail": [
+        -0.11942,
+        -0.090411,
+        1.092686
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_08_RightEar": {
+      "head": [
+        0.07716,
+        -0.090411,
+        1.066545
+      ],
+      "tail": [
+        0.07716,
+        -0.090411,
+        1.092686
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_09_MouthLeft": {
+      "head": [
+        -0.040788,
+        -0.299755,
+        0.888788
+      ],
+      "tail": [
+        -0.040788,
+        -0.299755,
+        0.914928
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_10_MouthRight": {
+      "head": [
+        -0.001472,
+        -0.299755,
+        0.888788
+      ],
+      "tail": [
+        -0.001472,
+        -0.299755,
+        0.914928
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_11_LeftShoulder": {
+      "head": [
+        -0.144694,
+        -0.26599,
+        0.690118
+      ],
+      "tail": [
+        -0.144694,
+        -0.26599,
+        0.716259
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_12_RightShoulder": {
+      "head": [
+        0.102435,
+        -0.26599,
+        0.690118
+      ],
+      "tail": [
+        0.102435,
+        -0.26599,
+        0.716259
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_13_LeftElbow": {
+      "head": [
+        -0.206476,
+        -0.26599,
+        0.51236
+      ],
+      "tail": [
+        -0.206476,
+        -0.26599,
+        0.538501
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_14_RightElbow": {
+      "head": [
+        0.164217,
+        -0.26599,
+        0.51236
+      ],
+      "tail": [
+        0.164217,
+        -0.26599,
+        0.538501
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_15_LeftWrist": {
+      "head": [
+        -0.191649,
+        -0.26599,
+        0.324146
+      ],
+      "tail": [
+        -0.191649,
+        -0.26599,
+        0.350287
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_16_RightWrist": {
+      "head": [
+        0.14939,
+        -0.26599,
+        0.324146
+      ],
+      "tail": [
+        0.14939,
+        -0.26599,
+        0.350287
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_17_LeftPinky": {
+      "head": [
+        -0.181539,
+        -0.303132,
+        0.271865
+      ],
+      "tail": [
+        -0.181539,
+        -0.303132,
+        0.298006
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_18_RightPinky": {
+      "head": [
+        0.13928,
+        -0.303132,
+        0.271865
+      ],
+      "tail": [
+        0.13928,
+        -0.303132,
+        0.298006
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_19_LeftIndex": {
+      "head": [
+        -0.173114,
+        -0.313261,
+        0.277093
+      ],
+      "tail": [
+        -0.173114,
+        -0.313261,
+        0.303234
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_20_RightIndex": {
+      "head": [
+        0.130855,
+        -0.313261,
+        0.277093
+      ],
+      "tail": [
+        0.130855,
+        -0.313261,
+        0.303234
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_21_LeftThumb": {
+      "head": [
+        -0.164689,
+        -0.299755,
+        0.282321
+      ],
+      "tail": [
+        -0.164689,
+        -0.299755,
+        0.308462
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_22_RightThumb": {
+      "head": [
+        0.12243,
+        -0.299755,
+        0.282321
+      ],
+      "tail": [
+        0.12243,
+        -0.299755,
+        0.308462
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_23_LeftHip": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.407797
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.433938
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_24_RightHip": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.407797
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.433938
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_25_LeftKnee": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.230039
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.25618
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_26_RightKnee": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.230039
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.25618
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_27_LeftAnkle": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_28_RightAnkle": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_29_LeftHeel": {
+      "head": [
+        -0.094145,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        -0.094145,
+        -0.056646,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_30_RightHeel": {
+      "head": [
+        0.051886,
+        -0.056646,
+        0.031369
+      ],
+      "tail": [
+        0.051886,
+        -0.056646,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_31_LeftFootIndex": {
+      "head": [
+        -0.094145,
+        -0.26599,
+        0.031369
+      ],
+      "tail": [
+        -0.094145,
+        -0.26599,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    },
+    "MP_32_RightFootIndex": {
+      "head": [
+        0.051886,
+        -0.26599,
+        0.031369
+      ],
+      "tail": [
+        0.051886,
+        -0.26599,
+        0.05751
+      ],
+      "parent": null,
+      "use_deform": false
+    }
+  },
+  "mediapipe_landmark_to_driver_bone": {
+    "0": {
+      "landmark": "NOSE",
+      "driver_bone": "MP_00_Nose"
+    },
+    "1": {
+      "landmark": "LEFT_EYE_INNER",
+      "driver_bone": "MP_01_LeftEyeInner"
+    },
+    "2": {
+      "landmark": "LEFT_EYE",
+      "driver_bone": "MP_02_LeftEye"
+    },
+    "3": {
+      "landmark": "LEFT_EYE_OUTER",
+      "driver_bone": "MP_03_LeftEyeOuter"
+    },
+    "4": {
+      "landmark": "RIGHT_EYE_INNER",
+      "driver_bone": "MP_04_RightEyeInner"
+    },
+    "5": {
+      "landmark": "RIGHT_EYE",
+      "driver_bone": "MP_05_RightEye"
+    },
+    "6": {
+      "landmark": "RIGHT_EYE_OUTER",
+      "driver_bone": "MP_06_RightEyeOuter"
+    },
+    "7": {
+      "landmark": "LEFT_EAR",
+      "driver_bone": "MP_07_LeftEar"
+    },
+    "8": {
+      "landmark": "RIGHT_EAR",
+      "driver_bone": "MP_08_RightEar"
+    },
+    "9": {
+      "landmark": "MOUTH_LEFT",
+      "driver_bone": "MP_09_MouthLeft"
+    },
+    "10": {
+      "landmark": "MOUTH_RIGHT",
+      "driver_bone": "MP_10_MouthRight"
+    },
+    "11": {
+      "landmark": "LEFT_SHOULDER",
+      "driver_bone": "MP_11_LeftShoulder"
+    },
+    "12": {
+      "landmark": "RIGHT_SHOULDER",
+      "driver_bone": "MP_12_RightShoulder"
+    },
+    "13": {
+      "landmark": "LEFT_ELBOW",
+      "driver_bone": "MP_13_LeftElbow"
+    },
+    "14": {
+      "landmark": "RIGHT_ELBOW",
+      "driver_bone": "MP_14_RightElbow"
+    },
+    "15": {
+      "landmark": "LEFT_WRIST",
+      "driver_bone": "MP_15_LeftWrist"
+    },
+    "16": {
+      "landmark": "RIGHT_WRIST",
+      "driver_bone": "MP_16_RightWrist"
+    },
+    "17": {
+      "landmark": "LEFT_PINKY",
+      "driver_bone": "MP_17_LeftPinky"
+    },
+    "18": {
+      "landmark": "RIGHT_PINKY",
+      "driver_bone": "MP_18_RightPinky"
+    },
+    "19": {
+      "landmark": "LEFT_INDEX",
+      "driver_bone": "MP_19_LeftIndex"
+    },
+    "20": {
+      "landmark": "RIGHT_INDEX",
+      "driver_bone": "MP_20_RightIndex"
+    },
+    "21": {
+      "landmark": "LEFT_THUMB",
+      "driver_bone": "MP_21_LeftThumb"
+    },
+    "22": {
+      "landmark": "RIGHT_THUMB",
+      "driver_bone": "MP_22_RightThumb"
+    },
+    "23": {
+      "landmark": "LEFT_HIP",
+      "driver_bone": "MP_23_LeftHip"
+    },
+    "24": {
+      "landmark": "RIGHT_HIP",
+      "driver_bone": "MP_24_RightHip"
+    },
+    "25": {
+      "landmark": "LEFT_KNEE",
+      "driver_bone": "MP_25_LeftKnee"
+    },
+    "26": {
+      "landmark": "RIGHT_KNEE",
+      "driver_bone": "MP_26_RightKnee"
+    },
+    "27": {
+      "landmark": "LEFT_ANKLE",
+      "driver_bone": "MP_27_LeftAnkle"
+    },
+    "28": {
+      "landmark": "RIGHT_ANKLE",
+      "driver_bone": "MP_28_RightAnkle"
+    },
+    "29": {
+      "landmark": "LEFT_HEEL",
+      "driver_bone": "MP_29_LeftHeel"
+    },
+    "30": {
+      "landmark": "RIGHT_HEEL",
+      "driver_bone": "MP_30_RightHeel"
+    },
+    "31": {
+      "landmark": "LEFT_FOOT_INDEX",
+      "driver_bone": "MP_31_LeftFootIndex"
+    },
+    "32": {
+      "landmark": "RIGHT_FOOT_INDEX",
+      "driver_bone": "MP_32_RightFootIndex"
+    }
+  },
+  "bind_result": {
+    "attempted": true,
+    "ok": true,
+    "error": null,
+    "mesh": "Puff_Mesh",
+    "armature": "Puff_MediaPipe33_Cat_Armature",
+    "modifiers": [
+      [
+        "Armature",
+        "ARMATURE"
+      ]
+    ],
+    "vertex_group_count": 22,
+    "skinned_for_export": true
+  },
+  "note": "Contains 33 non-deforming MediaPipe driver bones and 22 deforming cat bones. Automatic weights have been attempted so the exported GLB can deform."
+}

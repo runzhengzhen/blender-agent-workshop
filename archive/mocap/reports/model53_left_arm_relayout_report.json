@@ -1,0 +1,88 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_arm_relayout.blend",
+  "blend": "workspace/mocap/output/blender/model53_rigify_human_metarig.blend",
+  "mesh": "Model53_Mesh",
+  "armature": "Model53_Rigify_Human_Metarig",
+  "pose_rotations_radians": {
+    "upper_arm.L": [
+      0.0,
+      0.0,
+      0.9
+    ],
+    "forearm.L": [
+      0.0,
+      0.0,
+      0.8
+    ],
+    "hand.L": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "baked_mesh": {
+    "vertices": 842488,
+    "faces": 1496571,
+    "materials": [
+      "Material.001"
+    ]
+  },
+  "rest_chain": {
+    "upper_arm.L": {
+      "changed": true,
+      "head": [
+        -0.09777,
+        -0.095247,
+        0.68711
+      ],
+      "tail": [
+        -0.137052,
+        -0.09067,
+        0.588841
+      ]
+    },
+    "forearm.L": {
+      "changed": true,
+      "head": [
+        -0.137052,
+        -0.09067,
+        0.588841
+      ],
+      "tail": [
+        -0.321348,
+        -0.119229,
+        0.56399
+      ]
+    },
+    "hand.L": {
+      "changed": true,
+      "head": [
+        -0.321348,
+        -0.119229,
+        0.56399
+      ],
+      "tail": [
+        -0.436453,
+        -0.129676,
+        0.578764
+      ]
+    }
+  },
+  "reweight": {
+    "affected_vertices": 128692,
+    "weight_bucket_count": 264,
+    "groups": [
+      "forearm.L",
+      "hand.L",
+      "shoulder.L",
+      "spine.002",
+      "spine.003",
+      "upper_arm.L"
+    ]
+  },
+  "outputs": {
+    "glb": "workspace/mocap/output/frontend/models/model53_rigify_human_metarig.glb",
+    "frontend_glb": "workspace/mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb"
+  },
+  "note": "Baked a moderate left-arm-down deformation into the mesh, moved upper_arm.L/forearm.L/hand.L to that posed chain, and repainted the left shoulder-to-hand transition weights."
+}

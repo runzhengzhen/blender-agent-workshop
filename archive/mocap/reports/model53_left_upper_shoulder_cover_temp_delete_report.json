@@ -1,0 +1,36 @@
+{
+  "deleted_faces": 2729,
+  "faces_before": 1460908,
+  "faces_after": 1458179,
+  "vertices_before": 825795,
+  "vertices_after": 824560,
+  "selected_components": [
+    {
+      "reason": "upper_black_cover",
+      "face_count": 2499,
+      "center": [
+        -0.171015,
+        0.698341,
+        0.136798
+      ],
+      "avg_arm_weight": 0.8638,
+      "avg_torso_weight": 0.1351,
+      "boundary_edges": 616,
+      "max_aspect": 6.86
+    },
+    {
+      "reason": "inner_upper_cover",
+      "face_count": 230,
+      "center": [
+        -0.161051,
+        0.68895,
+        0.152801
+      ],
+      "avg_arm_weight": 0.9036,
+      "avg_torso_weight": 0.0749,
+      "boundary_edges": 47,
+      "max_aspect": 4.236
+    }
+  ],
+  "note": "Temporary export only; source blend is not saved."
+}

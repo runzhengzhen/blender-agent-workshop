@@ -1,0 +1,562 @@
+{
+  "mixed_count": 7999,
+  "stretched_count": 0,
+  "stretched_top": [
+    {
+      "v": 199117,
+      "arm_w": 0.94,
+      "torso_w": 0.06,
+      "disp": 0.076,
+      "w": {
+        "shoulder.R": 0.04,
+        "upper_arm.R": 0.94,
+        "spine.002": 0.02
+      }
+    },
+    {
+      "v": 198625,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 198766,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 198791,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 198927,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 199024,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 199079,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 199361,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 199472,
+      "arm_w": 0.94,
+      "torso_w": 0.06,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.04,
+        "upper_arm.R": 0.94,
+        "spine.002": 0.02
+      }
+    },
+    {
+      "v": 199659,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 201206,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.075,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 198225,
+      "arm_w": 0.94,
+      "torso_w": 0.06,
+      "disp": 0.074,
+      "w": {
+        "shoulder.R": 0.04,
+        "upper_arm.R": 0.94,
+        "spine.002": 0.02
+      }
+    },
+    {
+      "v": 198358,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.074,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 199536,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.074,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 198179,
+      "arm_w": 0.94,
+      "torso_w": 0.06,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.04,
+        "upper_arm.R": 0.94,
+        "spine.002": 0.02
+      }
+    },
+    {
+      "v": 198219,
+      "arm_w": 0.94,
+      "torso_w": 0.06,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.04,
+        "upper_arm.R": 0.94,
+        "spine.002": 0.02
+      }
+    },
+    {
+      "v": 198266,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 198395,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 198623,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 198809,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199023,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199026,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199118,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199130,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199362,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199534,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 199690,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199732,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 200950,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 201201,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.073,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 198320,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.072,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 198373,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.072,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199600,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.072,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199660,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.072,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 201046,
+      "arm_w": 0.94,
+      "torso_w": 0.06,
+      "disp": 0.072,
+      "w": {
+        "shoulder.R": 0.04,
+        "upper_arm.R": 0.94,
+        "spine.002": 0.02
+      }
+    },
+    {
+      "v": 198232,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 198265,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 198768,
+      "arm_w": 0.9,
+      "torso_w": 0.1,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.06,
+        "upper_arm.R": 0.9,
+        "spine.002": 0.04
+      }
+    },
+    {
+      "v": 198928,
+      "arm_w": 0.902,
+      "torso_w": 0.098,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.059,
+        "spine.002": 0.039,
+        "upper_arm.R": 0.902
+      }
+    },
+    {
+      "v": 199029,
+      "arm_w": 0.902,
+      "torso_w": 0.098,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.059,
+        "spine.002": 0.039,
+        "upper_arm.R": 0.902
+      }
+    },
+    {
+      "v": 199537,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 199855,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 201028,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 201200,
+      "arm_w": 0.902,
+      "torso_w": 0.098,
+      "disp": 0.071,
+      "w": {
+        "shoulder.R": 0.059,
+        "spine.002": 0.039,
+        "upper_arm.R": 0.902
+      }
+    },
+    {
+      "v": 198158,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.07,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 198159,
+      "arm_w": 0.939,
+      "torso_w": 0.061,
+      "disp": 0.07,
+      "w": {
+        "shoulder.R": 0.041,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.939
+      }
+    },
+    {
+      "v": 198216,
+      "arm_w": 0.92,
+      "torso_w": 0.08,
+      "disp": 0.07,
+      "w": {
+        "shoulder.R": 0.06,
+        "spine.002": 0.02,
+        "upper_arm.R": 0.92
+      }
+    },
+    {
+      "v": 198396,
+      "arm_w": 0.9,
+      "torso_w": 0.1,
+      "disp": 0.07,
+      "w": {
+        "shoulder.R": 0.06,
+        "upper_arm.R": 0.9,
+        "spine.002": 0.04
+      }
+    },
+    {
+      "v": 198629,
+      "arm_w": 0.9,
+      "torso_w": 0.1,
+      "disp": 0.07,
+      "w": {
+        "shoulder.R": 0.06,
+        "upper_arm.R": 0.9,
+        "spine.002": 0.04
+      }
+    },
+    {
+      "v": 198635,
+      "arm_w": 0.9,
+      "torso_w": 0.1,
+      "disp": 0.07,
+      "w": {
+        "shoulder.R": 0.06,
+        "upper_arm.R": 0.9,
+        "spine.002": 0.04
+      }
+    }
+  ],
+  "torso_groups_present": [
+    "shoulder.R",
+    "spine",
+    "spine.002",
+    "spine.003"
+  ]
+}

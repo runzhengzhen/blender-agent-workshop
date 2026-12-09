@@ -1,0 +1,17 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_collar_sleeve.blend",
+  "removed_prior_collar_faces": 0,
+  "collar": {
+    "created_vertices": 108,
+    "created_faces": 112
+  },
+  "uv": {
+    "patched_loops": 426,
+    "max_uv_sample_distance": 0.0
+  },
+  "faces_before": 1437630,
+  "faces_after": 1437742,
+  "vertices_before": 815505,
+  "vertices_after": 815615,
+  "note": "Added a weighted oval collar sleeve that wraps the left shoulder gap instead of using a flat patch."
+}

@@ -1,0 +1,158 @@
+{
+  "blend": "workspace/mocap/output/blender/model53_rigify_human_metarig.blend",
+  "bones": {
+    "shoulder.L": {
+      "parent": "spine.002",
+      "use_connect": false,
+      "head": [
+        -0.036364,
+        -0.106114,
+        0.692714
+      ],
+      "tail": [
+        -0.173378,
+        -0.109737,
+        0.71018
+      ],
+      "roll": -0.233312,
+      "axes": {
+        "x_axis": [
+          0.020223,
+          0.935537,
+          0.352649
+        ],
+        "y_axis": [
+          -0.991631,
+          -0.026215,
+          0.126413
+        ],
+        "z_axis": [
+          0.127509,
+          -0.352254,
+          0.927178
+        ]
+      },
+      "mirrored_from": "shoulder.R",
+      "target_z_axis": [
+        0.127509,
+        -0.352254,
+        0.927178
+      ]
+    },
+    "upper_arm.L": {
+      "parent": "shoulder.L",
+      "use_connect": true,
+      "head": [
+        -0.173378,
+        -0.109737,
+        0.71018
+      ],
+      "tail": [
+        -0.211479,
+        -0.019754,
+        0.568422
+      ],
+      "roll": -0.0,
+      "axes": {
+        "x_axis": [
+          0.967839,
+          0.221288,
+          -0.119659
+        ],
+        "y_axis": [
+          -0.221288,
+          0.522624,
+          -0.823344
+        ],
+        "z_axis": [
+          -0.119659,
+          0.823344,
+          0.554785
+        ]
+      },
+      "mirrored_from": "upper_arm.R",
+      "target_z_axis": [
+        -0.119659,
+        0.823344,
+        0.554785
+      ]
+    },
+    "forearm.L": {
+      "parent": "upper_arm.L",
+      "use_connect": true,
+      "head": [
+        -0.211479,
+        -0.019754,
+        0.568422
+      ],
+      "tail": [
+        -0.275155,
+        -0.044858,
+        0.471123
+      ],
+      "roll": 0.093806,
+      "axes": {
+        "x_axis": [
+          0.686032,
+          0.456304,
+          -0.566699
+        ],
+        "y_axis": [
+          -0.535269,
+          -0.211023,
+          -0.817898
+        ],
+        "z_axis": [
+          -0.492796,
+          0.86444,
+          0.099477
+        ]
+      },
+      "mirrored_from": "forearm.R",
+      "target_z_axis": [
+        -0.492796,
+        0.86444,
+        0.099477
+      ]
+    },
+    "hand.L": {
+      "parent": "forearm.L",
+      "use_connect": true,
+      "head": [
+        -0.275155,
+        -0.044858,
+        0.471123
+      ],
+      "tail": [
+        -0.253712,
+        -0.08609,
+        0.376104
+      ],
+      "roll": -0.01579,
+      "axes": {
+        "x_axis": [
+          0.937246,
+          -0.188514,
+          0.293314
+        ],
+        "y_axis": [
+          0.202723,
+          -0.389808,
+          -0.898306
+        ],
+        "z_axis": [
+          0.28368,
+          0.901394,
+          -0.32713
+        ]
+      },
+      "mirrored_from": "hand.R",
+      "target_z_axis": [
+        0.28368,
+        0.901394,
+        -0.32713
+      ]
+    }
+  },
+  "note": "Mirrored left shoulder/arm rest pose from the right side, including head/tail, parent/use_connect, and roll alignment via mirrored right-side z-axis."
+}

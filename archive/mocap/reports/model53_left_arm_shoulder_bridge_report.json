@@ -1,0 +1,15 @@
+{
+  "backup": "workspace/mocap/output/blender/model53_rigify_human_metarig.before_left_arm_shoulder_bridge.blend",
+  "created_vertices": 25,
+  "created_faces": 16,
+  "material": "Model53_Left_Shoulder_Stitch_Fur",
+  "body_line_x": [
+    -0.073,
+    -0.068
+  ],
+  "arm_root_x": [
+    -0.132,
+    -0.151
+  ],
+  "note": "Added a subdivided skinned bridge from the red shoulder pivot line to the broken left upper-arm root. Body-side vertices follow chest/shoulder; arm-side vertices follow upper_arm.L."
+}

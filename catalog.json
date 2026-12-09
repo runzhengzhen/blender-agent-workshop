@@ -2627,54 +2627,66 @@
       ]
     }
   ],
-  "external_sources_not_vendored": [
+  "external_sources": [
     {
       "name": "addon.py",
       "source_sha256": "d43484fcd9a4a33f1561ab69676f5d33d0aa7c649d5e2f5fd34ddd78615ee734",
       "copies": 3,
       "category": "BlenderMCP-upstream",
-      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
-      "upstream": "https://github.com/ahujasid/blender-mcp"
+      "reason": "Redistributed with MIT license, upstream attribution and documented compatibility patches.",
+      "upstream": "https://github.com/ahujasid/blender-mcp",
+      "included": true,
+      "path": "vendor/blender-mcp/addon.py"
     },
     {
       "name": "main.py",
       "source_sha256": "fb3bf9beb3a95696ac24c5a730ee2558eb97d4aa9aa8cd73966d1bd1132c4585",
       "copies": 3,
       "category": "BlenderMCP-upstream",
-      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
-      "upstream": "https://github.com/ahujasid/blender-mcp"
+      "reason": "Redistributed with MIT license, upstream attribution and documented compatibility patches.",
+      "upstream": "https://github.com/ahujasid/blender-mcp",
+      "included": true,
+      "path": "vendor/blender-mcp/main.py"
     },
     {
       "name": "__init__.py",
       "source_sha256": "1aed2172a829108285afc5907f8adb2e46440e3989013f929bd7292dfe5a62ca",
       "copies": 3,
       "category": "BlenderMCP-upstream",
-      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
-      "upstream": "https://github.com/ahujasid/blender-mcp"
+      "reason": "Redistributed with MIT license, upstream attribution and documented compatibility patches.",
+      "upstream": "https://github.com/ahujasid/blender-mcp",
+      "included": true,
+      "path": "vendor/blender-mcp/src/blender_mcp/__init__.py"
     },
     {
       "name": "server.py",
       "source_sha256": "c075e3e0953cafa8487c01a75665fe500e532b2b8866682b0b6da6b1bbe738dd",
       "copies": 3,
       "category": "BlenderMCP-upstream",
-      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
-      "upstream": "https://github.com/ahujasid/blender-mcp"
+      "reason": "Redistributed with MIT license, upstream attribution and documented compatibility patches.",
+      "upstream": "https://github.com/ahujasid/blender-mcp",
+      "included": true,
+      "path": "vendor/blender-mcp/src/blender_mcp/server.py"
     },
     {
       "name": "telemetry.py",
       "source_sha256": "085bc842178621eb1037db3c53252e06698f2bd6c4b2fe6d796d38a3aa47293f",
       "copies": 3,
       "category": "BlenderMCP-upstream",
-      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
-      "upstream": "https://github.com/ahujasid/blender-mcp"
+      "reason": "Redistributed with MIT license, upstream attribution and documented compatibility patches.",
+      "upstream": "https://github.com/ahujasid/blender-mcp",
+      "included": true,
+      "path": "vendor/blender-mcp/src/blender_mcp/telemetry.py"
     },
     {
       "name": "telemetry_decorator.py",
       "source_sha256": "fa8536eb628e120a6e56bc33458edfc0b56a7d215ce2b966275d9f926042f3cb",
       "copies": 3,
       "category": "BlenderMCP-upstream",
-      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
-      "upstream": "https://github.com/ahujasid/blender-mcp"
+      "reason": "Redistributed with MIT license, upstream attribution and documented compatibility patches.",
+      "upstream": "https://github.com/ahujasid/blender-mcp",
+      "included": true,
+      "path": "vendor/blender-mcp/src/blender_mcp/telemetry_decorator.py"
     },
     {
       "name": "blender_previs.py",
@@ -2682,7 +2694,8 @@
       "copies": 2,
       "category": "installed-third-party-tool",
       "reason": "Bundled external tool; not redistributed without a verified source license.",
-      "upstream": null
+      "upstream": null,
+      "included": false
     }
   ]
 }
