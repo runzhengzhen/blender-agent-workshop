@@ -1,0 +1,2688 @@
+{
+  "format": 1,
+  "historical_script_count": 139,
+  "inventory_script_paths": 289,
+  "deduplicated_source_contents": 146,
+  "scripts": [
+    {
+      "id": "mocap/add_left_arm_lower_control",
+      "group": "mocap",
+      "path": "archive/mocap/add_left_arm_lower_control.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "3891968864b370e41f6c4c40b0b7d4e7d3a9e8f5144495fcb27df7a6b1d5623b",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/add_model53_left_shoulder_collar_sleeve",
+      "group": "mocap",
+      "path": "archive/mocap/add_model53_left_shoulder_collar_sleeve.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "d6bcda1fa770d831c40905e0d3e861fc02943678e452fc33f3aac6d5d703815a",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_collar_sleeve_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_collar_sleeve.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/add_model53_left_shoulder_front_sleeve",
+      "group": "mocap",
+      "path": "archive/mocap/add_model53_left_shoulder_front_sleeve.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "fc020a78938b67f49a33308f769d4a7411cbca100258ecbf18cd8ed411209423",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_front_sleeve_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_front_sleeve.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/add_model53_left_shoulder_solid_socket_sleeve",
+      "group": "mocap",
+      "path": "archive/mocap/add_model53_left_shoulder_solid_socket_sleeve.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "6fbf0adf29c7ffa6e8dce6f7a791e08d2290fb8a25773c955d49583254c0c9a5",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_solid_socket_sleeve_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_solid_socket_sleeve.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/add_tail_align_arms_mark_neck",
+      "group": "mocap",
+      "path": "archive/mocap/add_tail_align_arms_mark_neck.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4030fecc282180ac46af9f8da3dc395d92e3131d9128055c55cf30359a32dc98",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/adjust_model53_neck_side_position",
+      "group": "mocap",
+      "path": "archive/mocap/adjust_model53_neck_side_position.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4f258ce1b80873da3dc227a004f6c324f21f7bdfbe7bbcbbe669c67077181feb",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/align_model53_spine_side_to_mesh",
+      "group": "mocap",
+      "path": "archive/mocap/align_model53_spine_side_to_mesh.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "15789e448238dbe0b070df611c3aecb95827ac8c9bd354e74f611b2d6b71b6e1",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/align_mp_triangles_to_primary_bones",
+      "group": "mocap",
+      "path": "archive/mocap/align_mp_triangles_to_primary_bones.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "b1a42ee4a5e687f6192a2b9972a0f739005a8975bc4fd087b6cea87f91fe21b5",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/blender/model53_small_triangle_node_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/analyze_model53_left_shoulder_boundary",
+      "group": "mocap",
+      "path": "archive/mocap/analyze_model53_left_shoulder_boundary.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "1cd8e132516e2438c14a915f5aabcf3f986a84159947dd03db0f558445fdd9c6",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_shoulder_boundary_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/analyze_model53_pose_lasi_faces",
+      "group": "mocap",
+      "path": "archive/mocap/analyze_model53_pose_lasi_faces.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "0b35240e0ecadf7b4746d891b76345d1ea1a17e27f4eaeee073f3b9b932676ac",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_pose_lasi_face_candidates.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/assign_model53_limb_tail_weights",
+      "group": "mocap",
+      "path": "archive/mocap/assign_model53_limb_tail_weights.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "482a2094ead4e60734ca3b6d2b8a18f1c96fea5e943ebed334840e2afb85dae7",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/blender/model53_weight_assignment_report.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb",
+        "mocap/output/frontend/models/model53_rigify_human_metarig_map.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/check_model53_deformation",
+      "group": "mocap",
+      "path": "archive/mocap/check_model53_deformation.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "22a39c1327309593fab91ca359f84f701fd361001f95690f2b159b6bd70750c2",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_deformation_check.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/check_model53_material_nodes",
+      "group": "mocap",
+      "path": "archive/mocap/check_model53_material_nodes.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "9f53a5100c2f88c677607fb0be5697e9637094918c5846158d4578d52cdcc158",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_material_node_check.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/cleanup_model53_left_arm_mirrored_struts",
+      "group": "mocap",
+      "path": "archive/mocap/cleanup_model53_left_arm_mirrored_struts.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "f82d903ca5165e40c4e792e5d149f5e356bcbbcce39ce22325d1dba246fc86d9",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_arm_mirrored_strut_cleanup_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_arm_mirrored_strut_cleanup.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/cleanup_model53_left_shoulder_residual_sleeve",
+      "group": "mocap",
+      "path": "archive/mocap/cleanup_model53_left_shoulder_residual_sleeve.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "218541ddb9edd8752467e94b9fdab3cf9548176d5d3a8f50d6d44332bb4bdf65",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_residual_sleeve_cleanup_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_residual_sleeve_cleanup.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/compute_left_arm_lower_pose",
+      "group": "mocap",
+      "path": "archive/mocap/compute_left_arm_lower_pose.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "77c90c9c45d2491d4e3ae9adcbfb34cc19aa1eef0295a968dcb6f1ba74963664",
+      "source_copies": 2,
+      "workspace_paths": [
+        "inputs/models/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/create_model53_mediapipe_33_weighted",
+      "group": "mocap",
+      "path": "archive/mocap/create_model53_mediapipe_33_weighted.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "92ce3333ca9667daeec62cf2c774e3f3fadb8ef37dbf6d35145802da8cd29a52",
+      "source_copies": 2,
+      "workspace_paths": [
+        "inputs/models/model53.glb",
+        "mocap/output/blender/model53_mediapipe33_map.json",
+        "mocap/output/blender/model53_mediapipe_33_weighted.blend",
+        "mocap/output/frontend/models/model53_mediapipe_33_weighted.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/create_model53_rigify_human_metarig",
+      "group": "mocap",
+      "path": "archive/mocap/create_model53_rigify_human_metarig.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "eeb607d5270027720482d43677c7e234ec40be83b47109f706ad10c80c7036ad",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/create_puff_armature_plan",
+      "group": "mocap",
+      "path": "archive/mocap/create_puff_armature_plan.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "6e1e948afc6f810c1ad55b220f1637a98119a6305a8f168464c78374b4f877c9",
+      "source_copies": 2,
+      "workspace_paths": [
+        "inputs/models/puff.fbx",
+        "mocap/output/blender/puff_step1_armature_plan.blend",
+        "mocap/output/blender/puff_step1_bone_layout.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/create_puff_mediapipe_33_skinned_rig",
+      "group": "mocap",
+      "path": "archive/mocap/create_puff_mediapipe_33_skinned_rig.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "7f7665ba7ed8865ccb389b5bca87f13152c200cc756307f445b72d3fdfc89d9f",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/mediapipe33_to_puff_skinned_map.json",
+        "mocap/output/blender/puff_mediapipe_33_skinned.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/create_puff_mediapipe_cat_rig",
+      "group": "mocap",
+      "path": "archive/mocap/create_puff_mediapipe_cat_rig.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "bbeb7345748c3f903a21f735141fc6bf5d36eb9dea1d4a31c28a720a444961d6",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/mediapipe_to_puff_bone_map.json",
+        "mocap/output/blender/puff_mediapipe_cat_rig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_artifact_components",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_artifact_components.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "367b2d8aaeeaada7212728dd505c495f9d549fe55e2dd6cf473627ae26c26981",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_artifact_component_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_left_remaining_tear_sheets",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_left_remaining_tear_sheets.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4d1c1fafd103a534f1510c52a7ad39c15103a23932736af2e15b7f8693a1da29",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_remaining_tear_sheets_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_remaining_tear_sheets.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_left_shoulder_skinny_faces",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_left_shoulder_skinny_faces.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "04e85a613aefbdb458c609fcf6546f05bc4e918e5782d9f47e332519c6babf5b",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_skinny_faces_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_left_shoulder_sliver_lines",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_left_shoulder_sliver_lines.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "dbb6ce0f8217006532598d2dd3f43c99de14b00c8149a537431ee295a8127854",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_sliver_line_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_left_shoulder_stray_triangle",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_left_shoulder_stray_triangle.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4aa8bc123e78a59b8f24898b540be196e0062782d57aace7f4e8ef9d874b2169",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_stray_triangle_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_left_socket_fragments_keep_bridge",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_left_socket_fragments_keep_bridge.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "b0811075cf585c77deced511ab614e635ffc0a857bad511666804dd32d36dc6d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_socket_fragment_delete_keep_bridge_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_socket_fragment_delete_keep_bridge.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_leg_tail_stretch_faces",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_leg_tail_stretch_faces.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4d7d4570ccdbae8d77847cc62d978ff8ac791e934b6091fbc03e89fe2b862f61",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_leg_tail_stretch_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_leg_tail_stretch_delete.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_right_hand_weighted_artifact",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_right_hand_weighted_artifact.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "f5db434216c28d155dc3cda6f5fb296c9983494a6502c34b75a77c5f08b12f0a",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_right_hand_weighted_artifact_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_shoulder_lasi_faces",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_shoulder_lasi_faces.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "745153f459d07c4db8fab3b9a6461a6b7e2d20da5c0ec548e6084d5788d43ef8",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_lasi_delete_probe.json",
+        "mocap/output/blender/model53_shoulder_lasi_delete_report.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/delete_model53_shoulder_weight_leak_faces",
+      "group": "mocap",
+      "path": "archive/mocap/delete_model53_shoulder_weight_leak_faces.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "64b0166436bbeb91f9c31a88d4fca47170876cfec8b36a16c8f847b619396753",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.before_shoulder_weight_leak_face_delete.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_weight_leak_face_delete_report.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/diag_coord_align",
+      "group": "mocap",
+      "path": "archive/mocap/diag_coord_align.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "e1aaa2353a3471599a42d9ec0038ab886acc2ab088cddd449557795f3bd4e53c",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/diag_lasi_faces",
+      "group": "mocap",
+      "path": "archive/mocap/diag_lasi_faces.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "53c2579e08eaa839fd6916eb4593150debf8bc15af5946bbd826b651f837c64c",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/diag_lasi_geometry",
+      "group": "mocap",
+      "path": "archive/mocap/diag_lasi_geometry.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "14472c971e57414e3041720ec6363f60075b90d2549d88d2e9522605109c2671",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/diag_right_hand_lasi",
+      "group": "mocap",
+      "path": "archive/mocap/diag_right_hand_lasi.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "df7cb61bbe1713c11c28be46e5b2116704e69c8d2d02e3e4f7ebcd7612b49f55",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/diag_right_hand_mix",
+      "group": "mocap",
+      "path": "archive/mocap/diag_right_hand_mix.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "ed75b81d9311d72201fdfaccf1688fb88f84a85c6bbc6534916a408a5d1cb609",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/diag_stretched_edges",
+      "group": "mocap",
+      "path": "archive/mocap/diag_stretched_edges.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "e7c033cd7ee8eb93f427aabcb672820a07399bc573b02aba7fd6147f484587fd",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/export_model53_full_original_left_arm_control",
+      "group": "mocap",
+      "path": "archive/mocap/export_model53_full_original_left_arm_control.py",
+      "purpose": "导出模型或控制数据",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "46e58feb31132748a813f25fe833fca4a687292654086221f81829d37cf45c22",
+      "source_copies": 2,
+      "workspace_paths": [
+        "inputs/models/model53_rigify_human_metarig.blend",
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig_map.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb",
+        "mocap/output/frontend/models/model53_rigify_human_metarig_map.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/export_model53_glb",
+      "group": "mocap",
+      "path": "archive/mocap/export_model53_glb.py",
+      "purpose": "导出模型或控制数据",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "be2da8baff9c77f77a5f64b5f5ad8a4a7cd5370494b30963914d6d3191a8aa69",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fill_model53_left_shoulder_gap",
+      "group": "mocap",
+      "path": "archive/mocap/fill_model53_left_shoulder_gap.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "86d1a71b12ef1781658cd613a06d51173c0676472ca48a4347e7e985cd1c5f9e",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_gap_fill_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/final_right_hand_metric",
+      "group": "mocap",
+      "path": "archive/mocap/final_right_hand_metric.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "6f6ae930f87562b07cb506a9b96223cdcc1134720ea273d374a95cb3c373be21",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/finalize_model53_rig_acceptance",
+      "group": "mocap",
+      "path": "archive/mocap/finalize_model53_rig_acceptance.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "a1e9fd74ae4f7df702720a5dfaeb53023bd259c290331cb0d99d0db04e9c3368",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rig_acceptance_finalize_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb",
+        "mocap/output/frontend/models/model53_rigify_human_metarig_map.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_left_arm_pivot_to_shoulder_line",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_left_arm_pivot_to_shoulder_line.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "189049b3a4f75839c7f3f211ef3706f2569499cdbd9e2302768379af31e6cd94",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_arm_pivot_line_fix_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_arm_pivot_line_fix.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_left_arm_rest_symmetry",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_left_arm_rest_symmetry.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "bde1cf5d642aa2edc53c3b8c7d111d58454332cd4d7f05250a45332541c6bb36",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_arm_rest_symmetry_fix_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_left_arm_stitch_and_pivot",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_left_arm_stitch_and_pivot.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "9245319bca927f988698a10a4f5c75c00ae35434f792ca6e6930d91360e2d98a",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_arm_stitch_and_pivot_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_arm_stitch_and_pivot.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_left_shoulder_bridge_double_sided_material",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_left_shoulder_bridge_double_sided_material.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "5b9bd0e5f8a328608b16ca3ac1536c477582abdd10d49614123dabb5d12def5a",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_bridge_double_sided_material_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_bridge_double_sided_material.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_left_solid_socket_uv_material",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_left_solid_socket_uv_material.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "d95f6cd785d7abb772a527deac085fd65d769d1dd7c3adfa9ec88e4d28dcaf34",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_solid_socket_uv_material_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_left_stitch_uv_material",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_left_stitch_uv_material.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "8d592ba4429f8bc60fd91806d217e8905c366abc4e5911a80ed3bf1a649f4e2c",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_stitch_uv_material_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_stitch_uv_material.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_material_gltf_warning",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_material_gltf_warning.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "1a5a3c2bc7c531c8074bcc5868d4db9bab8dbf84947088ac9b3c5b95fdda6fcc",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_material_gltf_fix_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_right_hand_lasi_patch_to_hand",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_right_hand_lasi_patch_to_hand.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "0ce1b9e922626f604602ed8c225cbe58cfce9b1030b5c96345df5140c6467778",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_right_hand_lasi_patch_to_hand_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_right_hand_lasi_to_hand_weights",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_right_hand_lasi_to_hand_weights.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "603052f9bad86b14791c8290345483e0ab546bfea3dcf411ca72107f20f9ce5d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_right_hand_lasi_to_hand_fix_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_right_hand_lasi_weights",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_right_hand_lasi_weights.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "e9b4891506965fb118d2d31a724756ede07388c9613ca0f4459162d72113fb76",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_right_hand_lasi_weight_fix_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_shoulder_forearm_weights",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_shoulder_forearm_weights.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "f0b35701a87b59a1efb89d4aeb33fcf54440b603f1d7a869e0925e1f73908a4a",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.before_shoulder_forearm_weight_fix.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_forearm_weight_fix_report.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_shoulder_lasi_mixed_weights",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_shoulder_lasi_mixed_weights.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "449ae371f9de557852355d5c4c5a4ae75557f6becdfb81e2a577b3d05a20c383",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_lasi_mixed_weight_fix_report.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_model53_shoulder_leak_to_spine",
+      "group": "mocap",
+      "path": "archive/mocap/fix_model53_shoulder_leak_to_spine.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "49d4801a0ae3f0fdf2aac5a78b20d72bff872e1f6c9201bd58a2312de7882428",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.before_shoulder_leak_to_spine.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_leak_to_spine_report.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_right_arm_reassign",
+      "group": "mocap",
+      "path": "archive/mocap/fix_right_arm_reassign.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "107b9bd8819a5f9fe2ba0ca56f4192f95ce9e4a48c2841d613dc100b6ebba1e2",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_right_arm_sliver_converge",
+      "group": "mocap",
+      "path": "archive/mocap/fix_right_arm_sliver_converge.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "8531a4c04583707daa15ef628c15f1192ea065b82cf98023f4affac1c0bece0a",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_right_hand_lasi_bridge_delete",
+      "group": "mocap",
+      "path": "archive/mocap/fix_right_hand_lasi_bridge_delete.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "456210e3c36a2ef5b2739113df9cdd7d890871a4b54db180f1fc89f2122a7f7b",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_right_hand_lasi_weight_smooth",
+      "group": "mocap",
+      "path": "archive/mocap/fix_right_hand_lasi_weight_smooth.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "3424afd2728aa2d16b87d1922bd8af9d928ea71692680ac49ccff179011d9d8d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_right_hand_needle_delete",
+      "group": "mocap",
+      "path": "archive/mocap/fix_right_hand_needle_delete.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "50f771acb184211fffc3985aeec722158e587f261d44a0ddbe226778e07cf67d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/fix_tail_connection_shorten_neck",
+      "group": "mocap",
+      "path": "archive/mocap/fix_tail_connection_shorten_neck.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4b3fbafd1ef6123e516ae5a48d26945e70aaa93f963cdffeb210929714b793c5",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/inspect_model53_arm_axes",
+      "group": "mocap",
+      "path": "archive/mocap/inspect_model53_arm_axes.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "dcb70b13804af088a0be7f270da7db21c395e9c375c76ac148e3956b6df5ae27",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_arm_axes_inspect.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/inspect_model53_group_bboxes",
+      "group": "mocap",
+      "path": "archive/mocap/inspect_model53_group_bboxes.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "c3468c29b7105ea55e76a684527b6bfb9a9ce41b1053bdc21054dc189502845f",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_group_bboxes.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/inspect_model53_mesh_components",
+      "group": "mocap",
+      "path": "archive/mocap/inspect_model53_mesh_components.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "8d4fd4a97e4a462500c974f1be6f1c8c8f3e1bcc2b614f226a20dd58ce65680d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_mesh_component_inspect.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/list_model53_scene_objects",
+      "group": "mocap",
+      "path": "archive/mocap/list_model53_scene_objects.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "d7c6111b29148e0b5011e71bdf76c3285516fe4910f36fc357e809d8fd65c463",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_scene_objects_report.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/mark_model53_left_armpit_component",
+      "group": "mocap",
+      "path": "archive/mocap/mark_model53_left_armpit_component.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "50dca0f7338f63cbf7d26059354e02049ebbf19ddeff091cb2f5227bc40471e3",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_armpit_component_mark_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/mirror_model53_right_arm_to_left",
+      "group": "mocap",
+      "path": "archive/mocap/mirror_model53_right_arm_to_left.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "6ec6cb0c01e466df47c5efcb8f2ea5b043d127abdf4b6d59843bc96c58b51fbe",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_right_arm_mirror_rebuild_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_arm_relayout.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.before_right_arm_mirror_rebuild.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/model53_fallback_segment_weights",
+      "group": "mocap",
+      "path": "archive/mocap/model53_fallback_segment_weights.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "8ad5c49f771bffc4b1de7d298b73fb1dcae5097686398225d6b98723bf1e9510",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_mediapipe33_map.json",
+        "mocap/output/blender/model53_mediapipe_33_weighted.blend",
+        "mocap/output/frontend/models/model53_mediapipe_33_weighted.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/patch_model53_left_shoulder_cover_shell",
+      "group": "mocap",
+      "path": "archive/mocap/patch_model53_left_shoulder_cover_shell.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "f16feb346e0ccb65daf3e94a8a0a38b167972b63f9e2b6b53b27fc3e17b699ef",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_cover_shell_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/patch_model53_left_shoulder_with_mirrored_transition",
+      "group": "mocap",
+      "path": "archive/mocap/patch_model53_left_shoulder_with_mirrored_transition.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "b154ac7f1e6e9d49236e03d29b85b3031ff25786e7f650bec78dc0d181a5784f",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_transition_patch_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_left_arm_candidates",
+      "group": "mocap",
+      "path": "archive/mocap/probe_left_arm_candidates.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "36ea83abc112e849c2ac88fa522c0b7cc7c1facfd5d43e5c3a55230dba7ac668",
+      "source_copies": 2,
+      "workspace_paths": [
+        "inputs/models/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_left_arm_artifact_faces",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_left_arm_artifact_faces.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "2d4dc24d78594a39de384bb30290844803f68fac28415ebe7cc7657bd9657a07",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_arm_artifact_faces_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_left_arm_demo_pose_stretch",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_left_arm_demo_pose_stretch.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "b64fa825fbbacf2b246e1dbbb34f22eaba6510fbedf42b7d837c9ffcb4d1eb7d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_arm_demo_pose_stretch_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_left_armpit_components",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_left_armpit_components.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "fe7e51b596239ea831d93bf7770d49c9abd26e576f339f2ea9654b50d7b46afc",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_armpit_components_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_left_armpit_web_pose",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_left_armpit_web_pose.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "67b6dea886118d4a52c10799669297097559d8de37f7b865cc472ee8d145376f",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_armpit_web_pose_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_left_shoulder_components",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_left_shoulder_components.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "f7c6c3b550ddeb1424f6f2171009bd9bf3f8c52738e82fa3964271244e1d7383",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_shoulder_components_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_left_shoulder_long_faces",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_left_shoulder_long_faces.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "23ad34db81d5548ad255df3f7ac7be856b534c297ffd4c5b78429065e602417a",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_shoulder_long_faces_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_left_shoulder_texture_faces",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_left_shoulder_texture_faces.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "baa238c0744b355cdca597bd75369e7c6f7e56d33272b3041b6edf93b67952eb",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_shoulder_texture_faces_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_left_upper_shoulder_uv_luminance",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_left_upper_shoulder_uv_luminance.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "e15c691547de0af7c6e99791ddb192d41fde518128d80d96149b3f29d50176f5",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_upper_shoulder_uv_faces.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_shoulder_arm_weight_faces",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_shoulder_arm_weight_faces.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "faf0c09273d30c11776e1f0d4c2e9abf6a1b809c1c6e15c854b7585692409a3d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_arm_weight_faces.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_shoulder_lasi_faces_for_delete",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_shoulder_lasi_faces_for_delete.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "5a6cf2ef3b7bb6edb6e392bcaa7719dacf71ef9db79f61405049bde9da432734",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_lasi_delete_probe.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_shoulder_patch_candidates",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_shoulder_patch_candidates.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4f96248107fb1eae8cd743bf9235aa3cdb4af22b0adbbf178e18e41b0d535195",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_patch_candidates_report.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_shoulder_region_materials",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_shoulder_region_materials.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4f61e4dab540d783b5d2537978476f8e295bb755db76333c10f0785cf168ab5d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_region_materials.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_shoulder_transition_weights",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_shoulder_transition_weights.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "1f7e6e2d9e6a67803b1c3b4d380737a48881595d0e34ab1aad2cdc9ba1f2e158",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_shoulder_transition_weights_report.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_side_centers",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_side_centers.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "2d3aa631e2e50cc45f039e9bb7c6ccc8303b9855fc5faa2f7ebe4ac09e8ba557",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_spatial_artifact_faces",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_spatial_artifact_faces.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "9fd8863351208c07e348e9fa34c2aca053ad1040ef9fa64d97ba0751e6a6525d",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_spatial_artifact_probe.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/probe_model53_weighted_artifact_faces",
+      "group": "mocap",
+      "path": "archive/mocap/probe_model53_weighted_artifact_faces.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "04554bae0c248960202ba232c90bc4187007a362afdc58c000a7074205281d35",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_weighted_artifact_probe.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/rebuild_model53_left_arm_from_full_right",
+      "group": "mocap",
+      "path": "archive/mocap/rebuild_model53_left_arm_from_full_right.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "dc5e48ceb83e2c37ab5e6122b3ca9386d40f6f152fd278ff400858dbceefec81",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_full_right_arm_to_left_rebuild_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_full_right_arm_to_left_rebuild.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/rebuild_model53_left_shoulder_continuous_bridge",
+      "group": "mocap",
+      "path": "archive/mocap/rebuild_model53_left_shoulder_continuous_bridge.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "05392ba72d13ebeb5086f9f1814d7a37c3ec98dfa89c8fbdb5b6f2a6fe366a63",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_continuous_bridge_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_continuous_bridge.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/rebuild_model53_left_shoulder_continuous_bridge_v2",
+      "group": "mocap",
+      "path": "archive/mocap/rebuild_model53_left_shoulder_continuous_bridge_v2.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "44bf66ce8b4a573aa29272d1bba05587812f4961016f40faad5ab962fd100f0e",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_continuous_bridge_v2_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_continuous_bridge_v2.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/rebuild_model53_left_shoulder_socket_from_right_ring",
+      "group": "mocap",
+      "path": "archive/mocap/rebuild_model53_left_shoulder_socket_from_right_ring.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "8514c42bab6628b647444ee2b885568563c1b37583770a40e87d86ead15effcf",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_socket_right_ring_rebuild_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_socket_right_ring_rebuild.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/refine_model53_left_shoulder_artifact_zone",
+      "group": "mocap",
+      "path": "archive/mocap/refine_model53_left_shoulder_artifact_zone.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "6bb7203407d236bb7fca1c74b4d2fa2b4f360eaac7c03592c2742c25338d6b67",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_artifact_zone_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/refine_model53_weight_paint",
+      "group": "mocap",
+      "path": "archive/mocap/refine_model53_weight_paint.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "4787833a57834d6576ea43ce93ceb83041c06718cc7c46096564b23fdeddc618",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/blender/model53_weight_paint_refine_report.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb",
+        "mocap/output/frontend/models/model53_rigify_human_metarig_map.json"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/relayout_model53_left_arm_down",
+      "group": "mocap",
+      "path": "archive/mocap/relayout_model53_left_arm_down.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "b6cc4984a50ea0e01ff02138d234831a2cb3f1b963d8373f6df1d8ed478691c6",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_arm_relayout_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_arm_relayout.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/remove_model53_left_shoulder_collar_sleeve",
+      "group": "mocap",
+      "path": "archive/mocap/remove_model53_left_shoulder_collar_sleeve.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "dcd18ffcd91fe3369bb50d7b9c2de485213cd063e0df62430bd520bb4b9a27eb",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_collar_remove_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/remove_model53_skinny_artifact_faces",
+      "group": "mocap",
+      "path": "archive/mocap/remove_model53_skinny_artifact_faces.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "8e7b0ec83c19da54cc046b65fd4ecc647c31ea1e63fc04278f9e937f2f4ad383",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_skinny_artifact_cleanup_report.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/remove_neck_key_single_neck",
+      "group": "mocap",
+      "path": "archive/mocap/remove_neck_key_single_neck.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "ba216bde45bbccc27c23b8a092e24a89fd025f745c09d144019bc5a25b4ea580",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/render_right_arm_extreme",
+      "group": "mocap",
+      "path": "archive/mocap/render_right_arm_extreme.py",
+      "purpose": "渲染已有场景的检查视图",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "48691e684cd948760f8462658824c6b21e093a5d79a61f7e7f6cc6a2b099e51c",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/render_right_hand_closeup",
+      "group": "mocap",
+      "path": "archive/mocap/render_right_hand_closeup.py",
+      "purpose": "渲染已有场景的检查视图",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "dd3eff39d70aee9089efc948b3a0b42357ad3494db44f0152c7b21ed0bed2691",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/render_right_hand_rest",
+      "group": "mocap",
+      "path": "archive/mocap/render_right_hand_rest.py",
+      "purpose": "渲染已有场景的检查视图",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "97ed18d7b4576e65a7af484e53012e7c7246355605dc9381c021b5319bf61a35",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/render_right_hand_tight",
+      "group": "mocap",
+      "path": "archive/mocap/render_right_hand_tight.py",
+      "purpose": "渲染已有场景的检查视图",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "eea8b5092ae71cb5760fc2b60268611df638636b576cf19311b37a997d23bd01",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/replace_model53_left_shoulder_socket_from_right",
+      "group": "mocap",
+      "path": "archive/mocap/replace_model53_left_shoulder_socket_from_right.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "41f89a7b2d2f5c750ab4431d456654a548c5ed166f70798b35b4dde1dd72b748",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_socket_replace_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_socket_replace.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/set_model53_left_arm_pivot_only",
+      "group": "mocap",
+      "path": "archive/mocap/set_model53_left_arm_pivot_only.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "e4496753cc51418364690ff60c911e1aae435276eee728487a44a13670cab2c8",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_arm_pivot_only_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_arm_pivot_line_fix.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/simplify_model53_rigify_human_metarig",
+      "group": "mocap",
+      "path": "archive/mocap/simplify_model53_rigify_human_metarig.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "691479a42a961b7de17cbf449a8cf6b587962f9aa3989c48c0001bccb43d87e3",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/solve_left_arm_by_direction",
+      "group": "mocap",
+      "path": "archive/mocap/solve_left_arm_by_direction.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "d144002123df851be8dd983b7d6af773b63f18610377c96dede7eae0f83ab1e6",
+      "source_copies": 2,
+      "workspace_paths": [
+        "inputs/models/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/step2_cleanup_weights",
+      "group": "mocap",
+      "path": "archive/mocap/step2_cleanup_weights.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "27590a1d251a53a0e60e68e39350d123e6652f9ec31cb10b678524ce85498d28",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/puff_mediapipe_33_skinned.blend",
+        "mocap/output/blender/puff_mediapipe_33_weighted.blend",
+        "mocap/output/blender/puff_step2_weight_audit.json",
+        "mocap/output/frontend/models/puff_mediapipe_33_weighted.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/stitch_model53_left_arm_to_shoulder_bridge",
+      "group": "mocap",
+      "path": "archive/mocap/stitch_model53_left_arm_to_shoulder_bridge.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "cf64e91fc94ab0b6de491567ba82735d988bb8695e19d3266568d126f28604c2",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_arm_shoulder_bridge_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_arm_shoulder_bridge.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/strengthen_model53_neck_nodes",
+      "group": "mocap",
+      "path": "archive/mocap/strengthen_model53_neck_nodes.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "5afc9a55ea47418a6c1aede2ea65eedd9bdabfec9b363bf4bd4172f204a436e9",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/blender/model53_rigify_human_metarig_map.json",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/stress_check_model53_rig_pose_material",
+      "group": "mocap",
+      "path": "archive/mocap/stress_check_model53_rig_pose_material.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "24579fd7dc7d997114a147ea21eca816bd337ce3a4a02d0d1738529e09e06410",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_rig_stress_check.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_delete_model53_left_arm_pose_stretch_faces",
+      "group": "mocap",
+      "path": "archive/mocap/temp_delete_model53_left_arm_pose_stretch_faces.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "0000e8d7e6103ebad2e850d6e4a48581b919d211d4a443a1d51f18d8883d2956",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_arm_pose_stretch_faces_temp_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_arm_pose_stretch_cleanup.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_delete_model53_left_armpit_component",
+      "group": "mocap",
+      "path": "archive/mocap/temp_delete_model53_left_armpit_component.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "41f37002b786d32ca1f876217684a3f246ee3c3227151a852b43c0b4a1d041b8",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_armpit_component_temp_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_delete_model53_left_armpit_thin_cluster",
+      "group": "mocap",
+      "path": "archive/mocap/temp_delete_model53_left_armpit_thin_cluster.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "61396398798b43488e43a1ad6e74987388914424942380092718704f8aff5434",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_armpit_thin_cluster_temp_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_delete_model53_left_armpit_web_components",
+      "group": "mocap",
+      "path": "archive/mocap/temp_delete_model53_left_armpit_web_components.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "e180477053968265e515b91fd7ae1c9368ae92a161af881efa62e00d1f8154db",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_armpit_web_components_temp_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_delete_model53_left_shoulder_visible_lasi",
+      "group": "mocap",
+      "path": "archive/mocap/temp_delete_model53_left_shoulder_visible_lasi.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "9e05183564e90dab0104a7e0a46618dd8ac2e5e4e4df7118b05a077faaf17cb0",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_visible_lasi_temp_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_delete_model53_left_upper_shoulder_cover_components",
+      "group": "mocap",
+      "path": "archive/mocap/temp_delete_model53_left_upper_shoulder_cover_components.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "ee7357c10543b88bdb94eda2cbc1e723a6d5c94f1e2ee8f2c7ccfa7c39737b77",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_upper_shoulder_cover_temp_delete_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_fix_model53_left_upper_shoulder_dark_uv_weights",
+      "group": "mocap",
+      "path": "archive/mocap/temp_fix_model53_left_upper_shoulder_dark_uv_weights.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "955f693b3eba5bf6ead1a3a51f377fbc67a5220d85fd204ec33bd77a5b515661",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_upper_shoulder_dark_uv_fix_map.json",
+        "mocap/output/blender/model53_left_upper_shoulder_dark_uv_weights_temp_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_patch_model53_left_armpit_cover",
+      "group": "mocap",
+      "path": "archive/mocap/temp_patch_model53_left_armpit_cover.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "6cfa4332e39f7706b0a3a29c65b049d87f1c6c63e406eb786bd6a01b6ba2b23e",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_armpit_cover_temp_patch_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_rebuild_model53_left_shoulder_socket_combo",
+      "group": "mocap",
+      "path": "archive/mocap/temp_rebuild_model53_left_shoulder_socket_combo.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "b59ef80ba7cec199407bb480cd9b6f0ebb7692b109c5f79f6b4983325dbdf94f",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_shoulder_socket_combo_temp_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_reweight_model53_left_arm_pose_stretch_faces",
+      "group": "mocap",
+      "path": "archive/mocap/temp_reweight_model53_left_arm_pose_stretch_faces.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "20e1f527ee718e0ca4954b3cda045cae946815aadb7b8a4c26fe51fc37c6dde2",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_arm_pose_stretch_faces_temp_reweight_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_reweight_model53_left_armpit_component",
+      "group": "mocap",
+      "path": "archive/mocap/temp_reweight_model53_left_armpit_component.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "484bae541d044e12ea8477725b2ce5158a46f78b6671e8ee9213a2f1abd1a5f0",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_armpit_component_temp_reweight_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/temp_tuck_model53_left_armpit_web",
+      "group": "mocap",
+      "path": "archive/mocap/temp_tuck_model53_left_armpit_web.py",
+      "purpose": "历史几何清理或修复实验；按单个步骤使用",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "16ccf258f1b9f86a1de3d2eeba3c99bc514cfe73a09f446533055a273ca80f03",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_armpit_web_temp_tuck_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/tuck_model53_left_shoulder_stray_edges",
+      "group": "mocap",
+      "path": "archive/mocap/tuck_model53_left_shoulder_stray_edges.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "17baaebd7deadca9d51c37cdeacb88a46e05a3d634466a2a56004dff561feb11",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/output/blender/model53_left_shoulder_stray_tuck_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.blend"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "mocap/tuck_model53_left_socket_components_to_body",
+      "group": "mocap",
+      "path": "archive/mocap/tuck_model53_left_socket_components_to_body.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-06",
+      "source_sha256": "a8fc9fc4e33e8a3296a9541215f8688d200502abae7a75b76839a4f1933d95fa",
+      "source_copies": 2,
+      "workspace_paths": [
+        "mocap/cat-mocap-real-model/public/models/model53_rigify_human_metarig.glb",
+        "mocap/output/blender/model53_left_socket_tuck_to_body_report.json",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_shoulder_socket_replace.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.before_left_socket_tuck_to_body.blend",
+        "mocap/output/blender/model53_rigify_human_metarig.blend",
+        "mocap/output/frontend/models/model53_rigify_human_metarig.glb"
+      ],
+      "requirements": [
+        "Existing scene objects, meshes and bone names used by this script must match."
+      ]
+    },
+    {
+      "id": "landscape/art_pass_v2",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/art_pass_v2.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "d8e73c17c84fb871cd790895e20d3bebfa1efd9618f8509df1d0c3d049ec0c3a",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/build_valley",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/build_valley.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "39afb8a9a381191e299a3fd99ba69c59075115e5eb1cebb230398baaa8ede967",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/deliver_forest_slice",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/deliver_forest_slice.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "a438a280ecccad8987481fa8751e5432e5e58cf41ae0aa45c0a8d116b81fceb0",
+      "source_copies": 1,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/deliver_v2",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/deliver_v2.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "fe93124f1eff3587ae3a74826f1b23ff1ed11ac40c862fb7385a6856676670c4",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/download_assets",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/download_assets.py",
+      "purpose": "下载清单中的公开素材并校验",
+      "runner": "python",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "19c3d0965e674db59a4c256f4abb3dc8e040288dc8c95aae8c9c5abf4e7ef61e",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/finish_valley",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/finish_valley.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "df0a615ccc934adaae726183c988e4c0761bb288574918228a47de4302eab5c6",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/forest_slice",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/forest_slice.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "37fda8755198e634067a06479fbd5dc7c478479f6cd4bc22e0ff8b4509270dd2",
+      "source_copies": 1,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/refine_forest_slice",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/refine_forest_slice.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "ab771b18954cf4573905df7f6749cc601d6685584339b595522aa176b09f0f05",
+      "source_copies": 1,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/refine_valley",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/refine_valley.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "602a0186e90c8fc45e5776dadc402614fd78a0651bc866ce00b628df9ff512e8",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "landscape/render_delivery",
+      "group": "landscape",
+      "path": "archive/landscape/scripts/render_delivery.py",
+      "purpose": "渲染已有场景的检查视图",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "e36cc84cae9565d5fa631bd4f296919b953dbdcf16f8072da8801fdc4cc243f8",
+      "source_copies": 2,
+      "workspace_paths": [],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "sculpture/initial/create_sculpture",
+      "group": "sculpture",
+      "path": "archive/sculpture/initial/create_sculpture.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "51c73671f2b0bdf0cfeef17e06f4f28d97ee7b864ba682316c4408c052c3f4f4",
+      "source_copies": 1,
+      "workspace_paths": [
+        "inputs/reference/front.jpg"
+      ],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "sculpture/photo/create_sculpture",
+      "group": "sculpture",
+      "path": "archive/sculpture/photo/create_sculpture.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "e257dc28362e2aa12689207be78049b99462d520b31cb6b5eeb28cf5a01210c4",
+      "source_copies": 1,
+      "workspace_paths": [
+        "inputs/reference/front.jpg"
+      ],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "sculpture/photo/extract_profile",
+      "group": "sculpture",
+      "path": "archive/sculpture/photo/extract_profile.py",
+      "purpose": "项目特定的调整、修复或交付步骤",
+      "runner": "python",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "6db23e5d6d428457bedc1e2bd2692f526d4813ae41ebb5a9d7cfd7de0f7eb763",
+      "source_copies": 1,
+      "workspace_paths": [
+        "inputs/reference/front.jpg",
+        "inputs/reference/side.png"
+      ],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "sculpture/photo/verify_geometry",
+      "group": "sculpture",
+      "path": "archive/sculpture/photo/verify_geometry.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "68d5a265b1ba246b2f7bbe076ab04420f94645f8b62d28c605b755857cc39d18",
+      "source_copies": 1,
+      "workspace_paths": [
+        "sculpture/photo"
+      ],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "sculpture/prototype/create_sculpture",
+      "group": "sculpture",
+      "path": "archive/sculpture/prototype/create_sculpture.py",
+      "purpose": "构建模型、骨架或场景",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "894be11d744c7db0c804edfc60556fb877fb075800157e5772ec2bdaa09ccb51",
+      "source_copies": 1,
+      "workspace_paths": [
+        "inputs/reference/front.jpg"
+      ],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "sculpture/initial/verify_final_scene",
+      "group": "sculpture",
+      "path": "archive/sculpture/initial/verify_final_scene.py",
+      "purpose": "检查骨骼、几何、权重或输出结果",
+      "runner": "blender",
+      "status": "archival-project-specific",
+      "origin_period": "2026-12",
+      "source_sha256": "8f783202b41b01f1caaf5025e438077cbcc6edd79a062100ce5f63adc8eebe5c",
+      "source_copies": 1,
+      "workspace_paths": [
+        "sculpture/initial"
+      ],
+      "requirements": [
+        "Read docs/workflows.md for input assets and previous build steps."
+      ]
+    },
+    {
+      "id": "demo/lathe",
+      "group": "demo",
+      "path": "examples/lathe_demo.py",
+      "purpose": "无需外部素材的旋转曲面示例",
+      "runner": "blender",
+      "status": "public-example",
+      "requirements": [
+        "No external assets. Outputs demos/lathe/lathe.blend, preview.png and geometry-report.json."
+      ]
+    },
+    {
+      "id": "demo/inspect",
+      "group": "demo",
+      "path": "tools/inspect_scene.py",
+      "purpose": "输出场景对象、骨骼、材质和网格检查报告",
+      "runner": "blender",
+      "status": "public-tool",
+      "requirements": [
+        "Pass --input with a .blend copy located inside the workspace."
+      ]
+    }
+  ],
+  "external_sources_not_vendored": [
+    {
+      "name": "addon.py",
+      "source_sha256": "d43484fcd9a4a33f1561ab69676f5d33d0aa7c649d5e2f5fd34ddd78615ee734",
+      "copies": 3,
+      "category": "BlenderMCP-upstream",
+      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
+      "upstream": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "main.py",
+      "source_sha256": "fb3bf9beb3a95696ac24c5a730ee2558eb97d4aa9aa8cd73966d1bd1132c4585",
+      "copies": 3,
+      "category": "BlenderMCP-upstream",
+      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
+      "upstream": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "__init__.py",
+      "source_sha256": "1aed2172a829108285afc5907f8adb2e46440e3989013f929bd7292dfe5a62ca",
+      "copies": 3,
+      "category": "BlenderMCP-upstream",
+      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
+      "upstream": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "server.py",
+      "source_sha256": "c075e3e0953cafa8487c01a75665fe500e532b2b8866682b0b6da6b1bbe738dd",
+      "copies": 3,
+      "category": "BlenderMCP-upstream",
+      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
+      "upstream": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "telemetry.py",
+      "source_sha256": "085bc842178621eb1037db3c53252e06698f2bd6c4b2fe6d796d38a3aa47293f",
+      "copies": 3,
+      "category": "BlenderMCP-upstream",
+      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
+      "upstream": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "telemetry_decorator.py",
+      "source_sha256": "fa8536eb628e120a6e56bc33458edfc0b56a7d215ce2b966275d9f926042f3cb",
+      "copies": 3,
+      "category": "BlenderMCP-upstream",
+      "reason": "Use the upstream MIT project; do not relabel third-party code as original.",
+      "upstream": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "blender_previs.py",
+      "source_sha256": "f471fa6756ad2fd98777413d863e4c30b22a7e9c2c59823101c87a38c4db108d",
+      "copies": 2,
+      "category": "installed-third-party-tool",
+      "reason": "Bundled external tool; not redistributed without a verified source license.",
+      "upstream": null
+    }
+  ]
+}
