@@ -107,7 +107,7 @@ python3 tools/check_release.py
 python3 -m unittest discover -s tests -v
 ```
 
-示例建模、渲染与场景检查已在 Blender 5.1.2 验证。其他工具的模型约定、平台条件和验证范围见对应文档。项目使用 [MIT License](LICENSE)，第三方组件保留其许可证。输入素材由使用者自行准备。
+示例建模、渲染与场景检查已在 Blender 5.1.2 验证。其他工具的模型约定、平台条件和验证范围见对应文档。作者原创部分采用 [个人非商业许可](LICENSE)，商用、再分发需授权；第三方组件保留其许可证。输入素材由使用者自行准备。
 
 ---
 
